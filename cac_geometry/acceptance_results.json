@@ -1,0 +1,446 @@
+{
+  "specification": "CAC Geometry Mathematical Spec V1.1 §16",
+  "specification_sha256": "77289b61c0e34dbd81251ce50ea3fbca3a84d213f127914d05f29a2cd2bdfa7d",
+  "data": "deterministic CPU synthetic fixtures",
+  "python": "3.9.13",
+  "numpy": "1.23.3",
+  "source_sha256": {
+    "__init__.py": "51aa5794dbfd08af79ec0e88ad5941806a7b7cdc850d3db6b39aa8966a1f96fa",
+    "acceptance.py": "f192331da473b55962e31ac0784687a435188543a27a19fcd5882b50a512dab4",
+    "accounting.py": "6e170cd42dbe5d98c57d44d3805ec8456dc2e61477ddf332c7c2ebef4bb599bb",
+    "certificates.py": "61ac0ed40c30a1aaef44b2314790f1790416e9493cb8e93f72d03804982c87ff",
+    "prefix.py": "a0b3f8de76ea2d4c2dc81702d1661377450c3ad23205bccadae33d89bbde39b7",
+    "relative_pose.py": "ed9732027ab90cc99bc56fb110cbb77678226a03d9aee9993a7dcaf616664cc2"
+  },
+  "passed": 33,
+  "total": 33,
+  "cases": [
+    {
+      "id": "M01",
+      "passed": true,
+      "evidence": {
+        "native_prefix_both_frames": 1,
+        "max_relative_error": 7.806255641895632e-17
+      }
+    },
+    {
+      "id": "M02",
+      "passed": true,
+      "evidence": {
+        "min_shape_increment_eigenvalue": 0.0,
+        "noncommuting_matrix_norm": 1.414213562373095e-12,
+        "sections": 9
+      }
+    },
+    {
+      "id": "M03",
+      "passed": true,
+      "evidence": {
+        "endpoint_certificates": [
+          "PASS",
+          "PASS"
+        ],
+        "naive_midpoint_radius_mm": 4.743416490252569,
+        "lip_limit_mm": 1,
+        "lateral_mm": 3,
+        "h": 0
+      }
+    },
+    {
+      "id": "M04",
+      "passed": true,
+      "evidence": {
+        "endpoint_clearance": 0.8,
+        "witness_clearance": -0.2,
+        "witness_progress": 0.5,
+        "h": 0
+      }
+    },
+    {
+      "id": "M05",
+      "passed": true,
+      "evidence": {
+        "slot_half_width_mm": 2,
+        "betas_for_one_active_axis": 1.96,
+        "cases": [
+          {
+            "center_mm": 0,
+            "sigma_mm": 0.5,
+            "status": "PASS",
+            "min_margin_mm": 1.02
+          },
+          {
+            "center_mm": 0,
+            "sigma_mm": 1.0,
+            "status": "PASS",
+            "min_margin_mm": 0.040000000000000105
+          },
+          {
+            "center_mm": 0,
+            "sigma_mm": 1.5,
+            "status": "FAIL",
+            "min_margin_mm": -0.9399999999999998
+          },
+          {
+            "center_mm": 1,
+            "sigma_mm": 0.5,
+            "status": "PASS",
+            "min_margin_mm": 0.020000000000000052
+          },
+          {
+            "center_mm": 1,
+            "sigma_mm": 1.0,
+            "status": "FAIL",
+            "min_margin_mm": -0.96
+          }
+        ],
+        "wide_centered_h": 0
+      }
+    },
+    {
+      "id": "M06",
+      "passed": true,
+      "evidence": {
+        "fixed_center_mm": 0,
+        "nested_radii_mm": [
+          0.5,
+          1,
+          2.5,
+          4
+        ],
+        "statuses": [
+          "PASS",
+          "PASS",
+          "FAIL",
+          "FAIL"
+        ]
+      }
+    },
+    {
+      "id": "M07",
+      "passed": true,
+      "evidence": {
+        "axial_interval_mm": [
+          9.000000000000002,
+          33.0
+        ],
+        "slabs": [
+          "near",
+          "middle",
+          "far"
+        ],
+        "slab_status": [
+          "PASS",
+          "UNKNOWN",
+          "PASS"
+        ]
+      }
+    },
+    {
+      "id": "M08",
+      "passed": true,
+      "evidence": {
+        "capture_depth_mm": 50,
+        "crossing_step": 2,
+        "h": 1,
+        "uncertainty_detects_event_when_nominal_does_not": true
+      }
+    },
+    {
+      "id": "M09",
+      "passed": true,
+      "evidence": {
+        "before_confirmation_h": 0,
+        "confirmed_h": 1,
+        "post_observe": true,
+        "after_observation_h": 1,
+        "missing_post_crossing_certificate": "UNKNOWN"
+      }
+    },
+    {
+      "id": "M10",
+      "passed": true,
+      "evidence": {
+        "tilt_degrees": 20,
+        "upright_contact_center_mm": 25,
+        "tilted_contact_center_mm": 32.04281910278943,
+        "tilted_final_gap_mm": -4.042819102789429,
+        "event_h": 0
+      }
+    },
+    {
+      "id": "M11",
+      "passed": true,
+      "evidence": {
+        "line_contact": "FAIL",
+        "plane_support": "PASS",
+        "unverified_contact": "UNKNOWN",
+        "release_h": 0
+      }
+    },
+    {
+      "id": "M12",
+      "passed": true,
+      "evidence": {
+        "permitted_surface_h": 1,
+        "forbidden_surface": "FAIL",
+        "top_penetration": "FAIL",
+        "missing_contact_mode": "UNKNOWN"
+      }
+    },
+    {
+      "id": "M13",
+      "passed": true,
+      "evidence": {
+        "identical_selector_and_action_vectors": true,
+        "native_prefix_by_descriptor": {
+          "synthetic-cube-plane": 3,
+          "synthetic-phone-slot": 1
+        }
+      }
+    },
+    {
+      "id": "M14",
+      "passed": true,
+      "evidence": {
+        "h_by_query": [
+          0,
+          0,
+          0
+        ],
+        "terminal_status": "BLOCKED",
+        "queries": 3
+      }
+    },
+    {
+      "id": "M15",
+      "passed": true,
+      "evidence": {
+        "h": 1,
+        "first_rejected_step": 2,
+        "checked_steps": [
+          1,
+          2
+        ],
+        "suffix_independently_safe": true
+      }
+    },
+    {
+      "id": "M16",
+      "passed": true,
+      "evidence": {
+        "missing_slab": "UNKNOWN",
+        "budget_one": "UNKNOWN",
+        "unresolved_reason": "continuous_budget_exhausted",
+        "adequate_budget_h": 1,
+        "larger_midsegment_factor": "FAIL"
+      }
+    },
+    {
+      "id": "M17",
+      "passed": true,
+      "evidence": {
+        "K": 50,
+        "h": 50,
+        "stop_reason": "full_chunk_certified"
+      }
+    },
+    {
+      "id": "M18",
+      "passed": true,
+      "evidence": {
+        "occluded": "UNKNOWN",
+        "unknown_identity": "UNKNOWN",
+        "action_count": 0
+      }
+    },
+    {
+      "id": "N01",
+      "passed": true,
+      "evidence": {
+        "invalid_inputs": {
+          "non_psd": "UNKNOWN",
+          "nan": "UNKNOWN",
+          "covariance_shape": "UNKNOWN",
+          "face_shape": "UNKNOWN",
+          "empty_dimension": "UNKNOWN",
+          "negative_beta": "UNKNOWN",
+          "infinite_beta": "UNKNOWN",
+          "complex_data": "UNKNOWN"
+        },
+        "small_nonzero_support": "FAIL",
+        "arithmetic_underflow": "UNKNOWN",
+        "invalid_tube_h": 0
+      }
+    },
+    {
+      "id": "N02",
+      "passed": true,
+      "evidence": {
+        "rank": 1,
+        "center": "zero",
+        "analytic_support_m": [
+          0.00146484375,
+          0.00048828125,
+          0.0,
+          0.0
+        ],
+        "computed_support_m": [
+          0.00146484375,
+          0.00048828125,
+          0.0,
+          0.0
+        ],
+        "certificate": "PASS"
+      }
+    },
+    {
+      "id": "N03",
+      "passed": true,
+      "evidence": {
+        "overlap_two_passes": "PASS",
+        "depth_interval_mm": [
+          15.0,
+          25.0
+        ],
+        "correlated_projection_only": "UNKNOWN"
+      }
+    },
+    {
+      "id": "N04",
+      "passed": true,
+      "evidence": {
+        "unsafe_log_branch": "explicit_chart_boundary_error",
+        "valid_alternate_chart_h": 1,
+        "two_plausible_identities": "FAIL",
+        "one_hypothesis_missing": "UNKNOWN",
+        "unobserved_chart_switch": "UNKNOWN"
+      }
+    },
+    {
+      "id": "N05",
+      "passed": true,
+      "evidence": {
+        "full_rank_in_exact_equality": "FAIL",
+        "mode_conditioned_tangent": "PASS",
+        "mode_certificate_h": 1
+      }
+    },
+    {
+      "id": "N06",
+      "passed": true,
+      "evidence": {
+        "lateral_mm": 30,
+        "fine_limit_mm": 2,
+        "far_h": 1,
+        "near_h": 0
+      }
+    },
+    {
+      "id": "N07",
+      "passed": true,
+      "evidence": {
+        "precross_geometry": "PASS",
+        "postcross_geometry": "FAIL",
+        "h_after_confirmed_conflict": 0,
+        "missing_postcross_safety": "UNKNOWN",
+        "changed_action": "unconfirmed_event",
+        "other_episode": "unconfirmed_event"
+      }
+    },
+    {
+      "id": "N08",
+      "passed": true,
+      "evidence": {
+        "nominal_min_gap_m": 0.5071067811865475,
+        "admissible_gap_m": -0.2,
+        "witness_progress": 0.25,
+        "required_schedule_missing": "UNKNOWN",
+        "both_schedules_h": 0
+      }
+    },
+    {
+      "id": "N09",
+      "passed": true,
+      "evidence": {
+        "predicted_steps": 50,
+        "exposed_steps": 15,
+        "residual_rows": 15,
+        "unexposed_steps_labeled": 0
+      }
+    },
+    {
+      "id": "N10",
+      "passed": true,
+      "evidence": {
+        "sample_rows": 260,
+        "calibration_scene_count": 2,
+        "per_scene_maxima": {
+          "scene-a": 2.49,
+          "scene-b": 0.9
+        }
+      }
+    },
+    {
+      "id": "N11",
+      "passed": true,
+      "evidence": {
+        "candidate_h": 50,
+        "success_h": 3,
+        "success_reason": "native_success",
+        "step_limit_h": 5,
+        "step_limit_reason": "native_step_limit"
+      }
+    },
+    {
+      "id": "N12",
+      "passed": true,
+      "evidence": {
+        "queries_including_initial": 3,
+        "queries_cost_units": 0.6000000000000001,
+        "status": "BLOCKED",
+        "stop_reason": "retry_exhausted:unconfirmed_event",
+        "issued": 0,
+        "historical_receipt_replay": "BLOCKED"
+      }
+    },
+    {
+      "id": "N13",
+      "passed": true,
+      "evidence": {
+        "controller_h": 1,
+        "audit_data_has_ground_truth": true,
+        "controller_fields": [
+          "observation_id",
+          "hypotheses",
+          "reliable",
+          "episode_id"
+        ],
+        "audit_rejected": true
+      }
+    },
+    {
+      "id": "N14",
+      "passed": true,
+      "evidence": {
+        "slot_descriptor_h": 1,
+        "mismatched_open_support": "UNKNOWN",
+        "applicable_open_support_h": 1
+      }
+    },
+    {
+      "id": "N15",
+      "passed": true,
+      "evidence": {
+        "seed": 20261202,
+        "safe_sample_count": 256,
+        "missing_depth_mm": [
+          18.64364144887115,
+          18.93419676492857
+        ],
+        "continuous_certificate": "UNKNOWN",
+        "h": 0
+      }
+    }
+  ]
+}
