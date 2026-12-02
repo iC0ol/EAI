@@ -1,0 +1,45 @@
+[
+  {
+    "stage": "smoke",
+    "index": 1,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300001,
+        "success": true,
+        "queries": 10,
+        "native_steps": 457,
+        "physics_steps": 32908,
+        "first_chunk_bytes_sha256": "ad891b9ef3dc7d6e282d0ccde1ad11b1506ea5c61ec70badfb86065251350f70",
+        "initial_sha256": "e2406702e283447cbb654be647e25b500fb22ff8fa8eea3ed6dc09844c87ad14",
+        "red_green_contact_manifold_substeps": 11923,
+        "raw_sha256": {
+          "chunks.npz": "2a19b4000631c666604e3d73cb559d5f913435f5e67cc089910b26a8e722919e",
+          "events.jsonl.gz": "c85d6c93e7aa974838cda40122b2a5771bf76bff4a5aefc182ca59240a0a31b4",
+          "record.json": "ded815db66a5672662d9a6c2d184c1149af89e194128606bb59f69686e42d83c"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300001,
+        "success": true,
+        "queries": 21,
+        "native_steps": 454,
+        "physics_steps": 32694,
+        "first_chunk_bytes_sha256": "ad891b9ef3dc7d6e282d0ccde1ad11b1506ea5c61ec70badfb86065251350f70",
+        "initial_sha256": "e2406702e283447cbb654be647e25b500fb22ff8fa8eea3ed6dc09844c87ad14",
+        "red_green_contact_manifold_substeps": 11873,
+        "raw_sha256": {
+          "chunks.npz": "3216fe9ad74a38df16e3923ff59561365aaf044a583fe2e4d4287e48dc82fbdb",
+          "events.jsonl.gz": "8af14094cc599f929ddcd15baf1a47fd2222cb6473648a610e73b8b4339c6a98",
+          "record.json": "3d8e5850e0e4fe57186f31cf810c4896c4ef790b8f7b2b5766f2dbebebb4c76f"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 1113,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 4.2146848510894035e-08
+    }
+  }
+]
