@@ -1,0 +1,751 @@
+{
+  "bands": [
+    {
+      "absolute_max_by_scene": {
+        "2": [
+          0.002446691624531396,
+          0.0014463232193167893,
+          0.0016811649998329844,
+          0.0001315021759012929,
+          0.00010947820612283618,
+          0.00016644321698406424
+        ],
+        "3": [
+          0.003279471146931473,
+          0.0016730593268935484,
+          0.0018865231773492717,
+          0.00018404369811022352,
+          0.0001661809455333608,
+          0.0001969879548544396
+        ],
+        "4": [
+          0.0019918700585789817,
+          0.004359650867751572,
+          0.0023567424395111725,
+          0.00015451438659647024,
+          0.00015913888330685785,
+          0.00039502067849538644
+        ],
+        "5": [
+          0.002175836744121959,
+          0.0018009834132478872,
+          0.0018508045232578305,
+          0.00012491183264576604,
+          0.00016890924347718803,
+          0.00038887954820920174
+        ],
+        "6": [
+          0.0010412663977964406,
+          0.004998261481939867,
+          0.0024857853083670514,
+          7.397908978582272e-05,
+          0.00011589733429330062,
+          0.00043088632734041184
+        ],
+        "7": [
+          0.0025963879154767625,
+          0.00203429095051729,
+          0.0020937047202927786,
+          0.00018377350871799165,
+          0.00015934468201699896,
+          0.00037746019273656795
+        ],
+        "8": [
+          0.0025641593620452513,
+          0.0034062278316271816,
+          0.0035575144498693964,
+          0.0001887508756707897,
+          0.00022976716345693253,
+          0.0003868124936044305
+        ],
+        "9": [
+          0.0034284386622575637,
+          0.0015676269912604439,
+          0.001973658857394337,
+          0.00018282667900647396,
+          0.00021354231728177854,
+          0.00037363708519092925
+        ],
+        "10": [
+          0.001363120123551373,
+          0.0026592037088484562,
+          0.0014143975813404527,
+          0.00014501885998877118,
+          0.00015053372193093734,
+          0.00021752580380635144
+        ],
+        "11": [
+          0.001453882659036565,
+          0.0018051570451358468,
+          0.002445174127547488,
+          0.00012470809840467575,
+          0.0001526105480387001,
+          0.00022494783398195977
+        ],
+        "12": [
+          0.0027247848694383348,
+          0.0035922151154687727,
+          0.0036808272026461197,
+          0.00016866493751049256,
+          0.00032912316396660783,
+          0.0003680858833951823
+        ],
+        "13": [
+          0.0012605995624624736,
+          0.004685985889386346,
+          0.00208583111024308,
+          0.00012545555652445414,
+          0.00017035158105641317,
+          0.00042517520959382946
+        ]
+      },
+      "development_scenes": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "first_step": 1,
+      "last_step": 5,
+      "radius_m": [
+        0.0034284386622575637,
+        0.004998261481939867,
+        0.0036808272026461197,
+        0.0005,
+        0.0005,
+        0.0005
+      ]
+    },
+    {
+      "absolute_max_by_scene": {
+        "2": [
+          0.002402748345763244,
+          0.0010951770666568906,
+          0.0016978693117713547,
+          0.0001556771278687624,
+          0.00020922372060960326,
+          0.0001367261699083479
+        ],
+        "3": [
+          0.0034896750833841306,
+          0.0005634299080851321,
+          0.0014123175493313475,
+          0.0002075552859843535,
+          0.00019575994188711918,
+          6.116912286245057e-05
+        ],
+        "4": [
+          0.003497802821876707,
+          0.004410407048689509,
+          0.0023159420211351367,
+          0.00019966037581107057,
+          0.0001870531077976315,
+          0.00040777052561203047
+        ],
+        "5": [
+          0.00387904040935683,
+          0.001121018257268834,
+          0.0018971863935013692,
+          0.00020983185416915636,
+          0.0002592253394858821,
+          0.00034967317240659583
+        ],
+        "6": [
+          0.0018404537569758975,
+          0.0042353890803703,
+          0.0024271082609020472,
+          0.00015297545711651252,
+          0.0001323702029616706,
+          0.0003750029869930509
+        ],
+        "7": [
+          0.0030486109633239226,
+          0.0014199214241113174,
+          0.00213218670588617,
+          0.00019947467582704284,
+          0.000244131466046467,
+          0.0003552862982418143
+        ],
+        "8": [
+          0.0037366323832896,
+          0.0029155405780264335,
+          0.002812554959611238,
+          0.00022572829225505205,
+          0.0002482714368708392,
+          0.0004473196820661301
+        ],
+        "9": [
+          0.0032903949582311805,
+          0.000987832752281266,
+          0.002307550944900407,
+          0.00019657036166341476,
+          0.00023373839577139823,
+          0.00035114832762092276
+        ],
+        "10": [
+          0.0034030617537761584,
+          0.0013749506140339294,
+          0.0009109689860297664,
+          0.0002001374720465689,
+          0.00019068493648606696,
+          0.00010658517897669997
+        ],
+        "11": [
+          0.0037644958298144304,
+          0.0011134821051188857,
+          0.0013971414648374925,
+          0.0002189059892673381,
+          0.00021306818058402675,
+          8.546789602766476e-05
+        ],
+        "12": [
+          0.003962722447168075,
+          0.0028572120798426998,
+          0.0037696009414023984,
+          0.00022324754249943062,
+          0.0003106769513742721,
+          0.00041673291868037435
+        ],
+        "13": [
+          0.0035117470429658,
+          0.004313384111278441,
+          0.0021510219366757616,
+          0.0002121432417799276,
+          0.00023772396239066522,
+          0.00036984735574272995
+        ]
+      },
+      "development_scenes": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "first_step": 6,
+      "last_step": 15,
+      "radius_m": [
+        0.003962722447168075,
+        0.004998261481939867,
+        0.0037696009414023984,
+        0.0005,
+        0.0005,
+        0.0005
+      ]
+    },
+    {
+      "absolute_max_by_scene": {
+        "6": [
+          0.004302582009183558,
+          0.0007061488085294415,
+          0.0016834389543657416,
+          0.00023296104378487601,
+          0.00026427092864421956,
+          0.0002699085271101911
+        ],
+        "8": [
+          0.0042877264725607375,
+          0.0013597282194910548,
+          0.0009224035501161605,
+          0.00022281053033989845,
+          0.00022903193708671333,
+          0.0002565440943098629
+        ],
+        "12": [
+          0.0023614685688762987,
+          0.0028562059386621798,
+          0.0016573507286571018,
+          0.00017878829720335528,
+          0.00015041891508375035,
+          0.00040153356194686917
+        ],
+        "13": [
+          0.003830589086601695,
+          0.0008835371624685813,
+          0.0017467263748748817,
+          0.00023009299267516385,
+          0.0002660668597443646,
+          0.00038113326316725326
+        ]
+      },
+      "development_scenes": [
+        6,
+        8,
+        12,
+        13
+      ],
+      "first_step": 16,
+      "last_step": 30,
+      "radius_m": [
+        0.004302582009183558,
+        0.004998261481939867,
+        0.0037696009414023984,
+        0.0005,
+        0.0005,
+        0.0005
+      ]
+    },
+    {
+      "absolute_max_by_scene": {},
+      "development_scenes": [],
+      "first_step": 31,
+      "last_step": 50,
+      "radius_m": null
+    }
+  ],
+  "calibration_scope": "sampled precontact physics substeps of fully executed original actions",
+  "comparators": {
+    "center_distance_threshold_m": 0.098,
+    "center_mean_h": 4.069444444444444,
+    "geometric_mean_h": 4.0625,
+    "matched_constant_h": 4
+  },
+  "coverage_claim": "empirical diagnostic; no distribution or continuous-time guarantee",
+  "development_episodes": [
+    {
+      "eligible_queries": 1,
+      "index": 2,
+      "method": "pace",
+      "physics": 29368,
+      "queries": 23,
+      "raw_sha256": {
+        "chunks.npz": "22d834a0a1b9efa69854a8873b402d262b0264984cc9289021a375ca31404e86",
+        "events.jsonl.gz": "6971e737173f725735b3ae59c4d69fc8b47e32d1d16629af6a6332a1aa5b37a4",
+        "record.json": "c1187eef2a6b79997315061e873d676138bb5b22f53fdbae4a8812139fbb861c"
+      },
+      "scene_seed": 300002,
+      "stage": "development",
+      "steps": 430,
+      "success": true,
+      "termination_reason": "native_success"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 2,
+      "method": "fixed50",
+      "physics": 82976,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "5b27c8e581b655183e74c3cbc19c917d2a2d92d605d0b428df180e1417015c5c",
+        "events.jsonl.gz": "973fe715680586066c02ec88877076499e7f4c48aeaf4f35e598f17f6ce4d549",
+        "record.json": "ecf721a4d84c2811083279d5dad55c47960821b6cd1a56d35516af0b349725e5"
+      },
+      "scene_seed": 300002,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 2,
+      "index": 3,
+      "method": "pace",
+      "physics": 33377,
+      "queries": 21,
+      "raw_sha256": {
+        "chunks.npz": "740b223ceb47c837313eeb710a9e23c83f27edb23438ca1d337112461bfb7381",
+        "events.jsonl.gz": "dac3b48338b0b8c001a22d0d70abb319a4345efaf6ad87e3d54c3fda56ac2e4d",
+        "record.json": "ca2a9f3f4dc003fa76d8619c33c260d0379463e8a727c7865bc34cf430649fac"
+      },
+      "scene_seed": 300003,
+      "stage": "development",
+      "steps": 461,
+      "success": true,
+      "termination_reason": "native_success"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 3,
+      "method": "fixed50",
+      "physics": 80558,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "8caa67de3bbb8d45f5200d57e5ca7d3edac3ac990a503d55f8c2b27ddbf630d1",
+        "events.jsonl.gz": "4917c3e5d7d60e278ffbd08b922e1bebea57f0e11ed1f8a9d3acca233ac0e44a",
+        "record.json": "d11f62372cccc4083b0743b323201b5364abb39ec34c142f3e0fd7fb863e487b"
+      },
+      "scene_seed": 300003,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 2,
+      "index": 4,
+      "method": "pace",
+      "physics": 83410,
+      "queries": 54,
+      "raw_sha256": {
+        "chunks.npz": "7524f8d432215b65ae3c4cd4e188102416b45f3d9f0902e5be7cd39865ed32ff",
+        "events.jsonl.gz": "c4ec06a5ad05e82c0719e2de28c0b8725ecc1294bbedd83714c92dcd85ac11eb",
+        "record.json": "47095b5f8377c5e41fdb010f0c30564c5e4c2402482aa53bf7cc94d8db5c62f0"
+      },
+      "scene_seed": 300004,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 4,
+      "method": "fixed50",
+      "physics": 76717,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "7380b0ce54ead1cfa8bbb4fe9767c9a86f65568f65903ea6279c4ed831de94c2",
+        "events.jsonl.gz": "0974c56796fef520fa487568936adb51397078bcd2e0a605a4b1f02d5a4425d5",
+        "record.json": "d1f57178d68a3ff3b1f23c8af9dc7c398b2dc8662cee21ee9207f5c0768c0623"
+      },
+      "scene_seed": 300004,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 2,
+      "index": 5,
+      "method": "pace",
+      "physics": 75154,
+      "queries": 53,
+      "raw_sha256": {
+        "chunks.npz": "a4c75e56d3125a85b77d95b334badf51e38796d0afe289376466f56bef160431",
+        "events.jsonl.gz": "9bdf44a5d8dd6ea38cb8f3e97cf5bfe0cfebfd8f9a97de7695172419c851bfbb",
+        "record.json": "7d0f9749f1dec21e61fbb135dd9741982f91392e8f55e0a8b3af6bf094f5ac15"
+      },
+      "scene_seed": 300005,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 5,
+      "method": "fixed50",
+      "physics": 78883,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "2566dcc790c4c8be9397a074e7c73f61ec97c9ca6bb6a1ddab06ea0ecb987f41",
+        "events.jsonl.gz": "3199420b73bf7788b51f4c893a96c8a0c2e587c821f09054b4a5734ff41a2637",
+        "record.json": "ee77c4b0d35b804647d5cbed7f34452a1f6d375b2bcf4a77d51bd2a65d649880"
+      },
+      "scene_seed": 300005,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 6,
+      "method": "pace",
+      "physics": 32078,
+      "queries": 18,
+      "raw_sha256": {
+        "chunks.npz": "8cbc9659c0ca9ad452441d4d8704fc20387889b385b534157487c7a58e37abc9",
+        "events.jsonl.gz": "7c893e31f3c8f4bdaa10828dddc5706957fa4a8edb8361c1a8a1039e599de0dd",
+        "record.json": "1f544f43d3474331b349dc624cd35617344667ccea0f7e09cb3596104a139ab1"
+      },
+      "scene_seed": 300006,
+      "stage": "development",
+      "steps": 463,
+      "success": true,
+      "termination_reason": "native_success"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 6,
+      "method": "fixed50",
+      "physics": 77010,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "6952e18104f59c8fdbfe76b4ac8644cd3a56bb364fef0e77c39511ea085f5674",
+        "events.jsonl.gz": "a92a9a57500f07ef2a272bb8cdb6b0604624969c56ace8d5c7f3ce676ce1b414",
+        "record.json": "b823d1881521b5253ae7d7fbe18d048c7c059c28f6e1cd602e9f65461b6a9cec"
+      },
+      "scene_seed": 300006,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 3,
+      "index": 7,
+      "method": "pace",
+      "physics": 67158,
+      "queries": 67,
+      "raw_sha256": {
+        "chunks.npz": "eb67d77ac8563ec3ef60fed83b5720ca95d03caa18a9c61004e900dfb18cc717",
+        "events.jsonl.gz": "777730c71f99aa51fee835d7611b2e3b376e3e0bc6a0bd4e059734624e06e77f",
+        "record.json": "deb3c01480fa0e38492af0ce6105098be324b3ca0df99ba93c340d740316c335"
+      },
+      "scene_seed": 300007,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 7,
+      "method": "fixed50",
+      "physics": 78003,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "aa74df11aca45f44806cbe377e61a1be1af521c83608edd05d8332f3f65e9a77",
+        "events.jsonl.gz": "b087738b09a1054497554d685d9dfd7dd9ed3952f2e4f52d644b6cbbb04d3f7f",
+        "record.json": "b79b63f13b098c46ae3471c9d6a9d5c197220c63171af2357ae5bff76b59e831"
+      },
+      "scene_seed": 300007,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 2,
+      "index": 8,
+      "method": "pace",
+      "physics": 75486,
+      "queries": 57,
+      "raw_sha256": {
+        "chunks.npz": "440eab60e1088787d7d175c3bf47e9e75004adc5c84b74ee313b281fe54d69f6",
+        "events.jsonl.gz": "6135ee420393853344804500af5978e7edccd08d0aaa4e4d05cb76778afbaeb5",
+        "record.json": "349967669a7be854364831a9b3d5b48100c4d2f49e602801f0b2f2ddc6846b3d"
+      },
+      "scene_seed": 300008,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 2,
+      "index": 8,
+      "method": "fixed50",
+      "physics": 76127,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "06e75e678480f747765dde8355d0a7f3c92b27cb7871d22ffec4bcb0287e405e",
+        "events.jsonl.gz": "03d513b51e6f0863b1bf90c4331ac64d32d4ea255ddee4c1fb7b083eeeb91764",
+        "record.json": "d6e052c1a2c578cb5e5953519f2b0f3c39ac446c848f71d7b7b992b2d3cf072f"
+      },
+      "scene_seed": 300008,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 9,
+      "method": "pace",
+      "physics": 33940,
+      "queries": 23,
+      "raw_sha256": {
+        "chunks.npz": "bceded40d1b8b7758d1a65430c8ecc1085061502e56e440509708fb1ce1f6d1d",
+        "events.jsonl.gz": "84c73bf320d5e96ff430b6ea499651120f4b4768d79a92e0eb9c6c33d609b743",
+        "record.json": "224be9f1325239b12b5bf99faab88361f5211fef26d2b0ccb7df340c4a9f4249"
+      },
+      "scene_seed": 300009,
+      "stage": "development",
+      "steps": 475,
+      "success": true,
+      "termination_reason": "native_success"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 9,
+      "method": "fixed50",
+      "physics": 77600,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "758e9307adcc18c818b92bd4f1f41d73c64db7c3e9131d5266c6e051a5846235",
+        "events.jsonl.gz": "8cb28a14c339f38e769672e3d3a44c0f8e9f805ff6aea013c24462d480b21bf0",
+        "record.json": "324ba7a4d4b341e852814a79627daa52c9a96e268b0b3dbf39dd865b5996463b"
+      },
+      "scene_seed": 300009,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 10,
+      "method": "pace",
+      "physics": 84691,
+      "queries": 55,
+      "raw_sha256": {
+        "chunks.npz": "6d287553d71f9c781516bb08795c6bff28d14d197addf55ab2edf388c3abd840",
+        "events.jsonl.gz": "cef0cfbd6ea66a7562ab398c482a5c19f062e5b4ef6a1a4520a2d5f4271b16be",
+        "record.json": "82a7710b288b1fc4a885ea8448f2b259417f583ade14a748ccf7d209e101d9f1"
+      },
+      "scene_seed": 300010,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 10,
+      "method": "fixed50",
+      "physics": 80835,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "59d50c88868aed6a13fff43a82c7246ebcf33b6d92e9d30bab3f011c3d4b4cea",
+        "events.jsonl.gz": "d4c0264dd13f2b743b8e3788f18dc5a8f29f161ac8f567052540d2380cf9870f",
+        "record.json": "9badff68380b6194f88b4fa02f4f4004f3ecdcf79100f2ebd660f5e4507a37a2"
+      },
+      "scene_seed": 300010,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 11,
+      "method": "pace",
+      "physics": 67689,
+      "queries": 56,
+      "raw_sha256": {
+        "chunks.npz": "b687c6aa9979515ac6633f95e9a9f01a178463feb1a12e5056173204f8964ef2",
+        "events.jsonl.gz": "c8d1875d843c69b1161c86125b55ca18f932bf3b4c316fa8e2b8dc031825cab9",
+        "record.json": "4a96ea0885f6b03a97732b1bd3f6d7ebf6a753226a39c71313cb390697342300"
+      },
+      "scene_seed": 300011,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 11,
+      "method": "fixed50",
+      "physics": 84592,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "20a4f72913bfd972e68fce5b6284da670b04582f1ace0657046f3da66182f5ee",
+        "events.jsonl.gz": "23a2176d764a938af214396ddb506adc9ea5e7afa5fefa8e5fe5e7dc3631d0ff",
+        "record.json": "3a9b1d1ebfe05069a09d276886bbfc2bcaaf73e6fafa6c42b7d1d4e6c53ee650"
+      },
+      "scene_seed": 300011,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 3,
+      "index": 12,
+      "method": "pace",
+      "physics": 70048,
+      "queries": 42,
+      "raw_sha256": {
+        "chunks.npz": "ac146af7daab2e5e5137936d86d0b65e5d0d51c87f4beb94e2f0965bf536c7b8",
+        "events.jsonl.gz": "a1b6b5baf22416d73a24c1473feca6df3747368a4126bf9284dff67395192178",
+        "record.json": "7dea2cdc0668f5dfcade7b206d70c63f611fdb9e2abd06f66ec76ee58f831f3e"
+      },
+      "scene_seed": 300012,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 12,
+      "method": "fixed50",
+      "physics": 77115,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "5a0079aa3f505ed34b85934828bad79136e2f1ff77ae6ebac7cffbf130273c02",
+        "events.jsonl.gz": "a750a90c0ac2ae54f7f410d6e8e5bde8515d5aa49840ef8847aee36fa1c1beca",
+        "record.json": "76d6dcec9d4f6434452c835a829e2edaca40b35567fb5b35f4e9f7a44abc6747"
+      },
+      "scene_seed": 300012,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 13,
+      "method": "pace",
+      "physics": 31668,
+      "queries": 20,
+      "raw_sha256": {
+        "chunks.npz": "4ab252048cc21499cb6b545cd53b0963335c7a0ff077e470d54675b119efec8a",
+        "events.jsonl.gz": "4e37402824dd4cb5b44ffe3c9ca1fca483b12556eb9d46637a7ffe6ae70e47ae",
+        "record.json": "9c5ed63b7ecbeeb736afcaec1cf8b854e73c44c288b03224e79e44d4189fb104"
+      },
+      "scene_seed": 300013,
+      "stage": "development",
+      "steps": 452,
+      "success": true,
+      "termination_reason": "native_success"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 13,
+      "method": "fixed50",
+      "physics": 73845,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "1afe30257abe354c34bdd593408825c68e1d152426bbd62f08779f0359af3fd1",
+        "events.jsonl.gz": "cab2f7fc32cad15dad5f370e683b5927d6922cd83c6a51b760071daa55bed915",
+        "record.json": "08440cf9ad25ea48684e3f108bb7fc780a3cbfc5b6bae9a2f9c9c2c4db03d525"
+      },
+      "scene_seed": 300013,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    }
+  ],
+  "fit_stage": "development",
+  "fitted_quantity": "six-coordinate absolute error boxes with per-band development scene maxima",
+  "frozen_utc": "2026-12-02T16:46:54+00:00",
+  "scene_cache_sha256": "12ac49e3913308901113cc8ddd9f71f0987ce8c9ebd83f03c308c759bdbeb939",
+  "source_sha256": {
+    "cac_geometry/certificates.py": "61ac0ed40c30a1aaef44b2314790f1790416e9493cb8e93f72d03804982c87ff",
+    "cac_geometry/relative_pose.py": "ed9732027ab90cc99bc56fb110cbb77678226a03d9aee9993a7dcaf616664cc2",
+    "cac_geometry_shadow/PROTOCOL.md": "223a0148f9a0e5e346cf6e211e44b2e87f723cb63059d8c9f33885ce3320410c",
+    "cac_geometry_shadow/analysis.py": "24308ec4e4f6895aa25aef6705af82e25c179ba18423830728b69ea50c72d1a4",
+    "cac_geometry_shadow/analysis_rules.json": "db61cffc5c29e20091220f641701cbe051388c74972bbe627272f97c8692a9b4",
+    "cac_geometry_shadow/collect_design.py": "03b87f3ce1dba524b9ca52dc892ec0bcab212dccd5e13d3efdfdb74d2fc7649c",
+    "cac_geometry_shadow/collect_rollout.py": "a3be12cd62a653a248a5455aefd51f424fa52026bfc651729ae7152b7fa64ff4",
+    "cac_geometry_shadow/collect_telemetry.py": "b0cc0c640a49100675eb3b792885fc0371c76384255c142526140965fa6e3365",
+    "cac_geometry_shadow/shadow_audit.py": "dab607adafb421b9a7c94c56baf6e8f75f430390dcd5805b235ba9df882a74f5",
+    "cac_geometry_shadow/shadow_model.py": "aeeb1a712913199617da5c0d9f7b672ad8057ecae5f168e272fc45cd10d5efb0",
+    "pace_robotwin/controller/kinematics.py": "4580533a9ad8afaac0ad4eb5b33b3ef99a93d30656e71b3b8790101efa2e42e5",
+    "pace_robotwin/vendor/RoboTwin-PACE/assets/embodiments/aloha-agilex/config.yml": "a4f043d2d4b44cca5ec47fb498a3194da3f87ff9530dcbfdcee1539a44423d57",
+    "pace_robotwin/vendor/RoboTwin-PACE/assets/embodiments/aloha-agilex/urdf/arx5_description_isaac.urdf": "097c59fb19a7b482249c6097df8319586ea7cfd268c015516f103b289a7e761a"
+  },
+  "spec_v1_1_sha256": "77289b61c0e34dbd81251ce50ea3fbca3a84d213f127914d05f29a2cd2bdfa7d",
+  "started_utc": "2026-12-02T16:38:46+00:00",
+  "version": 1
+}
