@@ -1,0 +1,24 @@
+{
+  "checked_beijing": "2026-12-02T19:37:58+08:00",
+  "index": 1,
+  "methods": {
+    "fixed50": {
+      "negative_support_normals_toward_body0": 0,
+      "physics": 32908,
+      "positive_support_normals_toward_body0": 480,
+      "queries": 10,
+      "steps": 457,
+      "success": true
+    },
+    "pace": {
+      "negative_support_normals_toward_body0": 0,
+      "physics": 32694,
+      "positive_support_normals_toward_body0": 480,
+      "queries": 21,
+      "steps": 454,
+      "success": true
+    }
+  },
+  "scene_seed": 300001,
+  "status": "passed"
+}

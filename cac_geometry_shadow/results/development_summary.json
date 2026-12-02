@@ -1,0 +1,2268 @@
+{
+  "available_frozen_bands": 3,
+  "calibration_sha256": "0be344ea4bbf91d821cfd3b34543f174b2fd48d54a5031d5f9b0c62e6512ea83",
+  "chosen_examples": {
+    "First allowed event": [
+      3,
+      "pace",
+      14
+    ],
+    "First disagreement observed without event": [
+      3,
+      "pace",
+      13
+    ],
+    "First eligible query": [
+      2,
+      "pace",
+      11
+    ]
+  },
+  "cpu_timing_median_s": {
+    "sampled_geometry_and_baselines": 0.014022507995832711,
+    "start_screen_and_nominal_fk": 0.044563721006852575
+  },
+  "diagnostic": null,
+  "episodes": [
+    {
+      "eligible_queries": 1,
+      "index": 2,
+      "method": "pace",
+      "physics": 29368,
+      "queries": 23,
+      "raw_sha256": {
+        "chunks.npz": "22d834a0a1b9efa69854a8873b402d262b0264984cc9289021a375ca31404e86",
+        "events.jsonl.gz": "6971e737173f725735b3ae59c4d69fc8b47e32d1d16629af6a6332a1aa5b37a4",
+        "record.json": "c1187eef2a6b79997315061e873d676138bb5b22f53fdbae4a8812139fbb861c"
+      },
+      "scene_seed": 300002,
+      "stage": "development",
+      "steps": 430,
+      "success": true,
+      "termination_reason": "native_success"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 2,
+      "method": "fixed50",
+      "physics": 82976,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "5b27c8e581b655183e74c3cbc19c917d2a2d92d605d0b428df180e1417015c5c",
+        "events.jsonl.gz": "973fe715680586066c02ec88877076499e7f4c48aeaf4f35e598f17f6ce4d549",
+        "record.json": "ecf721a4d84c2811083279d5dad55c47960821b6cd1a56d35516af0b349725e5"
+      },
+      "scene_seed": 300002,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 2,
+      "index": 3,
+      "method": "pace",
+      "physics": 33377,
+      "queries": 21,
+      "raw_sha256": {
+        "chunks.npz": "740b223ceb47c837313eeb710a9e23c83f27edb23438ca1d337112461bfb7381",
+        "events.jsonl.gz": "dac3b48338b0b8c001a22d0d70abb319a4345efaf6ad87e3d54c3fda56ac2e4d",
+        "record.json": "ca2a9f3f4dc003fa76d8619c33c260d0379463e8a727c7865bc34cf430649fac"
+      },
+      "scene_seed": 300003,
+      "stage": "development",
+      "steps": 461,
+      "success": true,
+      "termination_reason": "native_success"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 3,
+      "method": "fixed50",
+      "physics": 80558,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "8caa67de3bbb8d45f5200d57e5ca7d3edac3ac990a503d55f8c2b27ddbf630d1",
+        "events.jsonl.gz": "4917c3e5d7d60e278ffbd08b922e1bebea57f0e11ed1f8a9d3acca233ac0e44a",
+        "record.json": "d11f62372cccc4083b0743b323201b5364abb39ec34c142f3e0fd7fb863e487b"
+      },
+      "scene_seed": 300003,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 2,
+      "index": 4,
+      "method": "pace",
+      "physics": 83410,
+      "queries": 54,
+      "raw_sha256": {
+        "chunks.npz": "7524f8d432215b65ae3c4cd4e188102416b45f3d9f0902e5be7cd39865ed32ff",
+        "events.jsonl.gz": "c4ec06a5ad05e82c0719e2de28c0b8725ecc1294bbedd83714c92dcd85ac11eb",
+        "record.json": "47095b5f8377c5e41fdb010f0c30564c5e4c2402482aa53bf7cc94d8db5c62f0"
+      },
+      "scene_seed": 300004,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 4,
+      "method": "fixed50",
+      "physics": 76717,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "7380b0ce54ead1cfa8bbb4fe9767c9a86f65568f65903ea6279c4ed831de94c2",
+        "events.jsonl.gz": "0974c56796fef520fa487568936adb51397078bcd2e0a605a4b1f02d5a4425d5",
+        "record.json": "d1f57178d68a3ff3b1f23c8af9dc7c398b2dc8662cee21ee9207f5c0768c0623"
+      },
+      "scene_seed": 300004,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 2,
+      "index": 5,
+      "method": "pace",
+      "physics": 75154,
+      "queries": 53,
+      "raw_sha256": {
+        "chunks.npz": "a4c75e56d3125a85b77d95b334badf51e38796d0afe289376466f56bef160431",
+        "events.jsonl.gz": "9bdf44a5d8dd6ea38cb8f3e97cf5bfe0cfebfd8f9a97de7695172419c851bfbb",
+        "record.json": "7d0f9749f1dec21e61fbb135dd9741982f91392e8f55e0a8b3af6bf094f5ac15"
+      },
+      "scene_seed": 300005,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 5,
+      "method": "fixed50",
+      "physics": 78883,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "2566dcc790c4c8be9397a074e7c73f61ec97c9ca6bb6a1ddab06ea0ecb987f41",
+        "events.jsonl.gz": "3199420b73bf7788b51f4c893a96c8a0c2e587c821f09054b4a5734ff41a2637",
+        "record.json": "ee77c4b0d35b804647d5cbed7f34452a1f6d375b2bcf4a77d51bd2a65d649880"
+      },
+      "scene_seed": 300005,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 6,
+      "method": "pace",
+      "physics": 32078,
+      "queries": 18,
+      "raw_sha256": {
+        "chunks.npz": "8cbc9659c0ca9ad452441d4d8704fc20387889b385b534157487c7a58e37abc9",
+        "events.jsonl.gz": "7c893e31f3c8f4bdaa10828dddc5706957fa4a8edb8361c1a8a1039e599de0dd",
+        "record.json": "1f544f43d3474331b349dc624cd35617344667ccea0f7e09cb3596104a139ab1"
+      },
+      "scene_seed": 300006,
+      "stage": "development",
+      "steps": 463,
+      "success": true,
+      "termination_reason": "native_success"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 6,
+      "method": "fixed50",
+      "physics": 77010,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "6952e18104f59c8fdbfe76b4ac8644cd3a56bb364fef0e77c39511ea085f5674",
+        "events.jsonl.gz": "a92a9a57500f07ef2a272bb8cdb6b0604624969c56ace8d5c7f3ce676ce1b414",
+        "record.json": "b823d1881521b5253ae7d7fbe18d048c7c059c28f6e1cd602e9f65461b6a9cec"
+      },
+      "scene_seed": 300006,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 3,
+      "index": 7,
+      "method": "pace",
+      "physics": 67158,
+      "queries": 67,
+      "raw_sha256": {
+        "chunks.npz": "eb67d77ac8563ec3ef60fed83b5720ca95d03caa18a9c61004e900dfb18cc717",
+        "events.jsonl.gz": "777730c71f99aa51fee835d7611b2e3b376e3e0bc6a0bd4e059734624e06e77f",
+        "record.json": "deb3c01480fa0e38492af0ce6105098be324b3ca0df99ba93c340d740316c335"
+      },
+      "scene_seed": 300007,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 7,
+      "method": "fixed50",
+      "physics": 78003,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "aa74df11aca45f44806cbe377e61a1be1af521c83608edd05d8332f3f65e9a77",
+        "events.jsonl.gz": "b087738b09a1054497554d685d9dfd7dd9ed3952f2e4f52d644b6cbbb04d3f7f",
+        "record.json": "b79b63f13b098c46ae3471c9d6a9d5c197220c63171af2357ae5bff76b59e831"
+      },
+      "scene_seed": 300007,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 2,
+      "index": 8,
+      "method": "pace",
+      "physics": 75486,
+      "queries": 57,
+      "raw_sha256": {
+        "chunks.npz": "440eab60e1088787d7d175c3bf47e9e75004adc5c84b74ee313b281fe54d69f6",
+        "events.jsonl.gz": "6135ee420393853344804500af5978e7edccd08d0aaa4e4d05cb76778afbaeb5",
+        "record.json": "349967669a7be854364831a9b3d5b48100c4d2f49e602801f0b2f2ddc6846b3d"
+      },
+      "scene_seed": 300008,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 2,
+      "index": 8,
+      "method": "fixed50",
+      "physics": 76127,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "06e75e678480f747765dde8355d0a7f3c92b27cb7871d22ffec4bcb0287e405e",
+        "events.jsonl.gz": "03d513b51e6f0863b1bf90c4331ac64d32d4ea255ddee4c1fb7b083eeeb91764",
+        "record.json": "d6e052c1a2c578cb5e5953519f2b0f3c39ac446c848f71d7b7b992b2d3cf072f"
+      },
+      "scene_seed": 300008,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 9,
+      "method": "pace",
+      "physics": 33940,
+      "queries": 23,
+      "raw_sha256": {
+        "chunks.npz": "bceded40d1b8b7758d1a65430c8ecc1085061502e56e440509708fb1ce1f6d1d",
+        "events.jsonl.gz": "84c73bf320d5e96ff430b6ea499651120f4b4768d79a92e0eb9c6c33d609b743",
+        "record.json": "224be9f1325239b12b5bf99faab88361f5211fef26d2b0ccb7df340c4a9f4249"
+      },
+      "scene_seed": 300009,
+      "stage": "development",
+      "steps": 475,
+      "success": true,
+      "termination_reason": "native_success"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 9,
+      "method": "fixed50",
+      "physics": 77600,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "758e9307adcc18c818b92bd4f1f41d73c64db7c3e9131d5266c6e051a5846235",
+        "events.jsonl.gz": "8cb28a14c339f38e769672e3d3a44c0f8e9f805ff6aea013c24462d480b21bf0",
+        "record.json": "324ba7a4d4b341e852814a79627daa52c9a96e268b0b3dbf39dd865b5996463b"
+      },
+      "scene_seed": 300009,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 10,
+      "method": "pace",
+      "physics": 84691,
+      "queries": 55,
+      "raw_sha256": {
+        "chunks.npz": "6d287553d71f9c781516bb08795c6bff28d14d197addf55ab2edf388c3abd840",
+        "events.jsonl.gz": "cef0cfbd6ea66a7562ab398c482a5c19f062e5b4ef6a1a4520a2d5f4271b16be",
+        "record.json": "82a7710b288b1fc4a885ea8448f2b259417f583ade14a748ccf7d209e101d9f1"
+      },
+      "scene_seed": 300010,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 10,
+      "method": "fixed50",
+      "physics": 80835,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "59d50c88868aed6a13fff43a82c7246ebcf33b6d92e9d30bab3f011c3d4b4cea",
+        "events.jsonl.gz": "d4c0264dd13f2b743b8e3788f18dc5a8f29f161ac8f567052540d2380cf9870f",
+        "record.json": "9badff68380b6194f88b4fa02f4f4004f3ecdcf79100f2ebd660f5e4507a37a2"
+      },
+      "scene_seed": 300010,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 11,
+      "method": "pace",
+      "physics": 67689,
+      "queries": 56,
+      "raw_sha256": {
+        "chunks.npz": "b687c6aa9979515ac6633f95e9a9f01a178463feb1a12e5056173204f8964ef2",
+        "events.jsonl.gz": "c8d1875d843c69b1161c86125b55ca18f932bf3b4c316fa8e2b8dc031825cab9",
+        "record.json": "4a96ea0885f6b03a97732b1bd3f6d7ebf6a753226a39c71313cb390697342300"
+      },
+      "scene_seed": 300011,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 11,
+      "method": "fixed50",
+      "physics": 84592,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "20a4f72913bfd972e68fce5b6284da670b04582f1ace0657046f3da66182f5ee",
+        "events.jsonl.gz": "23a2176d764a938af214396ddb506adc9ea5e7afa5fefa8e5fe5e7dc3631d0ff",
+        "record.json": "3a9b1d1ebfe05069a09d276886bbfc2bcaaf73e6fafa6c42b7d1d4e6c53ee650"
+      },
+      "scene_seed": 300011,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 3,
+      "index": 12,
+      "method": "pace",
+      "physics": 70048,
+      "queries": 42,
+      "raw_sha256": {
+        "chunks.npz": "ac146af7daab2e5e5137936d86d0b65e5d0d51c87f4beb94e2f0965bf536c7b8",
+        "events.jsonl.gz": "a1b6b5baf22416d73a24c1473feca6df3747368a4126bf9284dff67395192178",
+        "record.json": "7dea2cdc0668f5dfcade7b206d70c63f611fdb9e2abd06f66ec76ee58f831f3e"
+      },
+      "scene_seed": 300012,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 12,
+      "method": "fixed50",
+      "physics": 77115,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "5a0079aa3f505ed34b85934828bad79136e2f1ff77ae6ebac7cffbf130273c02",
+        "events.jsonl.gz": "a750a90c0ac2ae54f7f410d6e8e5bde8515d5aa49840ef8847aee36fa1c1beca",
+        "record.json": "76d6dcec9d4f6434452c835a829e2edaca40b35567fb5b35f4e9f7a44abc6747"
+      },
+      "scene_seed": 300012,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 13,
+      "method": "pace",
+      "physics": 31668,
+      "queries": 20,
+      "raw_sha256": {
+        "chunks.npz": "4ab252048cc21499cb6b545cd53b0963335c7a0ff077e470d54675b119efec8a",
+        "events.jsonl.gz": "4e37402824dd4cb5b44ffe3c9ca1fca483b12556eb9d46637a7ffe6ae70e47ae",
+        "record.json": "9c5ed63b7ecbeeb736afcaec1cf8b854e73c44c288b03224e79e44d4189fb104"
+      },
+      "scene_seed": 300013,
+      "stage": "development",
+      "steps": 452,
+      "success": true,
+      "termination_reason": "native_success"
+    },
+    {
+      "eligible_queries": 1,
+      "index": 13,
+      "method": "fixed50",
+      "physics": 73845,
+      "queries": 24,
+      "raw_sha256": {
+        "chunks.npz": "1afe30257abe354c34bdd593408825c68e1d152426bbd62f08779f0359af3fd1",
+        "events.jsonl.gz": "cab2f7fc32cad15dad5f370e683b5927d6922cd83c6a51b760071daa55bed915",
+        "record.json": "08440cf9ad25ea48684e3f108bb7fc780a3cbfc5b6bae9a2f9c9c2c4db03d525"
+      },
+      "scene_seed": 300013,
+      "stage": "development",
+      "steps": 1200,
+      "success": false,
+      "termination_reason": "step_limit"
+    }
+  ],
+  "exclusion_reasons_by_execution_method": {
+    "fixed50": {
+      "bilateral_green_grasp_unverified": 1,
+      "green_not_lifted": 101,
+      "insufficient_prequery_history": 5,
+      "outside_registered_approach_radius": 155,
+      "red_green_already_in_contact": 20,
+      "red_top_not_near_horizontal": 1
+    },
+    "pace": {
+      "bilateral_green_grasp_unverified": 5,
+      "green_not_lifted": 211,
+      "insufficient_prequery_history": 5,
+      "outside_registered_approach_radius": 189,
+      "red_green_already_in_contact": 58,
+      "red_top_not_near_horizontal": 1
+    }
+  },
+  "finished_utc": "2026-12-02T16:55:06+00:00",
+  "metrics_by_observed_execution_method": {
+    "fixed50": {
+      "barrier_scenes": {
+        "allowed": [
+          12
+        ],
+        "unknown": [
+          6,
+          8,
+          13
+        ]
+      },
+      "coverage": {
+        "band_substep_totals": [
+          {
+            "candidates": 2324,
+            "covered": 2324,
+            "scorable": 2324,
+            "valid": 2324
+          },
+          {
+            "candidates": 2100,
+            "covered": 2100,
+            "scorable": 2100,
+            "valid": 2100
+          },
+          {
+            "candidates": 1468,
+            "covered": 1468,
+            "scorable": 1468,
+            "valid": 1468
+          },
+          {
+            "candidates": 0,
+            "covered": 0,
+            "scorable": 0,
+            "valid": 0
+          }
+        ],
+        "eligible_scene_count": 4,
+        "macro_scene_substep_coverage": 1.0,
+        "simultaneous_by_scene": {
+          "6": {
+            "candidates": 1570,
+            "covered": 1570,
+            "scorable": 1570,
+            "state": "all_candidate_substeps_covered",
+            "valid": 1570
+          },
+          "8": {
+            "candidates": 2513,
+            "covered": 2513,
+            "scorable": 2513,
+            "state": "all_candidate_substeps_covered",
+            "valid": 2513
+          },
+          "12": {
+            "candidates": 185,
+            "covered": 185,
+            "scorable": 185,
+            "state": "all_candidate_substeps_covered",
+            "valid": 185
+          },
+          "13": {
+            "candidates": 1624,
+            "covered": 1624,
+            "scorable": 1624,
+            "state": "all_candidate_substeps_covered",
+            "valid": 1624
+          }
+        },
+        "simultaneous_scene_conclusive": 4,
+        "simultaneous_scene_covered": 4,
+        "substep_coverage": 1.0,
+        "substep_observed_misses": 0,
+        "substep_totals": {
+          "candidates": 5892,
+          "covered": 5892,
+          "endpoint_candidates": 84,
+          "endpoint_covered": 84,
+          "endpoint_scorable": 84,
+          "scorable": 5892,
+          "valid": 5892
+        },
+        "unscorable_candidate_substeps": 0
+      },
+      "eligible_queries": 5,
+      "eligible_query_exposure_native_commands": 250,
+      "eligible_query_full_native_commands": 250,
+      "eligible_query_issued_physics_substeps": 12838,
+      "eligible_relations_with_50_complete_commands": 5,
+      "empirical_first_stop": {
+        "near_top_center_outside_lateral_inset": 5,
+        "possible_finite_box_contact": 2
+      },
+      "entered_scenes": [
+        6,
+        8,
+        12,
+        13
+      ],
+      "exposure_ends": {
+        "requery": 5
+      },
+      "first_barriers": {
+        "allowed": 1,
+        "unknown": 4
+      },
+      "horizon_metrics": {
+        "center": {
+          "deduced_h_counts": {
+            "0": 2,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "eligible_queries": 5,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 1,
+              "includes_event": 0,
+              "median_event_step_minus_h": 5.0,
+              "median_physics_s_lead_for_early_stops": 0.7440000353381038,
+              "observed_events": 1,
+              "scenes": [
+                12
+              ],
+              "stops_before_event": 1
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 3,
+          "lateral_policy_outside_sampled_substeps": 48,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 3,
+            "zero_actions": 2
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 1551,
+          "scorable_coverage_physics_substeps": 1551
+        },
+        "fixed50": {
+          "deduced_h_counts": {
+            "50": 5
+          },
+          "eligible_queries": 5,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 1,
+              "median_event_step_minus_h": -45.0,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 1,
+              "scenes": [
+                12
+              ],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 1,
+          "lateral_policy_outside_sampled_substeps": 754,
+          "observed_outcomes": {
+            "allowed_barrier_inside": 1,
+            "unknown_barrier_inside": 4
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 5897,
+          "scorable_coverage_physics_substeps": 5892
+        },
+        "geometry": {
+          "deduced_h_counts": {
+            "0": 2,
+            "3": 1,
+            "4": 1,
+            "6": 1
+          },
+          "eligible_queries": 5,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 1,
+              "includes_event": 0,
+              "median_event_step_minus_h": 5.0,
+              "median_physics_s_lead_for_early_stops": 0.7440000353381038,
+              "observed_events": 1,
+              "scenes": [
+                12
+              ],
+              "stops_before_event": 1
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 3,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 3,
+            "zero_actions": 2
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 1314,
+          "scorable_coverage_physics_substeps": 1314
+        },
+        "matched_constant": {
+          "deduced_h_counts": {
+            "4": 5
+          },
+          "eligible_queries": 5,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 1,
+              "includes_event": 0,
+              "median_event_step_minus_h": 1.0,
+              "median_physics_s_lead_for_early_stops": 0.144000006839633,
+              "observed_events": 1,
+              "scenes": [
+                12
+              ],
+              "stops_before_event": 1
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 5,
+          "lateral_policy_outside_sampled_substeps": 167,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 5
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 1910,
+          "scorable_coverage_physics_substeps": 1910
+        },
+        "nominal": {
+          "deduced_h_counts": {
+            "0": 1,
+            "3": 1,
+            "4": 1,
+            "11": 1,
+            "28": 1
+          },
+          "eligible_queries": 5,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 1,
+              "includes_event": 0,
+              "median_event_step_minus_h": 5.0,
+              "median_physics_s_lead_for_early_stops": 0.7440000353381038,
+              "observed_events": 1,
+              "scenes": [
+                12
+              ],
+              "stops_before_event": 1
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 4,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 4,
+            "zero_actions": 1
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 3214,
+          "scorable_coverage_physics_substeps": 3214
+        },
+        "pace": {
+          "deduced_h_counts": {
+            "10": 1,
+            "13": 1,
+            "16": 1,
+            "32": 1,
+            "50": 1
+          },
+          "eligible_queries": 5,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 1,
+              "median_event_step_minus_h": -8.0,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 1,
+              "scenes": [
+                12
+              ],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 3,
+          "lateral_policy_outside_sampled_substeps": 754,
+          "observed_outcomes": {
+            "allowed_barrier_inside": 1,
+            "no_barrier_observed_full_prefix": 2,
+            "unknown_barrier_inside": 2
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 4889,
+          "scorable_coverage_physics_substeps": 4886
+        },
+        "without_capture": {
+          "deduced_h_counts": {
+            "0": 2,
+            "3": 1,
+            "4": 1,
+            "6": 1
+          },
+          "eligible_queries": 5,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 1,
+              "includes_event": 0,
+              "median_event_step_minus_h": 5.0,
+              "median_physics_s_lead_for_early_stops": 0.7440000353381038,
+              "observed_events": 1,
+              "scenes": [
+                12
+              ],
+              "stops_before_event": 1
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 3,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 3,
+            "zero_actions": 2
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 1314,
+          "scorable_coverage_physics_substeps": 1314
+        }
+      },
+      "native_commands_all_phases": 14400,
+      "native_episodes": 12,
+      "native_successes_descriptive": 0,
+      "paired_horizon_comparisons": {
+        "center": {
+          "baseline_mean_h_equal_scene_weight": 3.0,
+          "different_query_pairs": 2,
+          "eligible_query_pairs": 5,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": 2.5,
+          "geometry_shorter": 2,
+          "observability_counts": {
+            "difference_fully_observed_without_event": 2,
+            "equal": 3
+          },
+          "paired_scenes": 4,
+          "scene_ids_with_different_h": [
+            6,
+            13
+          ]
+        },
+        "fixed50": {
+          "baseline_mean_h_equal_scene_weight": 50.0,
+          "different_query_pairs": 5,
+          "eligible_query_pairs": 5,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": 2.5,
+          "geometry_shorter": 5,
+          "observability_counts": {
+            "allowed_event_in_difference": 1,
+            "unresolved_contact_or_mode_before_longer_end": 4
+          },
+          "paired_scenes": 4,
+          "scene_ids_with_different_h": [
+            6,
+            8,
+            12,
+            13
+          ]
+        },
+        "matched_constant": {
+          "baseline_mean_h_equal_scene_weight": 4.0,
+          "different_query_pairs": 4,
+          "eligible_query_pairs": 5,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 1,
+          "geometry_mean_h_equal_scene_weight": 2.5,
+          "geometry_shorter": 3,
+          "observability_counts": {
+            "difference_fully_observed_without_event": 4,
+            "equal": 1
+          },
+          "paired_scenes": 4,
+          "scene_ids_with_different_h": [
+            6,
+            8,
+            12
+          ]
+        },
+        "pace": {
+          "baseline_mean_h_equal_scene_weight": 20.0,
+          "different_query_pairs": 5,
+          "eligible_query_pairs": 5,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": 2.5,
+          "geometry_shorter": 5,
+          "observability_counts": {
+            "allowed_event_in_difference": 1,
+            "difference_fully_observed_without_event": 2,
+            "unresolved_contact_or_mode_before_longer_end": 2
+          },
+          "paired_scenes": 4,
+          "scene_ids_with_different_h": [
+            6,
+            8,
+            12,
+            13
+          ]
+        }
+      },
+      "physics_samples_after_first_barrier_or_terminal_partial_action": 6946,
+      "physics_substeps_all_phases": 944261,
+      "query_count_all_phases": 288,
+      "registered_scene_count": 12,
+      "same_chunk_unissued_native_commands": 0,
+      "strict_v1_1": {
+        "h_cert": 0,
+        "reasons": [
+          "no_verified_native_continuous_motion_bound",
+          "no_full_robot_and_scene_clearance_certificate",
+          "no_cross_contact_dynamics_certificate"
+        ],
+        "unknown_queries": 5
+      }
+    },
+    "pace": {
+      "barrier_scenes": {
+        "allowed": [
+          3,
+          5,
+          7,
+          10
+        ],
+        "unknown": [
+          4,
+          6,
+          8,
+          9,
+          11
+        ]
+      },
+      "coverage": {
+        "band_substep_totals": [
+          {
+            "candidates": 5355,
+            "covered": 5355,
+            "scorable": 5355,
+            "valid": 5355
+          },
+          {
+            "candidates": 7279,
+            "covered": 7279,
+            "scorable": 7279,
+            "valid": 7279
+          },
+          {
+            "candidates": 1255,
+            "covered": 1255,
+            "scorable": 1255,
+            "valid": 1255
+          },
+          {
+            "candidates": 0,
+            "covered": 0,
+            "scorable": 0,
+            "valid": 0
+          }
+        ],
+        "eligible_scene_count": 12,
+        "macro_scene_substep_coverage": 1.0,
+        "simultaneous_by_scene": {
+          "2": {
+            "candidates": 733,
+            "covered": 733,
+            "scorable": 733,
+            "state": "all_candidate_substeps_covered",
+            "valid": 733
+          },
+          "3": {
+            "candidates": 786,
+            "covered": 786,
+            "scorable": 786,
+            "state": "all_candidate_substeps_covered",
+            "valid": 786
+          },
+          "4": {
+            "candidates": 1276,
+            "covered": 1276,
+            "scorable": 1276,
+            "state": "all_candidate_substeps_covered",
+            "valid": 1276
+          },
+          "5": {
+            "candidates": 702,
+            "covered": 702,
+            "scorable": 702,
+            "state": "all_candidate_substeps_covered",
+            "valid": 702
+          },
+          "6": {
+            "candidates": 1637,
+            "covered": 1637,
+            "scorable": 1637,
+            "state": "all_candidate_substeps_covered",
+            "valid": 1637
+          },
+          "7": {
+            "candidates": 1028,
+            "covered": 1028,
+            "scorable": 1028,
+            "state": "all_candidate_substeps_covered",
+            "valid": 1028
+          },
+          "8": {
+            "candidates": 933,
+            "covered": 933,
+            "scorable": 933,
+            "state": "all_candidate_substeps_covered",
+            "valid": 933
+          },
+          "9": {
+            "candidates": 758,
+            "covered": 758,
+            "scorable": 758,
+            "state": "all_candidate_substeps_covered",
+            "valid": 758
+          },
+          "10": {
+            "candidates": 842,
+            "covered": 842,
+            "scorable": 842,
+            "state": "all_candidate_substeps_covered",
+            "valid": 842
+          },
+          "11": {
+            "candidates": 706,
+            "covered": 706,
+            "scorable": 706,
+            "state": "all_candidate_substeps_covered",
+            "valid": 706
+          },
+          "12": {
+            "candidates": 3384,
+            "covered": 3384,
+            "scorable": 3384,
+            "state": "all_candidate_substeps_covered",
+            "valid": 3384
+          },
+          "13": {
+            "candidates": 1104,
+            "covered": 1104,
+            "scorable": 1104,
+            "state": "all_candidate_substeps_covered",
+            "valid": 1104
+          }
+        },
+        "simultaneous_scene_conclusive": 12,
+        "simultaneous_scene_covered": 12,
+        "substep_coverage": 1.0,
+        "substep_observed_misses": 0,
+        "substep_totals": {
+          "candidates": 13889,
+          "covered": 13889,
+          "endpoint_candidates": 237,
+          "endpoint_covered": 237,
+          "endpoint_scorable": 237,
+          "scorable": 13889,
+          "valid": 13889
+        },
+        "unscorable_candidate_substeps": 0
+      },
+      "eligible_queries": 20,
+      "eligible_query_exposure_native_commands": 406,
+      "eligible_query_full_native_commands": 406,
+      "eligible_query_issued_physics_substeps": 20364,
+      "eligible_relations_with_50_complete_commands": 1,
+      "empirical_first_stop": {
+        "gripper_open_command": 1,
+        "near_top_center_outside_lateral_inset": 11,
+        "possible_finite_box_contact": 9,
+        "unconfirmed_capture_entry": 1
+      },
+      "entered_scenes": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "exposure_ends": {
+        "requery": 20
+      },
+      "first_barriers": {
+        "allowed": 4,
+        "no_barrier_before_exposure_end": 11,
+        "unknown": 5
+      },
+      "horizon_metrics": {
+        "center": {
+          "deduced_h_counts": {
+            "0": 10,
+            "1": 2,
+            "2": 1,
+            "3": 1,
+            "5": 1,
+            "7": 1,
+            "8": 1,
+            "10": 1,
+            "17": 1,
+            "50": 1
+          },
+          "eligible_queries": 20,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 4,
+              "includes_event": 0,
+              "median_event_step_minus_h": 1.5,
+              "median_physics_s_lead_for_early_stops": 0.24800001177936792,
+              "observed_events": 4,
+              "scenes": [
+                3,
+                5,
+                7,
+                10
+              ],
+              "stops_before_event": 4
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 8,
+          "lateral_policy_outside_sampled_substeps": 576,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 8,
+            "right_censored_before_prefix_end": 2,
+            "zero_actions": 10
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 3750,
+          "scorable_coverage_physics_substeps": 3750
+        },
+        "fixed50": {
+          "deduced_h_counts": {
+            "50": 20
+          },
+          "eligible_queries": 20,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 4,
+              "median_event_step_minus_h": -48.5,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 4,
+              "scenes": [
+                3,
+                5,
+                7,
+                10
+              ],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 4,
+          "lateral_policy_outside_sampled_substeps": 3750,
+          "observed_outcomes": {
+            "allowed_barrier_inside": 4,
+            "right_censored_before_prefix_end": 11,
+            "unknown_barrier_inside": 5
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 13898,
+          "scorable_coverage_physics_substeps": 13889
+        },
+        "geometry": {
+          "deduced_h_counts": {
+            "0": 12,
+            "3": 1,
+            "6": 1,
+            "7": 1,
+            "8": 2,
+            "9": 1,
+            "16": 1,
+            "17": 1
+          },
+          "eligible_queries": 20,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 4,
+              "includes_event": 0,
+              "median_event_step_minus_h": 1.5,
+              "median_physics_s_lead_for_early_stops": 0.24800001177936792,
+              "observed_events": 4,
+              "scenes": [
+                3,
+                5,
+                7,
+                10
+              ],
+              "stops_before_event": 4
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 6,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 6,
+            "right_censored_before_prefix_end": 2,
+            "zero_actions": 12
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 4721,
+          "scorable_coverage_physics_substeps": 4721
+        },
+        "matched_constant": {
+          "deduced_h_counts": {
+            "4": 20
+          },
+          "eligible_queries": 20,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 1,
+              "includes_event": 3,
+              "median_event_step_minus_h": -2.5,
+              "median_physics_s_lead_for_early_stops": 2.5560001214034855,
+              "observed_events": 4,
+              "scenes": [
+                3,
+                5,
+                7,
+                10
+              ],
+              "stops_before_event": 1
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 20,
+          "lateral_policy_outside_sampled_substeps": 1026,
+          "observed_outcomes": {
+            "allowed_barrier_inside": 3,
+            "no_barrier_observed_full_prefix": 17
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 4255,
+          "scorable_coverage_physics_substeps": 4252
+        },
+        "nominal": {
+          "deduced_h_counts": {
+            "0": 10,
+            "1": 1,
+            "3": 1,
+            "8": 1,
+            "9": 1,
+            "10": 1,
+            "11": 1,
+            "16": 2,
+            "17": 1,
+            "19": 1
+          },
+          "eligible_queries": 20,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 4,
+              "includes_event": 0,
+              "median_event_step_minus_h": 1.0,
+              "median_physics_s_lead_for_early_stops": 0.13000000617466867,
+              "observed_events": 4,
+              "scenes": [
+                3,
+                5,
+                7,
+                10
+              ],
+              "stops_before_event": 4
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 7,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 7,
+            "right_censored_before_prefix_end": 3,
+            "zero_actions": 10
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 6287,
+          "scorable_coverage_physics_substeps": 6287
+        },
+        "pace": {
+          "deduced_h_counts": {
+            "7": 2,
+            "10": 1,
+            "12": 5,
+            "14": 1,
+            "15": 2,
+            "18": 1,
+            "21": 1,
+            "24": 2,
+            "25": 1,
+            "38": 1,
+            "39": 2,
+            "50": 1
+          },
+          "eligible_queries": 20,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 4,
+              "median_event_step_minus_h": -25.5,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 4,
+              "scenes": [
+                3,
+                5,
+                7,
+                10
+              ],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 15,
+          "lateral_policy_outside_sampled_substeps": 3750,
+          "observed_outcomes": {
+            "allowed_barrier_inside": 4,
+            "no_barrier_observed_full_prefix": 11,
+            "unknown_barrier_inside": 5
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 13898,
+          "scorable_coverage_physics_substeps": 13889
+        },
+        "without_capture": {
+          "deduced_h_counts": {
+            "0": 12,
+            "3": 1,
+            "6": 1,
+            "7": 1,
+            "8": 2,
+            "9": 1,
+            "16": 1,
+            "30": 1
+          },
+          "eligible_queries": 20,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 4,
+              "includes_event": 0,
+              "median_event_step_minus_h": 1.5,
+              "median_physics_s_lead_for_early_stops": 0.24800001177936792,
+              "observed_events": 4,
+              "scenes": [
+                3,
+                5,
+                7,
+                10
+              ],
+              "stops_before_event": 4
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 6,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 6,
+            "right_censored_before_prefix_end": 2,
+            "zero_actions": 12
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 4721,
+          "scorable_coverage_physics_substeps": 4721
+        }
+      },
+      "native_commands_all_phases": 10681,
+      "native_episodes": 12,
+      "native_successes_descriptive": 5,
+      "paired_horizon_comparisons": {
+        "center": {
+          "baseline_mean_h_equal_scene_weight": 4.388888888888889,
+          "different_query_pairs": 12,
+          "eligible_query_pairs": 20,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 5,
+          "geometry_mean_h_equal_scene_weight": 4.0,
+          "geometry_shorter": 7,
+          "observability_counts": {
+            "difference_fully_observed_without_event": 9,
+            "difference_right_censored": 3,
+            "equal": 8
+          },
+          "paired_scenes": 12,
+          "scene_ids_with_different_h": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13
+          ]
+        },
+        "fixed50": {
+          "baseline_mean_h_equal_scene_weight": 50.0,
+          "different_query_pairs": 20,
+          "eligible_query_pairs": 20,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": 4.0,
+          "geometry_shorter": 20,
+          "observability_counts": {
+            "allowed_event_in_difference": 4,
+            "difference_right_censored": 11,
+            "unresolved_contact_or_mode_before_longer_end": 5
+          },
+          "paired_scenes": 12,
+          "scene_ids_with_different_h": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        "matched_constant": {
+          "baseline_mean_h_equal_scene_weight": 4.0,
+          "different_query_pairs": 20,
+          "eligible_query_pairs": 20,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 7,
+          "geometry_mean_h_equal_scene_weight": 4.0,
+          "geometry_shorter": 13,
+          "observability_counts": {
+            "allowed_event_in_difference": 3,
+            "difference_fully_observed_without_event": 15,
+            "difference_right_censored": 2
+          },
+          "paired_scenes": 12,
+          "scene_ids_with_different_h": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        "pace": {
+          "baseline_mean_h_equal_scene_weight": 21.736111111111114,
+          "different_query_pairs": 20,
+          "eligible_query_pairs": 20,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 2,
+          "geometry_mean_h_equal_scene_weight": 4.0,
+          "geometry_shorter": 18,
+          "observability_counts": {
+            "allowed_event_in_difference": 4,
+            "difference_fully_observed_without_event": 9,
+            "difference_right_censored": 2,
+            "unresolved_contact_or_mode_before_longer_end": 5
+          },
+          "paired_scenes": 12,
+          "scene_ids_with_different_h": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      },
+      "physics_samples_after_first_barrier_or_terminal_partial_action": 6475,
+      "physics_substeps_all_phases": 684067,
+      "query_count_all_phases": 489,
+      "registered_scene_count": 12,
+      "same_chunk_unissued_native_commands": 594,
+      "strict_v1_1": {
+        "h_cert": 0,
+        "reasons": [
+          "no_verified_native_continuous_motion_bound",
+          "no_full_robot_and_scene_clearance_certificate",
+          "no_cross_contact_dynamics_certificate"
+        ],
+        "unknown_queries": 20
+      }
+    },
+    "pooled": {
+      "barrier_scenes": {
+        "allowed": [
+          3,
+          5,
+          7,
+          10,
+          12
+        ],
+        "unknown": [
+          4,
+          6,
+          8,
+          9,
+          11,
+          13
+        ]
+      },
+      "coverage": {
+        "band_substep_totals": [
+          {
+            "candidates": 7679,
+            "covered": 7679,
+            "scorable": 7679,
+            "valid": 7679
+          },
+          {
+            "candidates": 9379,
+            "covered": 9379,
+            "scorable": 9379,
+            "valid": 9379
+          },
+          {
+            "candidates": 2723,
+            "covered": 2723,
+            "scorable": 2723,
+            "valid": 2723
+          },
+          {
+            "candidates": 0,
+            "covered": 0,
+            "scorable": 0,
+            "valid": 0
+          }
+        ],
+        "eligible_scene_count": 12,
+        "macro_scene_substep_coverage": 1.0,
+        "simultaneous_by_scene": {
+          "2": {
+            "candidates": 733,
+            "covered": 733,
+            "scorable": 733,
+            "state": "all_candidate_substeps_covered",
+            "valid": 733
+          },
+          "3": {
+            "candidates": 786,
+            "covered": 786,
+            "scorable": 786,
+            "state": "all_candidate_substeps_covered",
+            "valid": 786
+          },
+          "4": {
+            "candidates": 1276,
+            "covered": 1276,
+            "scorable": 1276,
+            "state": "all_candidate_substeps_covered",
+            "valid": 1276
+          },
+          "5": {
+            "candidates": 702,
+            "covered": 702,
+            "scorable": 702,
+            "state": "all_candidate_substeps_covered",
+            "valid": 702
+          },
+          "6": {
+            "candidates": 3207,
+            "covered": 3207,
+            "scorable": 3207,
+            "state": "all_candidate_substeps_covered",
+            "valid": 3207
+          },
+          "7": {
+            "candidates": 1028,
+            "covered": 1028,
+            "scorable": 1028,
+            "state": "all_candidate_substeps_covered",
+            "valid": 1028
+          },
+          "8": {
+            "candidates": 3446,
+            "covered": 3446,
+            "scorable": 3446,
+            "state": "all_candidate_substeps_covered",
+            "valid": 3446
+          },
+          "9": {
+            "candidates": 758,
+            "covered": 758,
+            "scorable": 758,
+            "state": "all_candidate_substeps_covered",
+            "valid": 758
+          },
+          "10": {
+            "candidates": 842,
+            "covered": 842,
+            "scorable": 842,
+            "state": "all_candidate_substeps_covered",
+            "valid": 842
+          },
+          "11": {
+            "candidates": 706,
+            "covered": 706,
+            "scorable": 706,
+            "state": "all_candidate_substeps_covered",
+            "valid": 706
+          },
+          "12": {
+            "candidates": 3569,
+            "covered": 3569,
+            "scorable": 3569,
+            "state": "all_candidate_substeps_covered",
+            "valid": 3569
+          },
+          "13": {
+            "candidates": 2728,
+            "covered": 2728,
+            "scorable": 2728,
+            "state": "all_candidate_substeps_covered",
+            "valid": 2728
+          }
+        },
+        "simultaneous_scene_conclusive": 12,
+        "simultaneous_scene_covered": 12,
+        "substep_coverage": 1.0,
+        "substep_observed_misses": 0,
+        "substep_totals": {
+          "candidates": 19781,
+          "covered": 19781,
+          "endpoint_candidates": 321,
+          "endpoint_covered": 321,
+          "endpoint_scorable": 321,
+          "scorable": 19781,
+          "valid": 19781
+        },
+        "unscorable_candidate_substeps": 0
+      },
+      "eligible_queries": 25,
+      "eligible_query_exposure_native_commands": 656,
+      "eligible_query_full_native_commands": 656,
+      "eligible_query_issued_physics_substeps": 33202,
+      "eligible_relations_with_50_complete_commands": 6,
+      "empirical_first_stop": {
+        "gripper_open_command": 1,
+        "near_top_center_outside_lateral_inset": 16,
+        "possible_finite_box_contact": 11,
+        "unconfirmed_capture_entry": 1
+      },
+      "entered_scenes": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "exposure_ends": {
+        "requery": 25
+      },
+      "first_barriers": {
+        "allowed": 5,
+        "no_barrier_before_exposure_end": 11,
+        "unknown": 9
+      },
+      "horizon_metrics": {
+        "center": {
+          "deduced_h_counts": {
+            "0": 12,
+            "1": 2,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 2,
+            "6": 1,
+            "7": 1,
+            "8": 1,
+            "10": 1,
+            "17": 1,
+            "50": 1
+          },
+          "eligible_queries": 25,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 5,
+              "includes_event": 0,
+              "median_event_step_minus_h": 2.0,
+              "median_physics_s_lead_for_early_stops": 0.32800001557916403,
+              "observed_events": 5,
+              "scenes": [
+                3,
+                5,
+                7,
+                10,
+                12
+              ],
+              "stops_before_event": 5
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 11,
+          "lateral_policy_outside_sampled_substeps": 624,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 11,
+            "right_censored_before_prefix_end": 2,
+            "zero_actions": 12
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 5301,
+          "scorable_coverage_physics_substeps": 5301
+        },
+        "fixed50": {
+          "deduced_h_counts": {
+            "50": 25
+          },
+          "eligible_queries": 25,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 5,
+              "median_event_step_minus_h": -48.0,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 5,
+              "scenes": [
+                3,
+                5,
+                7,
+                10,
+                12
+              ],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 5,
+          "lateral_policy_outside_sampled_substeps": 4504,
+          "observed_outcomes": {
+            "allowed_barrier_inside": 5,
+            "right_censored_before_prefix_end": 11,
+            "unknown_barrier_inside": 9
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 19795,
+          "scorable_coverage_physics_substeps": 19781
+        },
+        "geometry": {
+          "deduced_h_counts": {
+            "0": 14,
+            "3": 2,
+            "4": 1,
+            "6": 2,
+            "7": 1,
+            "8": 2,
+            "9": 1,
+            "16": 1,
+            "17": 1
+          },
+          "eligible_queries": 25,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 5,
+              "includes_event": 0,
+              "median_event_step_minus_h": 2.0,
+              "median_physics_s_lead_for_early_stops": 0.32800001557916403,
+              "observed_events": 5,
+              "scenes": [
+                3,
+                5,
+                7,
+                10,
+                12
+              ],
+              "stops_before_event": 5
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 9,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 9,
+            "right_censored_before_prefix_end": 2,
+            "zero_actions": 14
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 6035,
+          "scorable_coverage_physics_substeps": 6035
+        },
+        "matched_constant": {
+          "deduced_h_counts": {
+            "4": 25
+          },
+          "eligible_queries": 25,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 2,
+              "includes_event": 3,
+              "median_event_step_minus_h": -2.0,
+              "median_physics_s_lead_for_early_stops": 1.3500000641215593,
+              "observed_events": 5,
+              "scenes": [
+                3,
+                5,
+                7,
+                10,
+                12
+              ],
+              "stops_before_event": 2
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 25,
+          "lateral_policy_outside_sampled_substeps": 1193,
+          "observed_outcomes": {
+            "allowed_barrier_inside": 3,
+            "no_barrier_observed_full_prefix": 22
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 6165,
+          "scorable_coverage_physics_substeps": 6162
+        },
+        "nominal": {
+          "deduced_h_counts": {
+            "0": 11,
+            "1": 1,
+            "3": 2,
+            "4": 1,
+            "8": 1,
+            "9": 1,
+            "10": 1,
+            "11": 2,
+            "16": 2,
+            "17": 1,
+            "19": 1,
+            "28": 1
+          },
+          "eligible_queries": 25,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 5,
+              "includes_event": 0,
+              "median_event_step_minus_h": 1.0,
+              "median_physics_s_lead_for_early_stops": 0.16800000797957182,
+              "observed_events": 5,
+              "scenes": [
+                3,
+                5,
+                7,
+                10,
+                12
+              ],
+              "stops_before_event": 5
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 11,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 11,
+            "right_censored_before_prefix_end": 3,
+            "zero_actions": 11
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 9501,
+          "scorable_coverage_physics_substeps": 9501
+        },
+        "pace": {
+          "deduced_h_counts": {
+            "7": 2,
+            "10": 2,
+            "12": 5,
+            "13": 1,
+            "14": 1,
+            "15": 2,
+            "16": 1,
+            "18": 1,
+            "21": 1,
+            "24": 2,
+            "25": 1,
+            "32": 1,
+            "38": 1,
+            "39": 2,
+            "50": 2
+          },
+          "eligible_queries": 25,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 5,
+              "median_event_step_minus_h": -14.0,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 5,
+              "scenes": [
+                3,
+                5,
+                7,
+                10,
+                12
+              ],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 18,
+          "lateral_policy_outside_sampled_substeps": 4504,
+          "observed_outcomes": {
+            "allowed_barrier_inside": 5,
+            "no_barrier_observed_full_prefix": 13,
+            "unknown_barrier_inside": 7
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 18787,
+          "scorable_coverage_physics_substeps": 18775
+        },
+        "without_capture": {
+          "deduced_h_counts": {
+            "0": 14,
+            "3": 2,
+            "4": 1,
+            "6": 2,
+            "7": 1,
+            "8": 2,
+            "9": 1,
+            "16": 1,
+            "30": 1
+          },
+          "eligible_queries": 25,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 5,
+              "includes_event": 0,
+              "median_event_step_minus_h": 2.0,
+              "median_physics_s_lead_for_early_stops": 0.32800001557916403,
+              "observed_events": 5,
+              "scenes": [
+                3,
+                5,
+                7,
+                10,
+                12
+              ],
+              "stops_before_event": 5
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 9,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 9,
+            "right_censored_before_prefix_end": 2,
+            "zero_actions": 14
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 6035,
+          "scorable_coverage_physics_substeps": 6035
+        }
+      },
+      "native_commands_all_phases": 25081,
+      "native_episodes": 24,
+      "native_successes_descriptive": 5,
+      "paired_horizon_comparisons": {
+        "center": {
+          "baseline_mean_h_equal_scene_weight": 4.069444444444445,
+          "different_query_pairs": 14,
+          "eligible_query_pairs": 25,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 5,
+          "geometry_mean_h_equal_scene_weight": 4.0625,
+          "geometry_shorter": 9,
+          "observability_counts": {
+            "difference_fully_observed_without_event": 11,
+            "difference_right_censored": 3,
+            "equal": 11
+          },
+          "paired_scenes": 12,
+          "scene_ids_with_different_h": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13
+          ]
+        },
+        "fixed50": {
+          "baseline_mean_h_equal_scene_weight": 50.0,
+          "different_query_pairs": 25,
+          "eligible_query_pairs": 25,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": 4.0625,
+          "geometry_shorter": 25,
+          "observability_counts": {
+            "allowed_event_in_difference": 5,
+            "difference_right_censored": 11,
+            "unresolved_contact_or_mode_before_longer_end": 9
+          },
+          "paired_scenes": 12,
+          "scene_ids_with_different_h": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        "matched_constant": {
+          "baseline_mean_h_equal_scene_weight": 4.0,
+          "different_query_pairs": 24,
+          "eligible_query_pairs": 25,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 8,
+          "geometry_mean_h_equal_scene_weight": 4.0625,
+          "geometry_shorter": 16,
+          "observability_counts": {
+            "allowed_event_in_difference": 3,
+            "difference_fully_observed_without_event": 19,
+            "difference_right_censored": 2,
+            "equal": 1
+          },
+          "paired_scenes": 12,
+          "scene_ids_with_different_h": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        "pace": {
+          "baseline_mean_h_equal_scene_weight": 20.319444444444446,
+          "different_query_pairs": 25,
+          "eligible_query_pairs": 25,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 2,
+          "geometry_mean_h_equal_scene_weight": 4.0625,
+          "geometry_shorter": 23,
+          "observability_counts": {
+            "allowed_event_in_difference": 5,
+            "difference_fully_observed_without_event": 11,
+            "difference_right_censored": 2,
+            "unresolved_contact_or_mode_before_longer_end": 7
+          },
+          "paired_scenes": 12,
+          "scene_ids_with_different_h": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      },
+      "physics_samples_after_first_barrier_or_terminal_partial_action": 13421,
+      "physics_substeps_all_phases": 1628328,
+      "query_count_all_phases": 777,
+      "registered_scene_count": 12,
+      "same_chunk_unissued_native_commands": 594,
+      "strict_v1_1": {
+        "h_cert": 0,
+        "reasons": [
+          "no_verified_native_continuous_motion_bound",
+          "no_full_robot_and_scene_clearance_certificate",
+          "no_cross_contact_dynamics_certificate"
+        ],
+        "unknown_queries": 25
+      }
+    }
+  },
+  "release_scene_cache_sha256": "12ac49e3913308901113cc8ddd9f71f0987ce8c9ebd83f03c308c759bdbeb939",
+  "rule_source_sha256": {
+    "cac_geometry/certificates.py": "61ac0ed40c30a1aaef44b2314790f1790416e9493cb8e93f72d03804982c87ff",
+    "cac_geometry/relative_pose.py": "ed9732027ab90cc99bc56fb110cbb77678226a03d9aee9993a7dcaf616664cc2",
+    "cac_geometry_shadow/PROTOCOL.md": "223a0148f9a0e5e346cf6e211e44b2e87f723cb63059d8c9f33885ce3320410c",
+    "cac_geometry_shadow/analysis.py": "24308ec4e4f6895aa25aef6705af82e25c179ba18423830728b69ea50c72d1a4",
+    "cac_geometry_shadow/analysis_rules.json": "db61cffc5c29e20091220f641701cbe051388c74972bbe627272f97c8692a9b4",
+    "cac_geometry_shadow/collect_design.py": "03b87f3ce1dba524b9ca52dc892ec0bcab212dccd5e13d3efdfdb74d2fc7649c",
+    "cac_geometry_shadow/collect_rollout.py": "a3be12cd62a653a248a5455aefd51f424fa52026bfc651729ae7152b7fa64ff4",
+    "cac_geometry_shadow/collect_telemetry.py": "b0cc0c640a49100675eb3b792885fc0371c76384255c142526140965fa6e3365",
+    "cac_geometry_shadow/shadow_audit.py": "dab607adafb421b9a7c94c56baf6e8f75f430390dcd5805b235ba9df882a74f5",
+    "cac_geometry_shadow/shadow_model.py": "aeeb1a712913199617da5c0d9f7b672ad8057ecae5f168e272fc45cd10d5efb0",
+    "pace_robotwin/controller/kinematics.py": "4580533a9ad8afaac0ad4eb5b33b3ef99a93d30656e71b3b8790101efa2e42e5",
+    "pace_robotwin/vendor/RoboTwin-PACE/assets/embodiments/aloha-agilex/config.yml": "a4f043d2d4b44cca5ec47fb498a3194da3f87ff9530dcbfdcee1539a44423d57",
+    "pace_robotwin/vendor/RoboTwin-PACE/assets/embodiments/aloha-agilex/urdf/arx5_description_isaac.urdf": "097c59fb19a7b482249c6097df8319586ea7cfd268c015516f103b289a7e761a"
+  },
+  "stage": "development",
+  "started_utc": "2026-12-02T16:46:54+00:00",
+  "strict_note": "This is oracle input and sampled local geometry. All strict prefix decisions are UNKNOWN."
+}

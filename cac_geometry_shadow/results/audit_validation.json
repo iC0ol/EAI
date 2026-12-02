@@ -1,0 +1,518 @@
+[
+  {
+    "stage": "validation",
+    "index": 14,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300014,
+        "success": true,
+        "queries": 10,
+        "native_steps": 460,
+        "physics_steps": 33042,
+        "first_chunk_bytes_sha256": "71afb90849b5a4ea29abc83f416ce9e1705bfb7e609d7b5afcc57ae5d36d2828",
+        "initial_sha256": "ae3571e978b1cebf0dccf18306be652bdc535b14d3cfb34291e0f57421960dbc",
+        "red_green_contact_manifold_substeps": 11184,
+        "raw_sha256": {
+          "chunks.npz": "8741c62a0bfef4faaf0b49d6faafeb11b4709523c175d9987d5371dd7ec6e1d0",
+          "events.jsonl.gz": "234803d8e9ec1d74525dc266466bd1a83051048bdfbe5c75a3d6a791a24b44bd",
+          "record.json": "645969168606c416a348bd11f24e0d1c955ab9789d85b02bf1af486ca53a2691"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300014,
+        "success": false,
+        "queries": 53,
+        "native_steps": 1200,
+        "physics_steps": 87312,
+        "first_chunk_bytes_sha256": "71afb90849b5a4ea29abc83f416ce9e1705bfb7e609d7b5afcc57ae5d36d2828",
+        "initial_sha256": "ae3571e978b1cebf0dccf18306be652bdc535b14d3cfb34291e0f57421960dbc",
+        "red_green_contact_manifold_substeps": 11669,
+        "raw_sha256": {
+          "chunks.npz": "8e46eee59778e2647a6e988ae459ca9bae6687b1a837fe728e119905ce00d2cf",
+          "events.jsonl.gz": "78aecd1b316406375ff5e436974f747387b7e7fc7414ae3407588f44ba4ef396",
+          "record.json": "1f816fb583f5588b61fc4833d4dc8a5e1121182baa22862a83289c74dc2ddf97"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 1223,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 2.9802322387695312e-08
+    }
+  },
+  {
+    "stage": "validation",
+    "index": 15,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300015,
+        "success": false,
+        "queries": 24,
+        "native_steps": 1200,
+        "physics_steps": 100639,
+        "first_chunk_bytes_sha256": "fad4cb6fe0626c1711abf3289521bbd1c546059ea575cfb02df9935d6ed69c8c",
+        "initial_sha256": "448877aef0dd9a65c1d8ab91f902aeea683124385c927a8ae8daf9d5139abfd6",
+        "red_green_contact_manifold_substeps": 78618,
+        "raw_sha256": {
+          "chunks.npz": "576be55b2c2c8cccb269fab668baa376ec79255d81da74a48e7b6a8feece4c6d",
+          "events.jsonl.gz": "17541bb364300d10f5e9b3dc5b07e4a6d72d3764f9b58512a877852c8bee3f1a",
+          "record.json": "979f11b84a0489ee0409f310115f9364e093b20b79a7c5167975ee7321819832"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300015,
+        "success": false,
+        "queries": 51,
+        "native_steps": 1200,
+        "physics_steps": 75992,
+        "first_chunk_bytes_sha256": "fad4cb6fe0626c1711abf3289521bbd1c546059ea575cfb02df9935d6ed69c8c",
+        "initial_sha256": "448877aef0dd9a65c1d8ab91f902aeea683124385c927a8ae8daf9d5139abfd6",
+        "red_green_contact_manifold_substeps": 3766,
+        "raw_sha256": {
+          "chunks.npz": "09e3fe3082d343068730b112c0b58f85c4d51468591550e32019abd4aa27add1",
+          "events.jsonl.gz": "0969d42fe364a29c4e7d4eba89488062430da28a15ba7aa9248ebab34fec94d8",
+          "record.json": "3523a5b8ac238c2a4342bb691f94e3c610bc2774b11dcff3fbc403792199da8d"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 3999,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 4.2146848510894035e-08
+    }
+  },
+  {
+    "stage": "validation",
+    "index": 16,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300016,
+        "success": false,
+        "queries": 24,
+        "native_steps": 1200,
+        "physics_steps": 79327,
+        "first_chunk_bytes_sha256": "35a1d75f0ed25bd7ab06a67d05c3dcbb0ac29a0e7992195876370110a29fc931",
+        "initial_sha256": "04af0e62e5da5a8e207414b7ee4939aac27b01437280f8504689a6ca3af51129",
+        "red_green_contact_manifold_substeps": 12856,
+        "raw_sha256": {
+          "chunks.npz": "3131c719ae2936cf6e3839a24cfa19e8abdb37ccac8dcd7d2e91c8a6a0dd4678",
+          "events.jsonl.gz": "36fbb06f5f0e370168ef22f991e128e16b7892c083ef675d2c7981b59b665071",
+          "record.json": "d41ede8da2abf1abb2c9777ab8719986addc317f9288e05a1e362068c739d6ca"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300016,
+        "success": true,
+        "queries": 19,
+        "native_steps": 445,
+        "physics_steps": 33466,
+        "first_chunk_bytes_sha256": "35a1d75f0ed25bd7ab06a67d05c3dcbb0ac29a0e7992195876370110a29fc931",
+        "initial_sha256": "04af0e62e5da5a8e207414b7ee4939aac27b01437280f8504689a6ca3af51129",
+        "red_green_contact_manifold_substeps": 13268,
+        "raw_sha256": {
+          "chunks.npz": "091c54b44ce1875a2b3030789e43ac87ebd10221cd4bcd0a103d9d87d58d33e2",
+          "events.jsonl.gz": "713491475ad07628fdca0b540c9994461bf92749df64eae034d9b14fa4208634",
+          "record.json": "391a47afc521d37e53c7f0b73c9eddf2da9b4cb4d2704cebb7c5189ac564e16e"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 3466,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 5.16191365590357e-08
+    }
+  },
+  {
+    "stage": "validation",
+    "index": 17,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300017,
+        "success": true,
+        "queries": 10,
+        "native_steps": 458,
+        "physics_steps": 33607,
+        "first_chunk_bytes_sha256": "b82c195de48abdb95a7afbbc74a106be30cfcb6aabe3cb062917ced9fdf5f88b",
+        "initial_sha256": "a86ee8608cb950c220ccf7f19a6e4736c2ddca9815636ddba38a3335fc33e0cc",
+        "red_green_contact_manifold_substeps": 11943,
+        "raw_sha256": {
+          "chunks.npz": "772b97592dd1fea357c82caf42845aefe4ab8f0f0d1973a34426c350d2701085",
+          "events.jsonl.gz": "1253beeeebf3f635177b4cfdf96d1177c32ec183c6362c4bd802b2a8962962bd",
+          "record.json": "abe035b01f6aa88886a367304d21eff9886847e67684a6e991e5a36b87f084fc"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300017,
+        "success": true,
+        "queries": 19,
+        "native_steps": 447,
+        "physics_steps": 33052,
+        "first_chunk_bytes_sha256": "b82c195de48abdb95a7afbbc74a106be30cfcb6aabe3cb062917ced9fdf5f88b",
+        "initial_sha256": "a86ee8608cb950c220ccf7f19a6e4736c2ddca9815636ddba38a3335fc33e0cc",
+        "red_green_contact_manifold_substeps": 11586,
+        "raw_sha256": {
+          "chunks.npz": "04e01a61a0a0b99aedef13ddb01612e6356425f7d5a4c1162f21416286777e41",
+          "events.jsonl.gz": "91e380c0e99731f042d5e1d979cb88c4e783ccc6e4ad303cb2e8309aac0ebb5f",
+          "record.json": "59c2599bbbef6f0f04ba8ce01426439062d179ef6c60001ff60ea39008d16cb0"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 4217,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 2.9802322387695312e-08
+    }
+  },
+  {
+    "stage": "validation",
+    "index": 18,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300018,
+        "success": false,
+        "queries": 24,
+        "native_steps": 1200,
+        "physics_steps": 76100,
+        "first_chunk_bytes_sha256": "6650993aa2437b19e945c3c013afe30dcb5a23c337699f918d468756541e5ee1",
+        "initial_sha256": "4cb57a0c73f152e1863878bda6efdc1f3c107373fa72e02281442b94c11b13c2",
+        "red_green_contact_manifold_substeps": 1637,
+        "raw_sha256": {
+          "chunks.npz": "e342c9a79f0bc9b8f2e57863d40bc2bb37d804ec9fb3336cf8fa5bf640bd9e1f",
+          "events.jsonl.gz": "ec19d9548c90f61d920d30f8dc1596d864b1bbc9fb7cc663e6d66ab038d7f3c0",
+          "record.json": "76b03e7c2ef9f2aba9ec86981398b12b710a90b55638ee01d86ee821a9dcdb25"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300018,
+        "success": true,
+        "queries": 19,
+        "native_steps": 480,
+        "physics_steps": 33855,
+        "first_chunk_bytes_sha256": "6650993aa2437b19e945c3c013afe30dcb5a23c337699f918d468756541e5ee1",
+        "initial_sha256": "4cb57a0c73f152e1863878bda6efdc1f3c107373fa72e02281442b94c11b13c2",
+        "red_green_contact_manifold_substeps": 13842,
+        "raw_sha256": {
+          "chunks.npz": "8702ccc266c7c6dc9fd3910a69a74443b7ca658462cd010621575687e28b2292",
+          "events.jsonl.gz": "896616392285d7559efd9dc206949ae254e9a6e4b0b7b57567c768080add2ca2",
+          "record.json": "8f9c4fecf9e6d15ce388ffc5f80dc4c68d579b4d962a862ae16d1e6f74244c70"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 3793,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 4.2146848510894035e-08
+    }
+  },
+  {
+    "stage": "validation",
+    "index": 19,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300019,
+        "success": false,
+        "queries": 24,
+        "native_steps": 1200,
+        "physics_steps": 76942,
+        "first_chunk_bytes_sha256": "b157b5be7605f454550999f8091c86a93d2498d58bafb0b79e799b7167a8d6ac",
+        "initial_sha256": "ba77e555cdba3a763d6d66ee5dd1759fd3c8790214d4b03bba649712517044ba",
+        "red_green_contact_manifold_substeps": 18257,
+        "raw_sha256": {
+          "chunks.npz": "83d6ea1e035714cf899a36197ca53991a428a1f22005259269a9aa75ca05f747",
+          "events.jsonl.gz": "579a979d8ea1ccd08a51e4adf650523046a2b6925ccd8953689d239d9725dafe",
+          "record.json": "322ab179aa81efea4d92bb19c005d83145782ee4ee7e5efaf80ae36d15cd1473"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300019,
+        "success": false,
+        "queries": 50,
+        "native_steps": 1200,
+        "physics_steps": 71739,
+        "first_chunk_bytes_sha256": "b157b5be7605f454550999f8091c86a93d2498d58bafb0b79e799b7167a8d6ac",
+        "initial_sha256": "ba77e555cdba3a763d6d66ee5dd1759fd3c8790214d4b03bba649712517044ba",
+        "red_green_contact_manifold_substeps": 50882,
+        "raw_sha256": {
+          "chunks.npz": "ccd96880ede1100c47ff024ff518e324b4d7aceb3bde2e72875109c3e73cd680",
+          "events.jsonl.gz": "bcf26660284b7d59d65740c25026583934736ef03d2c7e6dd0d56668fabf2639",
+          "record.json": "42ad6cdfb9ffdff15d5640afd2bf1d15e93c7a5aa018b77a36b481fae7ce81e4"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 4023,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 4.2146848510894035e-08
+    }
+  },
+  {
+    "stage": "validation",
+    "index": 20,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300020,
+        "success": false,
+        "queries": 24,
+        "native_steps": 1200,
+        "physics_steps": 80623,
+        "first_chunk_bytes_sha256": "52beb6605a76d747247b694934bbdd3422991ad0e145672d7dab12899411aa80",
+        "initial_sha256": "79c12874a8f6274104bda72fbf02f61648ee91f1bc8204cbfceda192dbc7fb03",
+        "red_green_contact_manifold_substeps": 10594,
+        "raw_sha256": {
+          "chunks.npz": "f6d04d3c922337a8499895ca277c0317e71ae2e3a390a368c4d02b05741f5240",
+          "events.jsonl.gz": "3219bc26db3f7d658ef955f41a595494ef10144dd1bb821cddff96c507d9dac3",
+          "record.json": "4f027137bd02eb8070ab2e933ba6490445cbee93cf00398a4d4854dffc24ef45"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300020,
+        "success": false,
+        "queries": 49,
+        "native_steps": 1200,
+        "physics_steps": 80535,
+        "first_chunk_bytes_sha256": "52beb6605a76d747247b694934bbdd3422991ad0e145672d7dab12899411aa80",
+        "initial_sha256": "79c12874a8f6274104bda72fbf02f61648ee91f1bc8204cbfceda192dbc7fb03",
+        "red_green_contact_manifold_substeps": 13238,
+        "raw_sha256": {
+          "chunks.npz": "52652abde71a9045efbd85cd67736a9677c243134a98db50098c0be6764dbfd7",
+          "events.jsonl.gz": "a8f6e76122483642907cc3dc6b341243cae72a29807014b9e17dfbfc2bf94ffd",
+          "record.json": "84d18dba522075f2767cbf7b15b43b83c8125f6cd374424cba3ac42ed102d21e"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 4223,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 0.0
+    }
+  },
+  {
+    "stage": "validation",
+    "index": 21,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300021,
+        "success": true,
+        "queries": 10,
+        "native_steps": 457,
+        "physics_steps": 33523,
+        "first_chunk_bytes_sha256": "e4e683014d0df741077110387a2777a47efa4161fafb1c983f18282219869fa3",
+        "initial_sha256": "e19684f259262597fdabd5e04e1a01aa8eb31b8d55dd3d7be303c4d2fcb99a36",
+        "red_green_contact_manifold_substeps": 13198,
+        "raw_sha256": {
+          "chunks.npz": "cd993e0ae36c02beb8373f2784f7d55e5289ffa7773c842434d74435f712847e",
+          "events.jsonl.gz": "a0df7bb6ec7d39b722c1dc257eae02e7d8094d515e985b10ca4d2a202b0e504d",
+          "record.json": "4e227c483dd4b61d443a41fbad9f13c7decdac0283d8b486cd80e112bb4f287a"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300021,
+        "success": true,
+        "queries": 19,
+        "native_steps": 446,
+        "physics_steps": 32709,
+        "first_chunk_bytes_sha256": "e4e683014d0df741077110387a2777a47efa4161fafb1c983f18282219869fa3",
+        "initial_sha256": "e19684f259262597fdabd5e04e1a01aa8eb31b8d55dd3d7be303c4d2fcb99a36",
+        "red_green_contact_manifold_substeps": 12751,
+        "raw_sha256": {
+          "chunks.npz": "b092c64fb02ae0640c7d45c20f8dfcc7e8ba25963fd64e1faf952de9b65ed8a8",
+          "events.jsonl.gz": "81bc7ed463d5d26b724e1ff62835b8d01b8c29f1a8f5babe53002bed26d73886",
+          "record.json": "b924b88e4d610e9bb6e7937079ead7317ab66ac53f56570a51e928c38b51f288"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 4046,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 0.0
+    }
+  },
+  {
+    "stage": "validation",
+    "index": 22,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300022,
+        "success": true,
+        "queries": 9,
+        "native_steps": 445,
+        "physics_steps": 32341,
+        "first_chunk_bytes_sha256": "922418f1d39a0164a2641d6783f008ceba9b49c7f26a9f9c22d7154f804b61d7",
+        "initial_sha256": "14a31516ddb16021154f939be1ddcc6dbbd894c4067f612bcb58d5e522b1eaa8",
+        "red_green_contact_manifold_substeps": 12656,
+        "raw_sha256": {
+          "chunks.npz": "d7f914de3680559562ab4d7b7d3884169b885b367b33a5136e84dea5715e3f25",
+          "events.jsonl.gz": "480a68b4a8158f525306b1be0b4fdcf40959d6b5129010a6b905c9969397922a",
+          "record.json": "d03ad5328c1e7638dca6ebedfdfef1d8681f31ff6a5e7c24f45aa62d811086d4"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300022,
+        "success": true,
+        "queries": 20,
+        "native_steps": 451,
+        "physics_steps": 32314,
+        "first_chunk_bytes_sha256": "922418f1d39a0164a2641d6783f008ceba9b49c7f26a9f9c22d7154f804b61d7",
+        "initial_sha256": "14a31516ddb16021154f939be1ddcc6dbbd894c4067f612bcb58d5e522b1eaa8",
+        "red_green_contact_manifold_substeps": 12465,
+        "raw_sha256": {
+          "chunks.npz": "0cbd042e3faabcad0e26c7ffa5d2af88b91504a8c62bd751611051b8a995233a",
+          "events.jsonl.gz": "7277310ee3f5d1094542b90947d3f11bfc51e63a49f4b773a85daafac6a08168",
+          "record.json": "35b19d9e1dc242d37b8f8eb53b8fe31342fcc6695f053e4456ec7fbef42ba483"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 4080,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 2.9802322387695312e-08
+    }
+  },
+  {
+    "stage": "validation",
+    "index": 23,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300023,
+        "success": false,
+        "queries": 24,
+        "native_steps": 1200,
+        "physics_steps": 70574,
+        "first_chunk_bytes_sha256": "ab1ec38998256d509b6ea1b91b3ab4410992c52742c5d6c8819d25344ec5cae5",
+        "initial_sha256": "fb186e4c0431382a95b30b8172ae7a8a1a5e9f054891542e47614db50d810a3f",
+        "red_green_contact_manifold_substeps": 37203,
+        "raw_sha256": {
+          "chunks.npz": "de1b90356be8a75e6b3babaa6ad6aeb8b00cc219a25647d3fb60d6ac1ad05c12",
+          "events.jsonl.gz": "d111a4880c34073273d51ed6ad74deb48ee42a964ceed4e65765fd2b19391219",
+          "record.json": "e1c97c507d8016a0d083a07bf3ae845a33750f5d427568e968e071d9fda94faa"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300023,
+        "success": true,
+        "queries": 20,
+        "native_steps": 447,
+        "physics_steps": 30930,
+        "first_chunk_bytes_sha256": "ab1ec38998256d509b6ea1b91b3ab4410992c52742c5d6c8819d25344ec5cae5",
+        "initial_sha256": "fb186e4c0431382a95b30b8172ae7a8a1a5e9f054891542e47614db50d810a3f",
+        "red_green_contact_manifold_substeps": 13077,
+        "raw_sha256": {
+          "chunks.npz": "c8d67d863af4781dc70a8a1ce926aa45e25fbb03a83b8daeae306dfc794ac329",
+          "events.jsonl.gz": "ea62f89efb0d6fc322149c9da18969651efb3ef862e7afe7ac1eef9cea2c6969",
+          "record.json": "0c6068616286275f2824f210eee5a5fe11c5da98a0430842b263a0f2b611cd5c"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 1893,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 2.9802322387695312e-08
+    }
+  },
+  {
+    "stage": "validation",
+    "index": 24,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300024,
+        "success": true,
+        "queries": 10,
+        "native_steps": 458,
+        "physics_steps": 33079,
+        "first_chunk_bytes_sha256": "b31d7ceeccdb85f1a2f26fb4368a4a10102ab126e093e256b582b7c9ef7a6616",
+        "initial_sha256": "988e4385dba14563e04e6b85d2cd91104a588408159189850836eb58441c94b9",
+        "red_green_contact_manifold_substeps": 12946,
+        "raw_sha256": {
+          "chunks.npz": "8a7c0ea6abc038b9907699f7253ca25632367df379751ddec83f7d090ed7c4f0",
+          "events.jsonl.gz": "12165689aac21d219bb55f50f31e2afcd18ca2bd492575106756e006de1d243b",
+          "record.json": "4b6fa14e52a57c3106ca3257e047927e076cc8d5165060cbb82e3f795ae32a29"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300024,
+        "success": true,
+        "queries": 19,
+        "native_steps": 443,
+        "physics_steps": 32506,
+        "first_chunk_bytes_sha256": "b31d7ceeccdb85f1a2f26fb4368a4a10102ab126e093e256b582b7c9ef7a6616",
+        "initial_sha256": "988e4385dba14563e04e6b85d2cd91104a588408159189850836eb58441c94b9",
+        "red_green_contact_manifold_substeps": 12041,
+        "raw_sha256": {
+          "chunks.npz": "84e9030bad5ed486c656ca5909c31df6f882bec14eb1e2c6b53a1adf6d55d465",
+          "events.jsonl.gz": "96efa7f2328f75814a8f12eddc9c516d1a143387c1b74996f6d009e4f25cc64f",
+          "record.json": "bdd9ac4f714af4d37f138849d54c272ed3c230ef001621a3becb7427ab33e835"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 1580,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 0.0
+    }
+  },
+  {
+    "stage": "validation",
+    "index": 25,
+    "cells": [
+      {
+        "method": "fixed50",
+        "seed": 300025,
+        "success": true,
+        "queries": 10,
+        "native_steps": 451,
+        "physics_steps": 33533,
+        "first_chunk_bytes_sha256": "83f9d2d11f117e5f40bf7e9944f6eeb170a3c849f6b6d09cfc4894b2353fd357",
+        "initial_sha256": "d10e84336e8d1ab6526b285165e209a694bced73cd46f942439103c4b4c946b1",
+        "red_green_contact_manifold_substeps": 12161,
+        "raw_sha256": {
+          "chunks.npz": "b69cdd21f8cbe4b2a47718c7d3f441f17a6f131b6b8a8d63b04e7e1b13c9bc5b",
+          "events.jsonl.gz": "1462a5218f0df1919080d9165b11ca00b15ffc3eb8835ceb882cc1d116c94934",
+          "record.json": "4225816d25bfca42926b1ea2a86fff7d6e37b9b41c07a89444badc7fb919faca"
+        }
+      },
+      {
+        "method": "pace",
+        "seed": 300025,
+        "success": true,
+        "queries": 20,
+        "native_steps": 467,
+        "physics_steps": 34292,
+        "first_chunk_bytes_sha256": "83f9d2d11f117e5f40bf7e9944f6eeb170a3c849f6b6d09cfc4894b2353fd357",
+        "initial_sha256": "d10e84336e8d1ab6526b285165e209a694bced73cd46f942439103c4b4c946b1",
+        "red_green_contact_manifold_substeps": 12719,
+        "raw_sha256": {
+          "chunks.npz": "a00ae4cdbd00191c9c88d2b286161554ad693e611e09a802cc208151b09a8d53",
+          "events.jsonl.gz": "35a04e541b440cfc00a50a9baae3cd41d1b9280b0563f5e61613c124b2023f43",
+          "record.json": "a0f84a0a9c00ef6ed98bcc00ba9594191889bc2cb7776675c92b99c65c6fed0f"
+        }
+      }
+    ],
+    "first_block_physics": {
+      "shared_first_block_physics_rows": 4143,
+      "max_block_position_difference_m": 0.0,
+      "max_block_angle_difference_rad": 5.16191365590357e-08
+    }
+  }
+]

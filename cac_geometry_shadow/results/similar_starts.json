@@ -1,0 +1,130 @@
+{
+  "scope": "exploratory description of eligible validation starts; no tuning or causal comparison",
+  "same_execution_method_and_carrying_side": true,
+  "center_caliper_mm": 10,
+  "speed_caliper_rad_s": 0.1,
+  "speed": "mean joint-vector speed of carrying arm across first five command differences at PACE 50 Hz",
+  "tilt_measure": "extra downward half-extent of green cube along actual red top normal, millimetres",
+  "eligible_starts": 20,
+  "candidate_cross_scene_pairs": 7,
+  "selected_scene_disjoint_pairs": [
+    {
+      "less_tilted": {
+        "scene": 14,
+        "method": "pace",
+        "query": 11,
+        "side": "left",
+        "center_mm": 90.99372658581571,
+        "speed_rad_s": 0.30492491683221484,
+        "tilt_extra_mm": 0.8668339760226802,
+        "h_empirical": 10,
+        "h_pace": 14,
+        "h_center": 0,
+        "first_observed_barrier": {
+          "label": "unknown",
+          "native_step": 282,
+          "physics": 21787,
+          "reason": "red_green_active_contact_surface_ambiguous",
+          "step": 12,
+          "substep": 38
+        },
+        "complete_actions": 14
+      },
+      "more_tilted": {
+        "scene": 20,
+        "method": "pace",
+        "query": 12,
+        "side": "left",
+        "center_mm": 89.81107764196169,
+        "speed_rad_s": 0.31848136067823574,
+        "tilt_extra_mm": 1.5145336216901042,
+        "h_empirical": 0,
+        "h_pace": 16,
+        "h_center": 0,
+        "first_observed_barrier": {
+          "label": "unknown",
+          "native_step": 318,
+          "physics": 23617,
+          "reason": "red_green_active_contact_surface_ambiguous",
+          "step": 14,
+          "substep": 43
+        },
+        "complete_actions": 16
+      }
+    },
+    {
+      "less_tilted": {
+        "scene": 16,
+        "method": "pace",
+        "query": 11,
+        "side": "right",
+        "center_mm": 95.01427625970014,
+        "speed_rad_s": 1.6935980698783781,
+        "tilt_extra_mm": 0.6624895406741466,
+        "h_empirical": 6,
+        "h_pace": 10,
+        "h_center": 0,
+        "first_observed_barrier": null,
+        "complete_actions": 10
+      },
+      "more_tilted": {
+        "scene": 24,
+        "method": "pace",
+        "query": 11,
+        "side": "right",
+        "center_mm": 96.44452647707217,
+        "speed_rad_s": 1.6502176976887661,
+        "tilt_extra_mm": 0.8902587997900689,
+        "h_empirical": 0,
+        "h_pace": 50,
+        "h_center": 0,
+        "first_observed_barrier": {
+          "label": "unknown",
+          "native_step": 283,
+          "physics": 20801,
+          "reason": "red_green_active_contact_surface_ambiguous",
+          "step": 24,
+          "substep": 13
+        },
+        "complete_actions": 50
+      }
+    },
+    {
+      "less_tilted": {
+        "scene": 25,
+        "method": "pace",
+        "query": 11,
+        "side": "left",
+        "center_mm": 95.82186501875165,
+        "speed_rad_s": 0.31055345926372785,
+        "tilt_extra_mm": 0.4457906480870577,
+        "h_empirical": 12,
+        "h_pace": 15,
+        "h_center": 0,
+        "first_observed_barrier": null,
+        "complete_actions": 15
+      },
+      "more_tilted": {
+        "scene": 15,
+        "method": "pace",
+        "query": 12,
+        "side": "left",
+        "center_mm": 94.76123344212664,
+        "speed_rad_s": 0.26376992602165256,
+        "tilt_extra_mm": 0.9237974517971592,
+        "h_empirical": 12,
+        "h_pace": 17,
+        "h_center": 0,
+        "first_observed_barrier": {
+          "label": "allowed",
+          "native_step": 306,
+          "physics": 22775,
+          "reason": "green_bottom_on_red_top_interior",
+          "step": 16,
+          "substep": 29
+        },
+        "complete_actions": 17
+      }
+    }
+  ]
+}

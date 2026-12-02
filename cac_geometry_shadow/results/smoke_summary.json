@@ -1,0 +1,1176 @@
+{
+  "available_frozen_bands": 0,
+  "calibration_sha256": null,
+  "chosen_examples": {
+    "First disagreement observed without event": [
+      1,
+      "pace",
+      11
+    ]
+  },
+  "cpu_timing_median_s": {
+    "sampled_geometry_and_baselines": 0.008910483498766553,
+    "start_screen_and_nominal_fk": 0.05241951950301882
+  },
+  "diagnostic": null,
+  "episodes": [
+    {
+      "eligible_queries": 2,
+      "index": 1,
+      "method": "pace",
+      "physics": 32694,
+      "queries": 21,
+      "raw_sha256": {
+        "chunks.npz": "3216fe9ad74a38df16e3923ff59561365aaf044a583fe2e4d4287e48dc82fbdb",
+        "events.jsonl.gz": "8af14094cc599f929ddcd15baf1a47fd2222cb6473648a610e73b8b4339c6a98",
+        "record.json": "3d8e5850e0e4fe57186f31cf810c4896c4ef790b8f7b2b5766f2dbebebb4c76f"
+      },
+      "scene_seed": 300001,
+      "stage": "smoke",
+      "steps": 454,
+      "success": true,
+      "termination_reason": "native_success"
+    },
+    {
+      "eligible_queries": 0,
+      "index": 1,
+      "method": "fixed50",
+      "physics": 32908,
+      "queries": 10,
+      "raw_sha256": {
+        "chunks.npz": "2a19b4000631c666604e3d73cb559d5f913435f5e67cc089910b26a8e722919e",
+        "events.jsonl.gz": "c85d6c93e7aa974838cda40122b2a5771bf76bff4a5aefc182ca59240a0a31b4",
+        "record.json": "ded815db66a5672662d9a6c2d184c1149af89e194128606bb59f69686e42d83c"
+      },
+      "scene_seed": 300001,
+      "stage": "smoke",
+      "steps": 457,
+      "success": true,
+      "termination_reason": "native_success"
+    }
+  ],
+  "exclusion_reasons_by_execution_method": {
+    "fixed50": {
+      "outside_registered_approach_radius": 6,
+      "red_green_already_in_contact": 4
+    },
+    "pace": {
+      "outside_registered_approach_radius": 11,
+      "red_green_already_in_contact": 8
+    }
+  },
+  "finished_utc": "2026-12-02T11:40:59+00:00",
+  "metrics_by_observed_execution_method": {
+    "fixed50": {
+      "barrier_scenes": {},
+      "coverage": {
+        "band_substep_totals": [
+          {},
+          {},
+          {},
+          {}
+        ],
+        "eligible_scene_count": 0,
+        "macro_scene_substep_coverage": null,
+        "simultaneous_by_scene": {},
+        "simultaneous_scene_conclusive": 0,
+        "simultaneous_scene_covered": 0,
+        "substep_coverage": null,
+        "substep_observed_misses": 0,
+        "substep_totals": {},
+        "unscorable_candidate_substeps": 0
+      },
+      "eligible_queries": 0,
+      "eligible_query_exposure_native_commands": 0,
+      "eligible_query_full_native_commands": 0,
+      "eligible_query_issued_physics_substeps": 0,
+      "eligible_relations_with_50_complete_commands": 0,
+      "empirical_first_stop": {},
+      "entered_scenes": [],
+      "exposure_ends": {},
+      "first_barriers": {},
+      "horizon_metrics": {
+        "center": {
+          "deduced_h_counts": {},
+          "eligible_queries": 0,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {},
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "fixed50": {
+          "deduced_h_counts": {},
+          "eligible_queries": 0,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {},
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "geometry": {
+          "deduced_h_counts": {},
+          "eligible_queries": 0,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {},
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "matched_constant": {
+          "deduced_h_counts": {},
+          "eligible_queries": 0,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {},
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "nominal": {
+          "deduced_h_counts": {},
+          "eligible_queries": 0,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {},
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "pace": {
+          "deduced_h_counts": {},
+          "eligible_queries": 0,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {},
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "without_capture": {
+          "deduced_h_counts": {},
+          "eligible_queries": 0,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {},
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        }
+      },
+      "native_commands_all_phases": 457,
+      "native_episodes": 1,
+      "native_successes_descriptive": 1,
+      "paired_horizon_comparisons": {
+        "center": {
+          "baseline_mean_h_equal_scene_weight": null,
+          "different_query_pairs": 0,
+          "eligible_query_pairs": 0,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": null,
+          "geometry_shorter": 0,
+          "observability_counts": {},
+          "paired_scenes": 0,
+          "scene_ids_with_different_h": []
+        },
+        "fixed50": {
+          "baseline_mean_h_equal_scene_weight": null,
+          "different_query_pairs": 0,
+          "eligible_query_pairs": 0,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": null,
+          "geometry_shorter": 0,
+          "observability_counts": {},
+          "paired_scenes": 0,
+          "scene_ids_with_different_h": []
+        },
+        "matched_constant": {
+          "baseline_mean_h_equal_scene_weight": null,
+          "different_query_pairs": 0,
+          "eligible_query_pairs": 0,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": null,
+          "geometry_shorter": 0,
+          "observability_counts": {},
+          "paired_scenes": 0,
+          "scene_ids_with_different_h": []
+        },
+        "pace": {
+          "baseline_mean_h_equal_scene_weight": null,
+          "different_query_pairs": 0,
+          "eligible_query_pairs": 0,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": null,
+          "geometry_shorter": 0,
+          "observability_counts": {},
+          "paired_scenes": 0,
+          "scene_ids_with_different_h": []
+        }
+      },
+      "physics_samples_after_first_barrier_or_terminal_partial_action": 0,
+      "physics_substeps_all_phases": 32908,
+      "query_count_all_phases": 10,
+      "registered_scene_count": 1,
+      "same_chunk_unissued_native_commands": 0,
+      "strict_v1_1": {
+        "h_cert": 0,
+        "reasons": [
+          "no_verified_native_continuous_motion_bound",
+          "no_full_robot_and_scene_clearance_certificate",
+          "no_cross_contact_dynamics_certificate"
+        ],
+        "unknown_queries": 0
+      }
+    },
+    "pace": {
+      "barrier_scenes": {
+        "unknown": [
+          1
+        ]
+      },
+      "coverage": {
+        "band_substep_totals": [
+          {
+            "candidates": 300,
+            "covered": 0,
+            "scorable": 0,
+            "valid": 300
+          },
+          {
+            "candidates": 383,
+            "covered": 0,
+            "scorable": 0,
+            "valid": 383
+          },
+          {
+            "candidates": 0,
+            "covered": 0,
+            "scorable": 0,
+            "valid": 0
+          },
+          {
+            "candidates": 0,
+            "covered": 0,
+            "scorable": 0,
+            "valid": 0
+          }
+        ],
+        "eligible_scene_count": 1,
+        "macro_scene_substep_coverage": null,
+        "simultaneous_by_scene": {
+          "1": {
+            "candidates": 683,
+            "covered": 0,
+            "scorable": 0,
+            "state": "unknown_or_no_scorable_observation",
+            "valid": 683
+          }
+        },
+        "simultaneous_scene_conclusive": 0,
+        "simultaneous_scene_covered": 0,
+        "substep_coverage": null,
+        "substep_observed_misses": 0,
+        "substep_totals": {
+          "candidates": 683,
+          "covered": 0,
+          "endpoint_candidates": 11,
+          "endpoint_covered": 0,
+          "endpoint_scorable": 0,
+          "scorable": 0,
+          "valid": 683
+        },
+        "unscorable_candidate_substeps": 683
+      },
+      "eligible_queries": 2,
+      "eligible_query_exposure_native_commands": 50,
+      "eligible_query_full_native_commands": 50,
+      "eligible_query_issued_physics_substeps": 2210,
+      "eligible_relations_with_50_complete_commands": 0,
+      "empirical_first_stop": {
+        "no_development_band_envelope": 2
+      },
+      "entered_scenes": [
+        1
+      ],
+      "exposure_ends": {
+        "requery": 2
+      },
+      "first_barriers": {
+        "no_barrier_before_exposure_end": 1,
+        "unknown": 1
+      },
+      "horizon_metrics": {
+        "center": {
+          "deduced_h_counts": {},
+          "eligible_queries": 0,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {},
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "fixed50": {
+          "deduced_h_counts": {
+            "50": 2
+          },
+          "eligible_queries": 2,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "right_censored_before_prefix_end": 1,
+            "unknown_barrier_inside": 1
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 684,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "geometry": {
+          "deduced_h_counts": {
+            "0": 2
+          },
+          "eligible_queries": 2,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "zero_actions": 2
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "matched_constant": {
+          "deduced_h_counts": {},
+          "eligible_queries": 0,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {},
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "nominal": {
+          "deduced_h_counts": {
+            "0": 1,
+            "9": 1
+          },
+          "eligible_queries": 2,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 1,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 1,
+            "zero_actions": 1
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 593,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "pace": {
+          "deduced_h_counts": {
+            "11": 1,
+            "39": 1
+          },
+          "eligible_queries": 2,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 1,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 1,
+            "unknown_barrier_inside": 1
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 684,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "without_capture": {
+          "deduced_h_counts": {
+            "0": 2
+          },
+          "eligible_queries": 2,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "zero_actions": 2
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        }
+      },
+      "native_commands_all_phases": 454,
+      "native_episodes": 1,
+      "native_successes_descriptive": 1,
+      "paired_horizon_comparisons": {
+        "center": {
+          "baseline_mean_h_equal_scene_weight": null,
+          "different_query_pairs": 0,
+          "eligible_query_pairs": 0,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": null,
+          "geometry_shorter": 0,
+          "observability_counts": {},
+          "paired_scenes": 0,
+          "scene_ids_with_different_h": []
+        },
+        "fixed50": {
+          "baseline_mean_h_equal_scene_weight": 50.0,
+          "different_query_pairs": 2,
+          "eligible_query_pairs": 2,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": 0.0,
+          "geometry_shorter": 2,
+          "observability_counts": {
+            "difference_right_censored": 1,
+            "unresolved_contact_or_mode_before_longer_end": 1
+          },
+          "paired_scenes": 1,
+          "scene_ids_with_different_h": [
+            1
+          ]
+        },
+        "matched_constant": {
+          "baseline_mean_h_equal_scene_weight": null,
+          "different_query_pairs": 0,
+          "eligible_query_pairs": 0,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": null,
+          "geometry_shorter": 0,
+          "observability_counts": {},
+          "paired_scenes": 0,
+          "scene_ids_with_different_h": []
+        },
+        "pace": {
+          "baseline_mean_h_equal_scene_weight": 25.0,
+          "different_query_pairs": 2,
+          "eligible_query_pairs": 2,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": 0.0,
+          "geometry_shorter": 2,
+          "observability_counts": {
+            "difference_fully_observed_without_event": 1,
+            "unresolved_contact_or_mode_before_longer_end": 1
+          },
+          "paired_scenes": 1,
+          "scene_ids_with_different_h": [
+            1
+          ]
+        }
+      },
+      "physics_samples_after_first_barrier_or_terminal_partial_action": 1527,
+      "physics_substeps_all_phases": 32694,
+      "query_count_all_phases": 21,
+      "registered_scene_count": 1,
+      "same_chunk_unissued_native_commands": 50,
+      "strict_v1_1": {
+        "h_cert": 0,
+        "reasons": [
+          "no_verified_native_continuous_motion_bound",
+          "no_full_robot_and_scene_clearance_certificate",
+          "no_cross_contact_dynamics_certificate"
+        ],
+        "unknown_queries": 2
+      }
+    },
+    "pooled": {
+      "barrier_scenes": {
+        "unknown": [
+          1
+        ]
+      },
+      "coverage": {
+        "band_substep_totals": [
+          {
+            "candidates": 300,
+            "covered": 0,
+            "scorable": 0,
+            "valid": 300
+          },
+          {
+            "candidates": 383,
+            "covered": 0,
+            "scorable": 0,
+            "valid": 383
+          },
+          {
+            "candidates": 0,
+            "covered": 0,
+            "scorable": 0,
+            "valid": 0
+          },
+          {
+            "candidates": 0,
+            "covered": 0,
+            "scorable": 0,
+            "valid": 0
+          }
+        ],
+        "eligible_scene_count": 1,
+        "macro_scene_substep_coverage": null,
+        "simultaneous_by_scene": {
+          "1": {
+            "candidates": 683,
+            "covered": 0,
+            "scorable": 0,
+            "state": "unknown_or_no_scorable_observation",
+            "valid": 683
+          }
+        },
+        "simultaneous_scene_conclusive": 0,
+        "simultaneous_scene_covered": 0,
+        "substep_coverage": null,
+        "substep_observed_misses": 0,
+        "substep_totals": {
+          "candidates": 683,
+          "covered": 0,
+          "endpoint_candidates": 11,
+          "endpoint_covered": 0,
+          "endpoint_scorable": 0,
+          "scorable": 0,
+          "valid": 683
+        },
+        "unscorable_candidate_substeps": 683
+      },
+      "eligible_queries": 2,
+      "eligible_query_exposure_native_commands": 50,
+      "eligible_query_full_native_commands": 50,
+      "eligible_query_issued_physics_substeps": 2210,
+      "eligible_relations_with_50_complete_commands": 0,
+      "empirical_first_stop": {
+        "no_development_band_envelope": 2
+      },
+      "entered_scenes": [
+        1
+      ],
+      "exposure_ends": {
+        "requery": 2
+      },
+      "first_barriers": {
+        "no_barrier_before_exposure_end": 1,
+        "unknown": 1
+      },
+      "horizon_metrics": {
+        "center": {
+          "deduced_h_counts": {},
+          "eligible_queries": 0,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {},
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "fixed50": {
+          "deduced_h_counts": {
+            "50": 2
+          },
+          "eligible_queries": 2,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "right_censored_before_prefix_end": 1,
+            "unknown_barrier_inside": 1
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 684,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "geometry": {
+          "deduced_h_counts": {
+            "0": 2
+          },
+          "eligible_queries": 2,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "zero_actions": 2
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "matched_constant": {
+          "deduced_h_counts": {},
+          "eligible_queries": 0,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {},
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "nominal": {
+          "deduced_h_counts": {
+            "0": 1,
+            "9": 1
+          },
+          "eligible_queries": 2,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 1,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 1,
+            "zero_actions": 1
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 593,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "pace": {
+          "deduced_h_counts": {
+            "11": 1,
+            "39": 1
+          },
+          "eligible_queries": 2,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 1,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "no_barrier_observed_full_prefix": 1,
+            "unknown_barrier_inside": 1
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 684,
+          "scorable_coverage_physics_substeps": 0
+        },
+        "without_capture": {
+          "deduced_h_counts": {
+            "0": 2
+          },
+          "eligible_queries": 2,
+          "event_warning": {
+            "allowed": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            },
+            "forbidden": {
+              "early_stop_time_count": 0,
+              "includes_event": 0,
+              "median_event_step_minus_h": null,
+              "median_physics_s_lead_for_early_stops": null,
+              "observed_events": 0,
+              "scenes": [],
+              "stops_before_event": 0
+            }
+          },
+          "known_positive_length_prefix_through_first_barrier_or_end": 0,
+          "lateral_policy_outside_sampled_substeps": 0,
+          "observed_outcomes": {
+            "zero_actions": 2
+          },
+          "out_of_envelope_physics_substeps": 0,
+          "scoped_physics_substeps": 0,
+          "scorable_coverage_physics_substeps": 0
+        }
+      },
+      "native_commands_all_phases": 911,
+      "native_episodes": 2,
+      "native_successes_descriptive": 2,
+      "paired_horizon_comparisons": {
+        "center": {
+          "baseline_mean_h_equal_scene_weight": null,
+          "different_query_pairs": 0,
+          "eligible_query_pairs": 0,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": null,
+          "geometry_shorter": 0,
+          "observability_counts": {},
+          "paired_scenes": 0,
+          "scene_ids_with_different_h": []
+        },
+        "fixed50": {
+          "baseline_mean_h_equal_scene_weight": 50.0,
+          "different_query_pairs": 2,
+          "eligible_query_pairs": 2,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": 0.0,
+          "geometry_shorter": 2,
+          "observability_counts": {
+            "difference_right_censored": 1,
+            "unresolved_contact_or_mode_before_longer_end": 1
+          },
+          "paired_scenes": 1,
+          "scene_ids_with_different_h": [
+            1
+          ]
+        },
+        "matched_constant": {
+          "baseline_mean_h_equal_scene_weight": null,
+          "different_query_pairs": 0,
+          "eligible_query_pairs": 0,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": null,
+          "geometry_shorter": 0,
+          "observability_counts": {},
+          "paired_scenes": 0,
+          "scene_ids_with_different_h": []
+        },
+        "pace": {
+          "baseline_mean_h_equal_scene_weight": 25.0,
+          "different_query_pairs": 2,
+          "eligible_query_pairs": 2,
+          "forbidden_disagreement_scene_ids": [],
+          "geometry_longer": 0,
+          "geometry_mean_h_equal_scene_weight": 0.0,
+          "geometry_shorter": 2,
+          "observability_counts": {
+            "difference_fully_observed_without_event": 1,
+            "unresolved_contact_or_mode_before_longer_end": 1
+          },
+          "paired_scenes": 1,
+          "scene_ids_with_different_h": [
+            1
+          ]
+        }
+      },
+      "physics_samples_after_first_barrier_or_terminal_partial_action": 1527,
+      "physics_substeps_all_phases": 65602,
+      "query_count_all_phases": 31,
+      "registered_scene_count": 1,
+      "same_chunk_unissued_native_commands": 50,
+      "strict_v1_1": {
+        "h_cert": 0,
+        "reasons": [
+          "no_verified_native_continuous_motion_bound",
+          "no_full_robot_and_scene_clearance_certificate",
+          "no_cross_contact_dynamics_certificate"
+        ],
+        "unknown_queries": 2
+      }
+    }
+  },
+  "release_scene_cache_sha256": "12ac49e3913308901113cc8ddd9f71f0987ce8c9ebd83f03c308c759bdbeb939",
+  "rule_source_sha256": {
+    "cac_geometry/certificates.py": "61ac0ed40c30a1aaef44b2314790f1790416e9493cb8e93f72d03804982c87ff",
+    "cac_geometry/relative_pose.py": "ed9732027ab90cc99bc56fb110cbb77678226a03d9aee9993a7dcaf616664cc2",
+    "cac_geometry_shadow/PROTOCOL.md": "223a0148f9a0e5e346cf6e211e44b2e87f723cb63059d8c9f33885ce3320410c",
+    "cac_geometry_shadow/analysis.py": "24308ec4e4f6895aa25aef6705af82e25c179ba18423830728b69ea50c72d1a4",
+    "cac_geometry_shadow/analysis_rules.json": "db61cffc5c29e20091220f641701cbe051388c74972bbe627272f97c8692a9b4",
+    "cac_geometry_shadow/collect_design.py": "03b87f3ce1dba524b9ca52dc892ec0bcab212dccd5e13d3efdfdb74d2fc7649c",
+    "cac_geometry_shadow/collect_rollout.py": "a3be12cd62a653a248a5455aefd51f424fa52026bfc651729ae7152b7fa64ff4",
+    "cac_geometry_shadow/collect_telemetry.py": "b0cc0c640a49100675eb3b792885fc0371c76384255c142526140965fa6e3365",
+    "cac_geometry_shadow/shadow_audit.py": "dab607adafb421b9a7c94c56baf6e8f75f430390dcd5805b235ba9df882a74f5",
+    "cac_geometry_shadow/shadow_model.py": "aeeb1a712913199617da5c0d9f7b672ad8057ecae5f168e272fc45cd10d5efb0",
+    "pace_robotwin/controller/kinematics.py": "4580533a9ad8afaac0ad4eb5b33b3ef99a93d30656e71b3b8790101efa2e42e5",
+    "pace_robotwin/vendor/RoboTwin-PACE/assets/embodiments/aloha-agilex/config.yml": "a4f043d2d4b44cca5ec47fb498a3194da3f87ff9530dcbfdcee1539a44423d57",
+    "pace_robotwin/vendor/RoboTwin-PACE/assets/embodiments/aloha-agilex/urdf/arx5_description_isaac.urdf": "097c59fb19a7b482249c6097df8319586ea7cfd268c015516f103b289a7e761a"
+  },
+  "stage": "smoke",
+  "started_utc": "2026-12-02T11:40:38+00:00",
+  "strict_note": "This is oracle input and sampled local geometry. All strict prefix decisions are UNKNOWN."
+}
