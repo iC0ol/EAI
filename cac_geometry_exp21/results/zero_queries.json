@@ -1,0 +1,1142 @@
+[
+  {
+    "box_step1_m": [
+      0.0034284386622575637,
+      0.004998261481939867,
+      0.0036808272026461197,
+      0.0005,
+      0.0005,
+      0.0005
+    ],
+    "horizons": {
+      "center": 0,
+      "geometry": 0,
+      "nominal": 0,
+      "pace": 15
+    },
+    "method": "pace",
+    "query": 13,
+    "scene": 15,
+    "variants": {
+      "frozen": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.004483979357594967,
+          "min_empirical_lateral_margin_m": 0.011993247976825388,
+          "min_nominal_finite_separation_m": 5.119476442418114e-06,
+          "min_nominal_lateral_margin_m": 0.016107087881363728,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "neither": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 5.119476442418114e-06,
+          "min_empirical_lateral_margin_m": 0.020107087881363728,
+          "min_nominal_finite_separation_m": 5.119476442418114e-06,
+          "min_nominal_lateral_margin_m": 0.020107087881363728,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "no_capture": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.004483979357594967,
+          "min_empirical_lateral_margin_m": 0.011993247976825388,
+          "min_nominal_finite_separation_m": 5.119476442418114e-06,
+          "min_nominal_lateral_margin_m": 0.016107087881363728,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "no_lateral": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.004483979357594967,
+          "min_empirical_lateral_margin_m": 0.011993247976825388,
+          "min_nominal_finite_separation_m": 5.119476442418114e-06,
+          "min_nominal_lateral_margin_m": 0.016107087881363728,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "zero_inset": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.004483979357594967,
+          "min_empirical_lateral_margin_m": 0.015993247976825387,
+          "min_nominal_finite_separation_m": 5.119476442418114e-06,
+          "min_nominal_lateral_margin_m": 0.020107087881363728,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "zero_uncertainty": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 5.119476442418114e-06,
+          "min_empirical_lateral_margin_m": 0.016107087881363728,
+          "min_nominal_finite_separation_m": 5.119476442418114e-06,
+          "min_nominal_lateral_margin_m": 0.016107087881363728,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "box_step1_m": [
+      0.0034284386622575637,
+      0.004998261481939867,
+      0.0036808272026461197,
+      0.0005,
+      0.0005,
+      0.0005
+    ],
+    "horizons": {
+      "center": 0,
+      "geometry": 0,
+      "nominal": 0,
+      "pace": 37
+    },
+    "method": "pace",
+    "query": 12,
+    "scene": 16,
+    "variants": {
+      "frozen": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.007490540298962721,
+          "min_empirical_lateral_margin_m": 0.009329819760485449,
+          "min_nominal_finite_separation_m": -0.0029532053153780574,
+          "min_nominal_lateral_margin_m": 0.013443659665023788,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "neither": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.0029532053153780574,
+          "min_empirical_lateral_margin_m": 0.01744365966502379,
+          "min_nominal_finite_separation_m": -0.0029532053153780574,
+          "min_nominal_lateral_margin_m": 0.017443659665023786,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "no_capture": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.007490540298962721,
+          "min_empirical_lateral_margin_m": 0.009329819760485449,
+          "min_nominal_finite_separation_m": -0.0029532053153780574,
+          "min_nominal_lateral_margin_m": 0.013443659665023788,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "no_lateral": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.007490540298962721,
+          "min_empirical_lateral_margin_m": 0.009329819760485449,
+          "min_nominal_finite_separation_m": -0.0029532053153780574,
+          "min_nominal_lateral_margin_m": 0.013443659665023788,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "zero_inset": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.007490540298962721,
+          "min_empirical_lateral_margin_m": 0.013329819760485449,
+          "min_nominal_finite_separation_m": -0.0029532053153780574,
+          "min_nominal_lateral_margin_m": 0.017443659665023786,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "zero_uncertainty": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.0029532053153780574,
+          "min_empirical_lateral_margin_m": 0.01344365966502379,
+          "min_nominal_finite_separation_m": -0.0029532053153780574,
+          "min_nominal_lateral_margin_m": 0.013443659665023788,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "box_step1_m": [
+      0.0034284386622575637,
+      0.004998261481939867,
+      0.0036808272026461197,
+      0.0005,
+      0.0005,
+      0.0005
+    ],
+    "horizons": {
+      "center": 0,
+      "geometry": 0,
+      "nominal": 0,
+      "pace": 38
+    },
+    "method": "pace",
+    "query": 11,
+    "scene": 17,
+    "variants": {
+      "frozen": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact",
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.006391262664285078,
+          "min_empirical_lateral_margin_m": -0.0003544587441632555,
+          "min_nominal_finite_separation_m": -0.0019017167996411254,
+          "min_nominal_lateral_margin_m": 0.003759381160375084,
+          "reasons": [
+            "possible_finite_box_contact",
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "neither": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.0019017167996411254,
+          "min_empirical_lateral_margin_m": 0.007759381160375084,
+          "min_nominal_finite_separation_m": -0.0019017167996411254,
+          "min_nominal_lateral_margin_m": 0.007759381160375084,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "no_capture": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact",
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.006391262664285078,
+          "min_empirical_lateral_margin_m": -0.0003544587441632555,
+          "min_nominal_finite_separation_m": -0.0019017167996411254,
+          "min_nominal_lateral_margin_m": 0.003759381160375084,
+          "reasons": [
+            "possible_finite_box_contact",
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "no_lateral": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.006391262664285078,
+          "min_empirical_lateral_margin_m": -0.0003544587441632555,
+          "min_nominal_finite_separation_m": -0.0019017167996411254,
+          "min_nominal_lateral_margin_m": 0.003759381160375084,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "zero_inset": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.006391262664285078,
+          "min_empirical_lateral_margin_m": 0.0036455412558367446,
+          "min_nominal_finite_separation_m": -0.0019017167996411254,
+          "min_nominal_lateral_margin_m": 0.007759381160375084,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "zero_uncertainty": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.0019017167996411254,
+          "min_empirical_lateral_margin_m": 0.003759381160375084,
+          "min_nominal_finite_separation_m": -0.0019017167996411254,
+          "min_nominal_lateral_margin_m": 0.003759381160375084,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "box_step1_m": [
+      0.0034284386622575637,
+      0.004998261481939867,
+      0.0036808272026461197,
+      0.0005,
+      0.0005,
+      0.0005
+    ],
+    "horizons": {
+      "center": 8,
+      "geometry": 0,
+      "nominal": 22,
+      "pace": 25
+    },
+    "method": "pace",
+    "query": 10,
+    "scene": 18,
+    "variants": {
+      "frozen": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.04239964541532198,
+          "min_empirical_lateral_margin_m": -0.003797621589564525,
+          "min_nominal_finite_separation_m": 0.04689266898907734,
+          "min_nominal_lateral_margin_m": 0.0016336525942675616,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "neither": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 22,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.04689266898907734,
+          "min_empirical_lateral_margin_m": 0.005633652594267562,
+          "min_nominal_finite_separation_m": 0.04689266898907734,
+          "min_nominal_lateral_margin_m": 0.005633652594267562,
+          "reasons": []
+        }
+      },
+      "no_capture": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.04239964541532198,
+          "min_empirical_lateral_margin_m": -0.003797621589564525,
+          "min_nominal_finite_separation_m": 0.04689266898907734,
+          "min_nominal_lateral_margin_m": 0.0016336525942675616,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "no_lateral": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 13,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.04239964541532198,
+          "min_empirical_lateral_margin_m": -0.003797621589564525,
+          "min_nominal_finite_separation_m": 0.04689266898907734,
+          "min_nominal_lateral_margin_m": 0.0016336525942675616,
+          "reasons": []
+        }
+      },
+      "zero_inset": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 13,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.04239964541532198,
+          "min_empirical_lateral_margin_m": 0.00020237841043547512,
+          "min_nominal_finite_separation_m": 0.04689266898907734,
+          "min_nominal_lateral_margin_m": 0.005633652594267562,
+          "reasons": []
+        }
+      },
+      "zero_uncertainty": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 22,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.04689266898907734,
+          "min_empirical_lateral_margin_m": 0.0016336525942675616,
+          "min_nominal_finite_separation_m": 0.04689266898907734,
+          "min_nominal_lateral_margin_m": 0.0016336525942675616,
+          "reasons": []
+        }
+      }
+    }
+  },
+  {
+    "box_step1_m": [
+      0.0034284386622575637,
+      0.004998261481939867,
+      0.0036808272026461197,
+      0.0005,
+      0.0005,
+      0.0005
+    ],
+    "horizons": {
+      "center": 0,
+      "geometry": 0,
+      "nominal": 12,
+      "pace": 16
+    },
+    "method": "pace",
+    "query": 12,
+    "scene": 20,
+    "variants": {
+      "frozen": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.03161280873379429,
+          "min_empirical_lateral_margin_m": -0.001894619517406845,
+          "min_nominal_finite_separation_m": 0.03610190756783167,
+          "min_nominal_lateral_margin_m": 0.0022192203871314944,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "neither": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 12,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.03610190756783167,
+          "min_empirical_lateral_margin_m": 0.0062192203871314945,
+          "min_nominal_finite_separation_m": 0.03610190756783167,
+          "min_nominal_lateral_margin_m": 0.0062192203871314945,
+          "reasons": []
+        }
+      },
+      "no_capture": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.03161280873379429,
+          "min_empirical_lateral_margin_m": -0.001894619517406845,
+          "min_nominal_finite_separation_m": 0.03610190756783167,
+          "min_nominal_lateral_margin_m": 0.0022192203871314944,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "no_lateral": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 11,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.03161280873379429,
+          "min_empirical_lateral_margin_m": -0.001894619517406845,
+          "min_nominal_finite_separation_m": 0.03610190756783167,
+          "min_nominal_lateral_margin_m": 0.0022192203871314944,
+          "reasons": []
+        }
+      },
+      "zero_inset": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 11,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.03161280873379429,
+          "min_empirical_lateral_margin_m": 0.002105380482593155,
+          "min_nominal_finite_separation_m": 0.03610190756783167,
+          "min_nominal_lateral_margin_m": 0.0062192203871314945,
+          "reasons": []
+        }
+      },
+      "zero_uncertainty": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 12,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.03610190756783167,
+          "min_empirical_lateral_margin_m": 0.0022192203871314944,
+          "min_nominal_finite_separation_m": 0.03610190756783167,
+          "min_nominal_lateral_margin_m": 0.0022192203871314944,
+          "reasons": []
+        }
+      }
+    }
+  },
+  {
+    "box_step1_m": [
+      0.0034284386622575637,
+      0.004998261481939867,
+      0.0036808272026461197,
+      0.0005,
+      0.0005,
+      0.0005
+    ],
+    "horizons": {
+      "center": 0,
+      "geometry": 0,
+      "nominal": 12,
+      "pace": 19
+    },
+    "method": "pace",
+    "query": 11,
+    "scene": 21,
+    "variants": {
+      "frozen": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.03870569285070078,
+          "min_empirical_lateral_margin_m": -0.002307129188361205,
+          "min_nominal_finite_separation_m": 0.043238938566464706,
+          "min_nominal_lateral_margin_m": 0.0018067107161771345,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "neither": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 12,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.043238938566464706,
+          "min_empirical_lateral_margin_m": 0.005806710716177135,
+          "min_nominal_finite_separation_m": 0.043238938566464706,
+          "min_nominal_lateral_margin_m": 0.005806710716177135,
+          "reasons": []
+        }
+      },
+      "no_capture": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.03870569285070078,
+          "min_empirical_lateral_margin_m": -0.002307129188361205,
+          "min_nominal_finite_separation_m": 0.043238938566464706,
+          "min_nominal_lateral_margin_m": 0.0018067107161771345,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "no_lateral": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 9,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.03870569285070078,
+          "min_empirical_lateral_margin_m": -0.002307129188361205,
+          "min_nominal_finite_separation_m": 0.043238938566464706,
+          "min_nominal_lateral_margin_m": 0.0018067107161771345,
+          "reasons": []
+        }
+      },
+      "zero_inset": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 9,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.03870569285070078,
+          "min_empirical_lateral_margin_m": 0.0016928708116387952,
+          "min_nominal_finite_separation_m": 0.043238938566464706,
+          "min_nominal_lateral_margin_m": 0.005806710716177135,
+          "reasons": []
+        }
+      },
+      "zero_uncertainty": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 12,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.043238938566464706,
+          "min_empirical_lateral_margin_m": 0.0018067107161771345,
+          "min_nominal_finite_separation_m": 0.043238938566464706,
+          "min_nominal_lateral_margin_m": 0.0018067107161771345,
+          "reasons": []
+        }
+      }
+    }
+  },
+  {
+    "box_step1_m": [
+      0.0034284386622575637,
+      0.004998261481939867,
+      0.0036808272026461197,
+      0.0005,
+      0.0005,
+      0.0005
+    ],
+    "horizons": {
+      "center": 0,
+      "geometry": 0,
+      "nominal": 0,
+      "pace": 50
+    },
+    "method": "fixed50",
+    "query": 5,
+    "scene": 22,
+    "variants": {
+      "frozen": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.025590189985133894,
+          "min_empirical_lateral_margin_m": -0.03887268304689064,
+          "min_nominal_finite_separation_m": 0.030241256245731495,
+          "min_nominal_lateral_margin_m": -0.03768611410143191,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "neither": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.030241256245731495,
+          "min_empirical_lateral_margin_m": -0.02523194535317223,
+          "min_nominal_finite_separation_m": 0.030241256245731495,
+          "min_nominal_lateral_margin_m": -0.033686114101431915,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "no_capture": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.025590189985133894,
+          "min_empirical_lateral_margin_m": -0.03887268304689064,
+          "min_nominal_finite_separation_m": 0.030241256245731495,
+          "min_nominal_lateral_margin_m": -0.03768611410143191,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "no_lateral": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 16,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.025590189985133894,
+          "min_empirical_lateral_margin_m": -0.03887268304689064,
+          "min_nominal_finite_separation_m": 0.030241256245731495,
+          "min_nominal_lateral_margin_m": -0.03768611410143191,
+          "reasons": []
+        }
+      },
+      "zero_inset": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.025590189985133894,
+          "min_empirical_lateral_margin_m": -0.034872683046890646,
+          "min_nominal_finite_separation_m": 0.030241256245731495,
+          "min_nominal_lateral_margin_m": -0.033686114101431915,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "zero_uncertainty": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.030241256245731495,
+          "min_empirical_lateral_margin_m": -0.02923194535317223,
+          "min_nominal_finite_separation_m": 0.030241256245731495,
+          "min_nominal_lateral_margin_m": -0.03768611410143191,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "box_step1_m": [
+      0.0034284386622575637,
+      0.004998261481939867,
+      0.0036808272026461197,
+      0.0005,
+      0.0005,
+      0.0005
+    ],
+    "horizons": {
+      "center": 0,
+      "geometry": 0,
+      "nominal": 12,
+      "pace": 14
+    },
+    "method": "pace",
+    "query": 12,
+    "scene": 23,
+    "variants": {
+      "frozen": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.02033833458020323,
+          "min_empirical_lateral_margin_m": -0.004042462370359153,
+          "min_nominal_finite_separation_m": 0.024876379662408493,
+          "min_nominal_lateral_margin_m": 7.137753417918447e-05,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "neither": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 12,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.024876379662408493,
+          "min_empirical_lateral_margin_m": 0.004071377534179185,
+          "min_nominal_finite_separation_m": 0.024876379662408493,
+          "min_nominal_lateral_margin_m": 0.0040713775341791845,
+          "reasons": []
+        }
+      },
+      "no_capture": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.02033833458020323,
+          "min_empirical_lateral_margin_m": -0.004042462370359153,
+          "min_nominal_finite_separation_m": 0.024876379662408493,
+          "min_nominal_lateral_margin_m": 7.137753417918447e-05,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "no_lateral": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 11,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.02033833458020323,
+          "min_empirical_lateral_margin_m": -0.004042462370359153,
+          "min_nominal_finite_separation_m": 0.024876379662408493,
+          "min_nominal_lateral_margin_m": 7.137753417918447e-05,
+          "reasons": []
+        }
+      },
+      "zero_inset": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.02033833458020323,
+          "min_empirical_lateral_margin_m": -4.246237035915312e-05,
+          "min_nominal_finite_separation_m": 0.024876379662408493,
+          "min_nominal_lateral_margin_m": 0.0040713775341791845,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "zero_uncertainty": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 12,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.024876379662408493,
+          "min_empirical_lateral_margin_m": 7.137753417918533e-05,
+          "min_nominal_finite_separation_m": 0.024876379662408493,
+          "min_nominal_lateral_margin_m": 7.137753417918447e-05,
+          "reasons": []
+        }
+      }
+    }
+  },
+  {
+    "box_step1_m": [
+      0.0034284386622575637,
+      0.004998261481939867,
+      0.0036808272026461197,
+      0.0005,
+      0.0005,
+      0.0005
+    ],
+    "horizons": {
+      "center": 0,
+      "geometry": 0,
+      "nominal": 0,
+      "pace": 50
+    },
+    "method": "pace",
+    "query": 11,
+    "scene": 24,
+    "variants": {
+      "frozen": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.02906568966674433,
+          "min_empirical_lateral_margin_m": -0.029468054248518526,
+          "min_nominal_finite_separation_m": 0.03361714977335919,
+          "min_nominal_lateral_margin_m": -0.02403678006468644,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "neither": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.03361714977335919,
+          "min_empirical_lateral_margin_m": -0.02003678006468644,
+          "min_nominal_finite_separation_m": 0.03361714977335919,
+          "min_nominal_lateral_margin_m": -0.02003678006468644,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "no_capture": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.02906568966674433,
+          "min_empirical_lateral_margin_m": -0.029468054248518526,
+          "min_nominal_finite_separation_m": 0.03361714977335919,
+          "min_nominal_lateral_margin_m": -0.02403678006468644,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "no_lateral": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 16,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.02906568966674433,
+          "min_empirical_lateral_margin_m": -0.029468054248518526,
+          "min_nominal_finite_separation_m": 0.03361714977335919,
+          "min_nominal_lateral_margin_m": -0.02403678006468644,
+          "reasons": []
+        }
+      },
+      "zero_inset": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.02906568966674433,
+          "min_empirical_lateral_margin_m": -0.02546805424851853,
+          "min_nominal_finite_separation_m": 0.03361714977335919,
+          "min_nominal_lateral_margin_m": -0.02003678006468644,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      },
+      "zero_uncertainty": {
+        "first_stop_reasons": [
+          "near_top_center_outside_lateral_inset"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": 0.03361714977335919,
+          "min_empirical_lateral_margin_m": -0.02403678006468644,
+          "min_nominal_finite_separation_m": 0.03361714977335919,
+          "min_nominal_lateral_margin_m": -0.02403678006468644,
+          "reasons": [
+            "near_top_center_outside_lateral_inset"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "box_step1_m": [
+      0.0034284386622575637,
+      0.004998261481939867,
+      0.0036808272026461197,
+      0.0005,
+      0.0005,
+      0.0005
+    ],
+    "horizons": {
+      "center": 0,
+      "geometry": 0,
+      "nominal": 0,
+      "pace": 11
+    },
+    "method": "pace",
+    "query": 12,
+    "scene": 25,
+    "variants": {
+      "frozen": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.006346422312742843,
+          "min_empirical_lateral_margin_m": 0.011474448957166717,
+          "min_nominal_finite_separation_m": -0.0018566690849292113,
+          "min_nominal_lateral_margin_m": 0.016905723140998804,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "neither": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.0018566690849292113,
+          "min_empirical_lateral_margin_m": 0.020905723140998804,
+          "min_nominal_finite_separation_m": -0.0018566690849292113,
+          "min_nominal_lateral_margin_m": 0.020905723140998804,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "no_capture": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.006346422312742843,
+          "min_empirical_lateral_margin_m": 0.011474448957166717,
+          "min_nominal_finite_separation_m": -0.0018566690849292113,
+          "min_nominal_lateral_margin_m": 0.016905723140998804,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "no_lateral": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.006346422312742843,
+          "min_empirical_lateral_margin_m": 0.011474448957166717,
+          "min_nominal_finite_separation_m": -0.0018566690849292113,
+          "min_nominal_lateral_margin_m": 0.016905723140998804,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "zero_inset": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.006346422312742843,
+          "min_empirical_lateral_margin_m": 0.015474448957166717,
+          "min_nominal_finite_separation_m": -0.0018566690849292113,
+          "min_nominal_lateral_margin_m": 0.020905723140998804,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      },
+      "zero_uncertainty": {
+        "first_stop_reasons": [
+          "possible_finite_box_contact"
+        ],
+        "h": 0,
+        "step1": {
+          "capture_entry": false,
+          "min_empirical_finite_separation_m": -0.0018566690849292113,
+          "min_empirical_lateral_margin_m": 0.016905723140998804,
+          "min_nominal_finite_separation_m": -0.0018566690849292113,
+          "min_nominal_lateral_margin_m": 0.016905723140998804,
+          "reasons": [
+            "possible_finite_box_contact"
+          ]
+        }
+      }
+    }
+  }
+]

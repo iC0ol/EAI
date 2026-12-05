@@ -1,0 +1,368 @@
+[
+  {
+    "center_warned": true,
+    "finite_sat_mm": -0.02112127872016742,
+    "first_after_event_open_command": null,
+    "first_frame_label": "top_edge_consistent",
+    "first_point_metrics": [
+      {
+        "green_bottom_delta_mm": 0.02237594991893674,
+        "impulse_ns": 0.0004069917488261688,
+        "normal_z_toward_red": -0.999999998024719,
+        "red_side_inset_mm": -0.005343429391322513,
+        "red_top_delta_mm": -0.002411050745016602,
+        "separation_mm": 0.0957828015089035
+      }
+    ],
+    "geometry_warned": true,
+    "later_counts_by_label": {
+      "top_edge_consistent": 125
+    },
+    "later_first_physics_by_label": {
+      "top_edge_consistent": 21788
+    },
+    "max_grasp_drift_from_query_mm": 0.8170961751405779,
+    "max_grasp_rotation_from_query_deg": 0.4108615693522286,
+    "max_red_displacement_from_query_mm": 0.13236444540181563,
+    "max_red_rotation_from_query_deg": 0.19981918862702122,
+    "method": "pace",
+    "original_event": {
+      "label": "unknown",
+      "native_step": 282,
+      "physics": 21787,
+      "reason": "red_green_active_contact_surface_ambiguous",
+      "step": 12,
+      "substep": 38
+    },
+    "peak_xy_object_shift_from_event_mm": 0.2532475050356735,
+    "query": 11,
+    "scene": 14,
+    "substeps_available_after_first": 125
+  },
+  {
+    "center_warned": true,
+    "finite_sat_mm": -0.006838385196977076,
+    "first_after_event_open_command": null,
+    "first_frame_label": "top_edge_consistent",
+    "first_point_metrics": [
+      {
+        "green_bottom_delta_mm": 0.006821081375132931,
+        "impulse_ns": 0.00017527805519994649,
+        "normal_z_toward_red": -0.9999249316225545,
+        "red_side_inset_mm": -0.0001945350749169017,
+        "red_top_delta_mm": -0.00024044994059377323,
+        "separation_mm": 0.1088242934201844
+      }
+    ],
+    "geometry_warned": true,
+    "later_counts_by_label": {
+      "no_active_red_green_points": 47,
+      "top_edge_consistent": 78
+    },
+    "later_first_physics_by_label": {
+      "no_active_red_green_points": 20529,
+      "top_edge_consistent": 20458
+    },
+    "max_grasp_drift_from_query_mm": 0.4010813279548569,
+    "max_grasp_rotation_from_query_deg": 0.22872554915969193,
+    "max_red_displacement_from_query_mm": 0.2586394586248434,
+    "max_red_rotation_from_query_deg": 0.36185041231939213,
+    "method": "pace",
+    "original_event": {
+      "label": "unknown",
+      "native_step": 255,
+      "physics": 20457,
+      "reason": "red_green_active_contact_surface_ambiguous",
+      "step": 1,
+      "substep": 27
+    },
+    "peak_xy_object_shift_from_event_mm": 1.0204096657065367,
+    "query": 12,
+    "scene": 16,
+    "substeps_available_after_first": 125
+  },
+  {
+    "center_warned": true,
+    "finite_sat_mm": 0.0010090086631567297,
+    "first_after_event_open_command": null,
+    "first_frame_label": "top_edge_consistent",
+    "first_point_metrics": [
+      {
+        "green_bottom_delta_mm": -0.0003289896221524147,
+        "impulse_ns": 1.2608299182940177e-05,
+        "normal_z_toward_red": -0.9999917324193848,
+        "red_side_inset_mm": 0.0002604760123807448,
+        "red_top_delta_mm": 0.0006818108693046332,
+        "separation_mm": 0.017735965229803696
+      }
+    ],
+    "geometry_warned": true,
+    "later_counts_by_label": {
+      "top_edge_consistent": 125
+    },
+    "later_first_physics_by_label": {
+      "top_edge_consistent": 21785
+    },
+    "max_grasp_drift_from_query_mm": 1.5946088084228598,
+    "max_grasp_rotation_from_query_deg": 1.9886148056085036,
+    "max_red_displacement_from_query_mm": 0.16692265255157254,
+    "max_red_rotation_from_query_deg": 0.24271267275847855,
+    "method": "pace",
+    "original_event": {
+      "label": "unknown",
+      "native_step": 278,
+      "physics": 21784,
+      "reason": "red_green_active_contact_surface_ambiguous",
+      "step": 2,
+      "substep": 1
+    },
+    "peak_xy_object_shift_from_event_mm": 0.45983747859526225,
+    "query": 11,
+    "scene": 17,
+    "substeps_available_after_first": 125
+  },
+  {
+    "center_warned": true,
+    "finite_sat_mm": 0.000869838742794532,
+    "first_after_event_open_command": null,
+    "first_frame_label": "top_edge_consistent",
+    "first_point_metrics": [
+      {
+        "green_bottom_delta_mm": -0.0022325712973961243,
+        "impulse_ns": 1.1023902655590787e-05,
+        "normal_z_toward_red": -0.9999999998483724,
+        "red_side_inset_mm": -0.001407033478843106,
+        "red_top_delta_mm": -0.0010185218476677083,
+        "separation_mm": 0.02199411392211914
+      }
+    ],
+    "geometry_warned": true,
+    "later_counts_by_label": {
+      "top_edge_consistent": 125
+    },
+    "later_first_physics_by_label": {
+      "top_edge_consistent": 23618
+    },
+    "max_grasp_drift_from_query_mm": 1.0311302901994301,
+    "max_grasp_rotation_from_query_deg": 1.0321514028414247,
+    "max_red_displacement_from_query_mm": 0.3440052000462598,
+    "max_red_rotation_from_query_deg": 0.4557184816108594,
+    "method": "pace",
+    "original_event": {
+      "label": "unknown",
+      "native_step": 318,
+      "physics": 23617,
+      "reason": "red_green_active_contact_surface_ambiguous",
+      "step": 14,
+      "substep": 43
+    },
+    "peak_xy_object_shift_from_event_mm": 0.2838372836991941,
+    "query": 12,
+    "scene": 20,
+    "substeps_available_after_first": 125
+  },
+  {
+    "center_warned": true,
+    "finite_sat_mm": -0.02255417741032703,
+    "first_after_event_open_command": 20480,
+    "first_frame_label": "top_edge_consistent",
+    "first_point_metrics": [
+      {
+        "green_bottom_delta_mm": 0.03007082314109011,
+        "impulse_ns": 0.0014996172624003124,
+        "normal_z_toward_red": -0.9998951377836086,
+        "red_side_inset_mm": 0.014338444299072384,
+        "red_top_delta_mm": -0.0017350824864995062,
+        "separation_mm": 0.008741111741983332
+      }
+    ],
+    "geometry_warned": true,
+    "later_counts_by_label": {
+      "top_edge_consistent": 125
+    },
+    "later_first_physics_by_label": {
+      "top_edge_consistent": 20419
+    },
+    "max_grasp_drift_from_query_mm": 1.8668946772892359,
+    "max_grasp_rotation_from_query_deg": 1.1375592191410355,
+    "max_red_displacement_from_query_mm": 0.2228386987604319,
+    "max_red_rotation_from_query_deg": 0.26786041142431044,
+    "method": "pace",
+    "original_event": {
+      "label": "unknown",
+      "native_step": 276,
+      "physics": 20418,
+      "reason": "red_green_active_contact_surface_ambiguous",
+      "step": 19,
+      "substep": 21
+    },
+    "peak_xy_object_shift_from_event_mm": 1.309598808020802,
+    "query": 11,
+    "scene": 21,
+    "substeps_available_after_first": 125
+  },
+  {
+    "center_warned": true,
+    "finite_sat_mm": -0.051314377119231896,
+    "first_after_event_open_command": null,
+    "first_frame_label": "top_edge_consistent",
+    "first_point_metrics": [
+      {
+        "green_bottom_delta_mm": 0.05074490061811668,
+        "impulse_ns": 0.0019467423240625429,
+        "normal_z_toward_red": -0.999784587018111,
+        "red_side_inset_mm": -0.0006433280419493315,
+        "red_top_delta_mm": 0.0005722785331244151,
+        "separation_mm": 0.02890447467507329
+      }
+    ],
+    "geometry_warned": true,
+    "later_counts_by_label": {
+      "top_edge_consistent": 125
+    },
+    "later_first_physics_by_label": {
+      "top_edge_consistent": 19910
+    },
+    "max_grasp_drift_from_query_mm": 1.0107207258977704,
+    "max_grasp_rotation_from_query_deg": 0.6787390405100447,
+    "max_red_displacement_from_query_mm": 0.1540861870315092,
+    "max_red_rotation_from_query_deg": 0.21075849484569825,
+    "method": "fixed50",
+    "original_event": {
+      "label": "unknown",
+      "native_step": 268,
+      "physics": 19909,
+      "reason": "red_green_active_contact_surface_ambiguous",
+      "step": 18,
+      "substep": 25
+    },
+    "peak_xy_object_shift_from_event_mm": 0.2136509404872192,
+    "query": 5,
+    "scene": 22,
+    "substeps_available_after_first": 125
+  },
+  {
+    "center_warned": true,
+    "finite_sat_mm": -0.05992206436193637,
+    "first_after_event_open_command": null,
+    "first_frame_label": "top_edge_consistent",
+    "first_point_metrics": [
+      {
+        "green_bottom_delta_mm": 0.05966297513100918,
+        "impulse_ns": 0.003015689320638552,
+        "normal_z_toward_red": -0.9999999939398808,
+        "red_side_inset_mm": -0.009199205605690125,
+        "red_top_delta_mm": -0.004611732273507307,
+        "separation_mm": 0.007618218660354614
+      }
+    ],
+    "geometry_warned": true,
+    "later_counts_by_label": {
+      "no_active_red_green_points": 54,
+      "top_edge_consistent": 71
+    },
+    "later_first_physics_by_label": {
+      "no_active_red_green_points": 20118,
+      "top_edge_consistent": 20083
+    },
+    "max_grasp_drift_from_query_mm": 0.194074045535082,
+    "max_grasp_rotation_from_query_deg": 0.5509922684971769,
+    "max_red_displacement_from_query_mm": 0.3019156112884864,
+    "max_red_rotation_from_query_deg": 0.4449251697719564,
+    "method": "pace",
+    "original_event": {
+      "label": "unknown",
+      "native_step": 278,
+      "physics": 20082,
+      "reason": "red_green_active_contact_surface_ambiguous",
+      "step": 12,
+      "substep": 15
+    },
+    "peak_xy_object_shift_from_event_mm": 0.8822501664178313,
+    "query": 11,
+    "scene": 22,
+    "substeps_available_after_first": 125
+  },
+  {
+    "center_warned": true,
+    "finite_sat_mm": -0.011731152059889921,
+    "first_after_event_open_command": null,
+    "first_frame_label": "top_edge_consistent",
+    "first_point_metrics": [
+      {
+        "green_bottom_delta_mm": 0.006152187683707705,
+        "impulse_ns": 0.0003108321399309771,
+        "normal_z_toward_red": -0.9999999578748798,
+        "red_side_inset_mm": 0.008870668691998707,
+        "red_top_delta_mm": -0.004418620838383264,
+        "separation_mm": 0.027041882276535034
+      }
+    ],
+    "geometry_warned": true,
+    "later_counts_by_label": {
+      "top_edge_consistent": 125
+    },
+    "later_first_physics_by_label": {
+      "top_edge_consistent": 18251
+    },
+    "max_grasp_drift_from_query_mm": 3.432261051271935,
+    "max_grasp_rotation_from_query_deg": 1.2295069650367774,
+    "max_red_displacement_from_query_mm": 0.716152390397604,
+    "max_red_rotation_from_query_deg": 0.6289267963837225,
+    "method": "pace",
+    "original_event": {
+      "label": "unknown",
+      "native_step": 259,
+      "physics": 18250,
+      "reason": "red_green_active_contact_surface_ambiguous",
+      "step": 14,
+      "substep": 8
+    },
+    "peak_xy_object_shift_from_event_mm": 0.9561688183796124,
+    "query": 12,
+    "scene": 23,
+    "substeps_available_after_first": 125
+  },
+  {
+    "center_warned": true,
+    "finite_sat_mm": -0.005404546010206318,
+    "first_after_event_open_command": null,
+    "first_frame_label": "top_edge_consistent",
+    "first_point_metrics": [
+      {
+        "green_bottom_delta_mm": 0.007462516849247175,
+        "impulse_ns": 0.0010595726579081346,
+        "normal_z_toward_red": -0.9998955233793412,
+        "red_side_inset_mm": 0.005312150949864092,
+        "red_top_delta_mm": 0.004144259863860661,
+        "separation_mm": 0.005153529400558909
+      }
+    ],
+    "geometry_warned": true,
+    "later_counts_by_label": {
+      "no_active_red_green_points": 69,
+      "top_edge_consistent": 56
+    },
+    "later_first_physics_by_label": {
+      "no_active_red_green_points": 20832,
+      "top_edge_consistent": 20802
+    },
+    "max_grasp_drift_from_query_mm": 0.9741319200619971,
+    "max_grasp_rotation_from_query_deg": 0.8915413804767003,
+    "max_red_displacement_from_query_mm": 0.11389947979921905,
+    "max_red_rotation_from_query_deg": 0.15543413690217764,
+    "method": "pace",
+    "original_event": {
+      "label": "unknown",
+      "native_step": 283,
+      "physics": 20801,
+      "reason": "red_green_active_contact_surface_ambiguous",
+      "step": 24,
+      "substep": 13
+    },
+    "peak_xy_object_shift_from_event_mm": 0.887423511613952,
+    "query": 11,
+    "scene": 24,
+    "substeps_available_after_first": 125
+  }
+]

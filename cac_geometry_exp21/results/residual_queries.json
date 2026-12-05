@@ -1,0 +1,2871 @@
+[
+  {
+    "h": 10,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": 0.006376802921295166,
+      "grasp_drift": 0.05395810154838171,
+      "linear_vs_actual": 0.008115591095393837,
+      "linear_vs_drive": 0.006229317098458309,
+      "target_drift": 0.000488482519092075
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 556,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 556,
+        "rms_mm": [
+          0.00047449027170483793,
+          0.03185763358350739,
+          0.00017956851205128298,
+          0.00033767345229147226,
+          7.235608470611611e-05,
+          8.797949014922239e-05
+        ]
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 556,
+        "rms_mm": [
+          0.0003705215367525358,
+          0.031927323577134764,
+          0.00020336423818762843,
+          0.0003382002712623819,
+          7.340578893812909e-05,
+          7.816738297251291e-05
+        ]
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 556,
+        "rms_mm": [
+          4.379932238424863e-05,
+          5.209584489375873e-05,
+          8.527937940985795e-05,
+          3.686001326969116e-05,
+          2.9744321893085207e-05,
+          5.9785188721921944e-05
+        ]
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 556,
+        "rms_mm": [
+          0.00035918001665888354,
+          0.03194338196549512,
+          0.00021603274754002127,
+          0.00033603751200147536,
+          6.46920608855312e-05,
+          5.564739158401152e-05
+        ]
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 556,
+        "rms_mm": [
+          1.6795535018364751,
+          1.0300741951901211,
+          1.0764605938753247,
+          0.10770952893814772,
+          0.101420878752195,
+          0.07842572517756331
+        ]
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 556,
+        "rms_mm": [
+          1.6794253429752417,
+          1.0297074343955772,
+          1.0771016485850267,
+          0.10770939247177644,
+          0.10142102491726201,
+          0.07842576351669343
+        ]
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 556,
+        "rms_mm": [
+          1.6062588802777191,
+          1.1493662884337956,
+          1.1355897229470884,
+          0.10879471751960507,
+          0.10268328411378244,
+          0.08832363488379671
+        ]
+      }
+    },
+    "query": 11,
+    "scene": 14,
+    "scorable_prefix": 556
+  },
+  {
+    "h": 12,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": 0.006619811058044434,
+      "grasp_drift": 0.08145488583264025,
+      "linear_vs_actual": 0.007835407527125637,
+      "linear_vs_drive": 0.006053500394087252,
+      "target_drift": 0.0004988004625001306
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 665,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 665,
+        "rms_mm": [
+          0.0006011733564727289,
+          0.029569354188627703,
+          0.001261562297688493,
+          0.0002823986767989765,
+          0.0002700274487269466,
+          0.0012362997590889156
+        ]
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 665,
+        "rms_mm": [
+          0.0006859235665703954,
+          0.02961843194792664,
+          0.0012208961495879568,
+          0.0002791697254814984,
+          0.00026351814255125744,
+          0.001232689453682142
+        ]
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 665,
+        "rms_mm": [
+          4.296180004738755e-05,
+          7.152643158461861e-05,
+          4.64661824070619e-05,
+          2.6686263460268428e-05,
+          3.274006299848335e-05,
+          5.4312107793178684e-05
+        ]
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 665,
+        "rms_mm": [
+          0.0006734088219501076,
+          0.029649661256170662,
+          0.0012075839832650583,
+          0.0002804364482148696,
+          0.0002719918774103888,
+          0.0012101978806210495
+        ]
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 665,
+        "rms_mm": [
+          1.8143176395158822,
+          1.03576873313262,
+          0.9011107753000137,
+          0.1238487720624745,
+          0.11618525687417353,
+          0.09346849608536084
+        ]
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 665,
+        "rms_mm": [
+          1.8142032717288974,
+          1.0356526997330455,
+          0.9015577182121223,
+          0.12384734215070399,
+          0.11618707181641735,
+          0.09346847333548261
+        ]
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 665,
+        "rms_mm": [
+          1.7799264774289671,
+          1.155092201064033,
+          0.995831908704651,
+          0.12889919192145596,
+          0.12176876646096808,
+          0.10344703013620596
+        ]
+      }
+    },
+    "query": 12,
+    "scene": 15,
+    "scorable_prefix": 665
+  },
+  {
+    "h": 0,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": null,
+    "prefix_variants": {},
+    "query": 13,
+    "scene": 15,
+    "scorable_prefix": 0
+  },
+  {
+    "h": 6,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": 0.006336510181427002,
+      "grasp_drift": 0.06209716689265795,
+      "linear_vs_actual": 0.007009512066249446,
+      "linear_vs_drive": 0.006181348409509235,
+      "target_drift": 0.0005502045764165099
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 433,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 433,
+        "rms_mm": [
+          0.000477135209838781,
+          0.04305777593288143,
+          0.0005454535999060427,
+          0.0006669430381197741,
+          0.00022732393326542938,
+          0.00023522390678949617
+        ]
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 433,
+        "rms_mm": [
+          0.00046261257237768837,
+          0.04307632555912999,
+          0.0004734424092965764,
+          0.0006629224546874419,
+          0.00023787243472855294,
+          0.00023426074956248592
+        ]
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 433,
+        "rms_mm": [
+          1.6113918863503223e-05,
+          9.784444607487931e-05,
+          6.553302100739675e-05,
+          2.8389145511987874e-05,
+          4.257755696834309e-05,
+          5.462300957402323e-05
+        ]
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 433,
+        "rms_mm": [
+          0.00046506699721667543,
+          0.0430442342663868,
+          0.0004383690529457001,
+          0.0006729377614605854,
+          0.00024553183205544793,
+          0.00023496354394903431
+        ]
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 433,
+        "rms_mm": [
+          1.736499274188318,
+          1.237846413891359,
+          1.923647081075972,
+          0.10259676394730351,
+          0.13236169750599602,
+          0.3550630167580217
+        ]
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 433,
+        "rms_mm": [
+          1.7363775100457337,
+          1.2372105855397222,
+          1.9243103807289164,
+          0.10259644629348286,
+          0.1323617139811303,
+          0.3550629842014164
+        ]
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 433,
+        "rms_mm": [
+          1.6909452613031872,
+          1.303200756097819,
+          1.9759782559550298,
+          0.1080166345484797,
+          0.1331780679779487,
+          0.3653416226587874
+        ]
+      }
+    },
+    "query": 11,
+    "scene": 16,
+    "scorable_prefix": 433
+  },
+  {
+    "h": 0,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": null,
+      "grasp_drift": null,
+      "linear_vs_actual": null,
+      "linear_vs_drive": null,
+      "target_drift": null
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      }
+    },
+    "query": 12,
+    "scene": 16,
+    "scorable_prefix": 0
+  },
+  {
+    "h": 7,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": 0.00640106201171875,
+      "grasp_drift": 0.05834831368328162,
+      "linear_vs_actual": 0.008018617690274121,
+      "linear_vs_drive": 0.006231674339628124,
+      "target_drift": 0.0005515738291675703
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 509,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 509,
+        "rms_mm": [
+          0.00024455864126573314,
+          0.04088460167073685,
+          0.0011143550706552987,
+          0.00025294731482555284,
+          0.00014809910303743292,
+          8.448246314281694e-05
+        ]
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 509,
+        "rms_mm": [
+          0.0002064873981360544,
+          0.04090807599100525,
+          0.001058207159221901,
+          0.00025775377745864515,
+          0.00014879713283599933,
+          8.830226215769468e-05
+        ]
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 509,
+        "rms_mm": [
+          0.00010559879443690163,
+          9.831623063196737e-05,
+          9.761573705058328e-05,
+          9.746529396093933e-05,
+          6.150402198321092e-05,
+          6.062498978669712e-05
+        ]
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 509,
+        "rms_mm": [
+          0.000236483523442058,
+          0.04094489668066414,
+          0.0010682725078152175,
+          0.0002736780423916196,
+          0.00012194961960185185,
+          0.0001112774783396819
+        ]
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 509,
+        "rms_mm": [
+          1.8149391397139385,
+          1.2447362314800805,
+          1.5374083593803056,
+          0.1096951808644759,
+          0.09417481998580413,
+          0.13263495605474127
+        ]
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 509,
+        "rms_mm": [
+          1.814788371371799,
+          1.2440638880886876,
+          1.5381568199699225,
+          0.10969510015923252,
+          0.09417497035198615,
+          0.13263502318849432
+        ]
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 509,
+        "rms_mm": [
+          1.7271034436859884,
+          1.3387788020395273,
+          1.5726735627973036,
+          0.1125384549804288,
+          0.09806279094228296,
+          0.1380662440347424
+        ]
+      }
+    },
+    "query": 10,
+    "scene": 17,
+    "scorable_prefix": 509
+  },
+  {
+    "h": 0,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": null,
+      "grasp_drift": null,
+      "linear_vs_actual": null,
+      "linear_vs_drive": null,
+      "target_drift": null
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      }
+    },
+    "query": 11,
+    "scene": 17,
+    "scorable_prefix": 0
+  },
+  {
+    "h": 0,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": null,
+      "grasp_drift": null,
+      "linear_vs_actual": null,
+      "linear_vs_drive": null,
+      "target_drift": null
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      }
+    },
+    "query": 10,
+    "scene": 18,
+    "scorable_prefix": 0
+  },
+  {
+    "h": 13,
+    "method": "fixed50",
+    "misses_prefix": 92,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": 0.006592512130737305,
+      "grasp_drift": 0.2412298906208622,
+      "linear_vs_actual": 0.011915469331028272,
+      "linear_vs_drive": 0.012141759212636494,
+      "target_drift": 0.0
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1225,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1225,
+        "rms_mm": [
+          0.05292586163027219,
+          0.06970902417808766,
+          0.03826711510364362,
+          0.18679392628477656,
+          0.07122458152594517,
+          0.1390720262498624
+        ]
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1225,
+        "rms_mm": [
+          0.0528904841452858,
+          0.06975154672895759,
+          0.03824199379749495,
+          0.18678711176521212,
+          0.07122467742525289,
+          0.13906861891516548
+        ]
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1225,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1225,
+        "rms_mm": [
+          0.0528904841452858,
+          0.06975154672895759,
+          0.03824199379749495,
+          0.18678711176521212,
+          0.07122467742525289,
+          0.13906861891516548
+        ]
+      },
+      "exact_linear_fk": {
+        "misses": 92,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          92
+        ],
+        "n": 1225,
+        "rms_mm": [
+          0.5097333797906578,
+          2.365431084567817,
+          0.9458606478497543,
+          0.2020230073074997,
+          0.11259912829891293,
+          0.3005257114562865
+        ]
+      },
+      "original_interpolated": {
+        "misses": 92,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          92
+        ],
+        "n": 1225,
+        "rms_mm": [
+          0.5097511731862787,
+          2.365045655862425,
+          0.9468860740382882,
+          0.2019653077644575,
+          0.11259875373751252,
+          0.3005259034379373
+        ]
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1225,
+        "rms_mm": [
+          0.5339037698851324,
+          2.204507710525495,
+          0.8500237800338221,
+          0.20266318463285246,
+          0.10884878798924397,
+          0.2459353163347143
+        ]
+      }
+    },
+    "query": 5,
+    "scene": 19,
+    "scorable_prefix": 1225
+  },
+  {
+    "h": 14,
+    "method": "pace",
+    "misses_prefix": 187,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": 0.006574690341949463,
+      "grasp_drift": 0.1531293470380533,
+      "linear_vs_actual": 0.011205974607935432,
+      "linear_vs_drive": 0.011470410614481452,
+      "target_drift": 0.0
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1172,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1172,
+        "rms_mm": [
+          0.0011293031700243348,
+          0.0643648295931079,
+          0.03516640094669922,
+          0.00036111649992138513,
+          0.00034245434455086496,
+          0.00028670409365818276
+        ]
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1172,
+        "rms_mm": [
+          0.0011276001957614531,
+          0.06442052495290618,
+          0.035173593079522225,
+          0.00036222568280014047,
+          0.000334347587552571,
+          0.00028312812327775585
+        ]
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1172,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1172,
+        "rms_mm": [
+          0.0011276001957614531,
+          0.06442052495290618,
+          0.035173593079522225,
+          0.00036222568280014047,
+          0.000334347587552571,
+          0.00028312812327775585
+        ]
+      },
+      "exact_linear_fk": {
+        "misses": 187,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          187
+        ],
+        "n": 1172,
+        "rms_mm": [
+          0.411176745929206,
+          2.3162390966201265,
+          0.9484824407216563,
+          0.04487557842990571,
+          0.06355726329864353,
+          0.3547833258566802
+        ]
+      },
+      "original_interpolated": {
+        "misses": 187,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          187
+        ],
+        "n": 1172,
+        "rms_mm": [
+          0.4111911630433084,
+          2.315894094679892,
+          0.9493912811813536,
+          0.04489084324538831,
+          0.06353612547330105,
+          0.35478320233560967
+        ]
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1172,
+        "rms_mm": [
+          0.4280386459164389,
+          2.1736864076095896,
+          0.8551222347761116,
+          0.04792403824162697,
+          0.06167424713135162,
+          0.3213499057551519
+        ]
+      }
+    },
+    "query": 10,
+    "scene": 19,
+    "scorable_prefix": 1172
+  },
+  {
+    "h": 10,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": 0.006471872329711914,
+      "grasp_drift": 0.05064835192326659,
+      "linear_vs_actual": 0.007769362860997164,
+      "linear_vs_drive": 0.006312348067192497,
+      "target_drift": 0.0008111523234898059
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 568,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 568,
+        "rms_mm": [
+          0.0009928767626015981,
+          0.029468487773987778,
+          0.00026224124390204415,
+          0.00022761177388538068,
+          0.00017203313943674745,
+          8.677538328300902e-05
+        ]
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 568,
+        "rms_mm": [
+          0.0009503075220475067,
+          0.029507268938688064,
+          0.0003013582187405127,
+          0.00022749525508628044,
+          0.00016623311022962968,
+          8.654792709610611e-05
+        ]
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 568,
+        "rms_mm": [
+          0.00013656944939350875,
+          0.00017471594386954286,
+          8.132925032400405e-05,
+          7.767051837262662e-05,
+          0.00010023061948183271,
+          6.651588800188918e-05
+        ]
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 568,
+        "rms_mm": [
+          0.0009968300756627642,
+          0.029429312889654325,
+          0.00026763993660015525,
+          0.00021412282163974118,
+          0.00010448776082671432,
+          7.350030000901432e-05
+        ]
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 568,
+        "rms_mm": [
+          1.794042516686585,
+          1.0276772957421132,
+          1.1167571620054022,
+          0.12309462744580484,
+          0.13094229498828797,
+          0.2561277950249325
+        ]
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 568,
+        "rms_mm": [
+          1.7939329420655061,
+          1.0274612921238806,
+          1.1173398379865813,
+          0.12309265630014131,
+          0.13094389174230228,
+          0.25612763865473726
+        ]
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 568,
+        "rms_mm": [
+          1.7471453991258998,
+          1.1198840546056161,
+          1.1765973117315984,
+          0.130419343173266,
+          0.13477462582991093,
+          0.26770478289227767
+        ]
+      }
+    },
+    "query": 11,
+    "scene": 19,
+    "scorable_prefix": 568
+  },
+  {
+    "h": 0,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": null,
+      "grasp_drift": null,
+      "linear_vs_actual": null,
+      "linear_vs_drive": null,
+      "target_drift": null
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      }
+    },
+    "query": 12,
+    "scene": 20,
+    "scorable_prefix": 0
+  },
+  {
+    "h": 4,
+    "method": "fixed50",
+    "misses_prefix": 177,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": 0.006729036569595337,
+      "grasp_drift": 0.17496946452908868,
+      "linear_vs_actual": 0.012046828199845247,
+      "linear_vs_drive": 0.012241757740002565,
+      "target_drift": 0.0
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 593,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 593,
+        "rms_mm": [
+          0.00040466547336899056,
+          0.08521152303459059,
+          0.03166181666470526,
+          0.00021220319341202582,
+          0.0008776921008876654,
+          0.0015683526962963388
+        ]
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 593,
+        "rms_mm": [
+          0.0004609088192515113,
+          0.08529390370348673,
+          0.03168479308223196,
+          0.0002130871862964958,
+          0.0008778414620847883,
+          0.001564510036434316
+        ]
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 593,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 593,
+        "rms_mm": [
+          0.0004609088192515113,
+          0.08529390370348673,
+          0.03168479308223196,
+          0.0002130871862964958,
+          0.0008778414620847883,
+          0.001564510036434316
+        ]
+      },
+      "exact_linear_fk": {
+        "misses": 177,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          177
+        ],
+        "n": 593,
+        "rms_mm": [
+          1.0603689546173543,
+          2.309573663596807,
+          1.6178081642327866,
+          0.11172248766221583,
+          0.0265611639162387,
+          0.3826113600904729
+        ]
+      },
+      "original_interpolated": {
+        "misses": 177,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          177
+        ],
+        "n": 593,
+        "rms_mm": [
+          1.0603618416572582,
+          2.307744037299274,
+          1.6192803626008934,
+          0.11178007807114748,
+          0.026736193274226456,
+          0.3826096128546517
+        ]
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 593,
+        "rms_mm": [
+          1.116832814836605,
+          2.2521720209393905,
+          1.5103546680342705,
+          0.11592940563321051,
+          0.03022857575925592,
+          0.3156291584124014
+        ]
+      }
+    },
+    "query": 5,
+    "scene": 21,
+    "scorable_prefix": 593
+  },
+  {
+    "h": 0,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": null,
+      "grasp_drift": null,
+      "linear_vs_actual": null,
+      "linear_vs_drive": null,
+      "target_drift": null
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      }
+    },
+    "query": 11,
+    "scene": 21,
+    "scorable_prefix": 0
+  },
+  {
+    "h": 0,
+    "method": "fixed50",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": null,
+      "grasp_drift": null,
+      "linear_vs_actual": null,
+      "linear_vs_drive": null,
+      "target_drift": null
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      }
+    },
+    "query": 5,
+    "scene": 22,
+    "scorable_prefix": 0
+  },
+  {
+    "h": 8,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": 0.006595790386199951,
+      "grasp_drift": 0.09128661099758192,
+      "linear_vs_actual": 0.007358888075709391,
+      "linear_vs_drive": 0.006229088761116164,
+      "target_drift": 0.0005207519552973228
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 457,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 457,
+        "rms_mm": [
+          0.0010531525121855248,
+          0.054237141017113216,
+          0.0006819302026280751,
+          0.00095883974328643,
+          0.00018754118128002487,
+          0.0001678348167665796
+        ]
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 457,
+        "rms_mm": [
+          0.001144571850488915,
+          0.05427839726152085,
+          0.0006849795960291769,
+          0.000957590508511586,
+          0.00019041899011628982,
+          0.0001698239056626526
+        ]
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 457,
+        "rms_mm": [
+          3.697323394768231e-05,
+          5.739977136378186e-05,
+          8.293082756862683e-05,
+          3.236863529542013e-05,
+          3.125059971392747e-05,
+          5.47605965977354e-05
+        ]
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 457,
+        "rms_mm": [
+          0.001135268194802085,
+          0.05429340893563562,
+          0.0007120854022833927,
+          0.0009556560834007182,
+          0.0001855293145986776,
+          0.00016753322710952526
+        ]
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 457,
+        "rms_mm": [
+          1.4576170554828118,
+          1.3372746843609382,
+          1.4940111603789425,
+          0.08927490930944376,
+          0.08273372583156662,
+          0.13474350101769764
+        ]
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 457,
+        "rms_mm": [
+          1.4574957810139448,
+          1.336878688021178,
+          1.494521329682198,
+          0.08927413399862569,
+          0.08273454417385107,
+          0.13474351114089006
+        ]
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 457,
+        "rms_mm": [
+          1.387221489891914,
+          1.4161201738092333,
+          1.5284154129074685,
+          0.09053077089955934,
+          0.0839670083932383,
+          0.14109032480414516
+        ]
+      }
+    },
+    "query": 11,
+    "scene": 22,
+    "scorable_prefix": 457
+  },
+  {
+    "h": 0,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": null,
+      "grasp_drift": null,
+      "linear_vs_actual": null,
+      "linear_vs_drive": null,
+      "target_drift": null
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      }
+    },
+    "query": 12,
+    "scene": 23,
+    "scorable_prefix": 0
+  },
+  {
+    "h": 0,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": null,
+      "grasp_drift": null,
+      "linear_vs_actual": null,
+      "linear_vs_drive": null,
+      "target_drift": null
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      }
+    },
+    "query": 11,
+    "scene": 24,
+    "scorable_prefix": 0
+  },
+  {
+    "h": 12,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": 0.0065850019454956055,
+      "grasp_drift": 0.07334324127451278,
+      "linear_vs_actual": 0.007425920433983713,
+      "linear_vs_drive": 0.006161532035167561,
+      "target_drift": 0.00047733530109939456
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 693,
+        "rms_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 693,
+        "rms_mm": [
+          0.00018853085395751975,
+          0.02728779032302189,
+          0.00042720895650099185,
+          0.00013145418951008024,
+          0.0001438450019944431,
+          0.00013305135954017692
+        ]
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 693,
+        "rms_mm": [
+          0.00019113399398206442,
+          0.02729634875516652,
+          0.00037630956591759053,
+          0.00013466059301540885,
+          0.0001445078546333086,
+          0.000135082274079633
+        ]
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 693,
+        "rms_mm": [
+          2.8684782282000403e-05,
+          0.00012030478269214245,
+          5.0360723054102464e-05,
+          2.2804541284103863e-05,
+          6.0765804836696954e-05,
+          5.954225088738774e-05
+        ]
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 693,
+        "rms_mm": [
+          0.00018858863471688238,
+          0.027356621101636353,
+          0.00035556600827196496,
+          0.0001311811493351307,
+          0.00015297904706101914,
+          0.00013372250946284256
+        ]
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 693,
+        "rms_mm": [
+          1.8908268085177635,
+          1.0445626192801585,
+          0.8557078017999131,
+          0.12485772003749791,
+          0.11904015187949703,
+          0.10007692363084125
+        ]
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 693,
+        "rms_mm": [
+          1.8907218141400035,
+          1.044537333066308,
+          0.8560748851892562,
+          0.12485617864944434,
+          0.11904211191429888,
+          0.10007686146862402
+        ]
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 693,
+        "rms_mm": [
+          1.8359158839149348,
+          1.174593679616727,
+          0.9394348508296393,
+          0.1269158252352454,
+          0.12148842854353258,
+          0.10761343696542691
+        ]
+      }
+    },
+    "query": 11,
+    "scene": 25,
+    "scorable_prefix": 693
+  },
+  {
+    "h": 0,
+    "method": "pace",
+    "misses_prefix": 0,
+    "prefix_max_joint_rad_or_drift_mm": {
+      "drive_vs_actual": null,
+      "grasp_drift": null,
+      "linear_vs_actual": null,
+      "linear_vs_drive": null,
+      "target_drift": null
+    },
+    "prefix_variants": {
+      "actual_everything": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_joint_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_fixed_grasp": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_grasp_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "actual_tcp_with_target_motion": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "exact_linear_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "original_interpolated": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      },
+      "recorded_drive_fk": {
+        "misses": 0,
+        "misses_per_coordinate": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 0,
+        "rms_mm": null
+      }
+    },
+    "query": 12,
+    "scene": 25,
+    "scorable_prefix": 0
+  }
+]
