@@ -1,0 +1,2027 @@
+[
+  {
+    "scene": 2,
+    "method": "pace",
+    "query": 11,
+    "observed_ticks": 74,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 74,
+          "scored": 74,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 74,
+          "scored": 74,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 74,
+          "scored": 74,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 75,
+        "observed_ticks": 74,
+        "tick_error": 1,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 74,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 74,
+            "dq_mismatching_ticks": 73,
+            "q_max_abs_rad": 0.005067884922027588,
+            "dq_max_abs_rad_s": 0.03345923870801926
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 74,
+            "q_matching_ticks": 3,
+            "dq_matching_ticks": 3,
+            "q_mismatching_ticks": 71,
+            "dq_mismatching_ticks": 71,
+            "q_max_abs_rad": 0.0017149456834886223,
+            "dq_max_abs_rad_s": 0.03337223269045353
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 74,
+        "observed_ticks": 74,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 74,
+            "q_matching_ticks": 74,
+            "dq_matching_ticks": 74,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 74,
+            "q_matching_ticks": 74,
+            "dq_matching_ticks": 74,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 3,
+    "method": "pace",
+    "query": 13,
+    "observed_ticks": 40,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 40,
+          "scored": 40,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 40,
+          "scored": 40,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 40,
+          "scored": 40,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 42,
+        "observed_ticks": 40,
+        "tick_error": 2,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 40,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 40,
+            "dq_mismatching_ticks": 39,
+            "q_max_abs_rad": 0.006323873996734619,
+            "dq_max_abs_rad_s": 0.07233897130936384
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 40,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 40,
+            "dq_mismatching_ticks": 39,
+            "q_max_abs_rad": 0.0004765130579471588,
+            "dq_max_abs_rad_s": 0.011424524709582329
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 40,
+        "observed_ticks": 40,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 40,
+            "q_matching_ticks": 40,
+            "dq_matching_ticks": 40,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 40,
+            "q_matching_ticks": 40,
+            "dq_matching_ticks": 40,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 3,
+    "method": "pace",
+    "query": 14,
+    "observed_ticks": 59,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 59,
+          "scored": 59,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 59,
+          "scored": 59,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 59,
+          "scored": 59,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 61,
+        "observed_ticks": 59,
+        "tick_error": 2,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 59,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 59,
+            "dq_mismatching_ticks": 58,
+            "q_max_abs_rad": 0.0018768310546875,
+            "dq_max_abs_rad_s": 0.015178759582340717
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 59,
+            "q_matching_ticks": 1,
+            "dq_matching_ticks": 2,
+            "q_mismatching_ticks": 58,
+            "dq_mismatching_ticks": 57,
+            "q_max_abs_rad": 0.001073565799742937,
+            "dq_max_abs_rad_s": 0.012308284640312195
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 59,
+        "observed_ticks": 59,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 59,
+            "q_matching_ticks": 59,
+            "dq_matching_ticks": 59,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 59,
+            "q_matching_ticks": 59,
+            "dq_matching_ticks": 59,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 4,
+    "method": "pace",
+    "query": 11,
+    "observed_ticks": 41,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 41,
+          "scored": 41,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 41,
+          "scored": 41,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 41,
+          "scored": 41,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 49,
+        "observed_ticks": 41,
+        "tick_error": 8,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 41,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 41,
+            "dq_mismatching_ticks": 40,
+            "q_max_abs_rad": 0.006481587886810303,
+            "dq_max_abs_rad_s": 0.06697697564959526
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 41,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 2,
+            "q_mismatching_ticks": 41,
+            "dq_mismatching_ticks": 39,
+            "q_max_abs_rad": 0.0006744656711816788,
+            "dq_max_abs_rad_s": 0.01786814397200942
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 41,
+        "observed_ticks": 41,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 41,
+            "q_matching_ticks": 41,
+            "dq_matching_ticks": 41,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 41,
+            "q_matching_ticks": 41,
+            "dq_matching_ticks": 41,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 4,
+    "method": "pace",
+    "query": 46,
+    "observed_ticks": 76,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 76,
+          "scored": 76,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 76,
+          "scored": 76,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 76,
+          "scored": 76,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 81,
+        "observed_ticks": 76,
+        "tick_error": 5,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 76,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 76,
+            "dq_mismatching_ticks": 75,
+            "q_max_abs_rad": 0.006518244743347168,
+            "dq_max_abs_rad_s": 0.04184721456840634
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 76,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 3,
+            "q_mismatching_ticks": 76,
+            "dq_mismatching_ticks": 73,
+            "q_max_abs_rad": 0.0007471442222595215,
+            "dq_max_abs_rad_s": 0.01640832656994462
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 76,
+        "observed_ticks": 76,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 76,
+            "q_matching_ticks": 76,
+            "dq_matching_ticks": 76,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 76,
+            "q_matching_ticks": 76,
+            "dq_matching_ticks": 76,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 5,
+    "method": "pace",
+    "query": 11,
+    "observed_ticks": 36,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 36,
+          "scored": 36,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 36,
+          "scored": 36,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 36,
+          "scored": 36,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 43,
+        "observed_ticks": 36,
+        "tick_error": 7,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 36,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 36,
+            "dq_mismatching_ticks": 35,
+            "q_max_abs_rad": 0.0014465823769569397,
+            "dq_max_abs_rad_s": 0.02904319576919078
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 36,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 36,
+            "dq_mismatching_ticks": 35,
+            "q_max_abs_rad": 0.006356298923492432,
+            "dq_max_abs_rad_s": 0.06697293370962143
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 36,
+        "observed_ticks": 36,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 36,
+            "q_matching_ticks": 36,
+            "dq_matching_ticks": 36,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 36,
+            "q_matching_ticks": 36,
+            "dq_matching_ticks": 36,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 5,
+    "method": "pace",
+    "query": 12,
+    "observed_ticks": 32,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 32,
+          "scored": 32,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 32,
+          "scored": 32,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 32,
+          "scored": 32,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 40,
+        "observed_ticks": 32,
+        "tick_error": 8,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 32,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 32,
+            "dq_mismatching_ticks": 31,
+            "q_max_abs_rad": 0.0016372005920857191,
+            "dq_max_abs_rad_s": 0.033244967460632324
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 32,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 32,
+            "dq_mismatching_ticks": 31,
+            "q_max_abs_rad": 0.00470280647277832,
+            "dq_max_abs_rad_s": 0.056820832658559084
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 32,
+        "observed_ticks": 32,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 32,
+            "q_matching_ticks": 32,
+            "dq_matching_ticks": 32,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 32,
+            "q_matching_ticks": 32,
+            "dq_matching_ticks": 32,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 6,
+    "method": "fixed50",
+    "query": 5,
+    "observed_ticks": 125,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 125,
+          "scored": 125,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 125,
+          "scored": 125,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 125,
+          "scored": 125,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 125,
+        "observed_ticks": 125,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 125,
+            "q_matching_ticks": 3,
+            "dq_matching_ticks": 4,
+            "q_mismatching_ticks": 122,
+            "dq_mismatching_ticks": 121,
+            "q_max_abs_rad": 0.0028516780585050583,
+            "dq_max_abs_rad_s": 0.0400887206196785
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 125,
+            "q_matching_ticks": 1,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 124,
+            "dq_mismatching_ticks": 124,
+            "q_max_abs_rad": 0.006127029657363892,
+            "dq_max_abs_rad_s": 0.024401769042015076
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 125,
+        "observed_ticks": 125,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 125,
+            "q_matching_ticks": 125,
+            "dq_matching_ticks": 125,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 125,
+            "q_matching_ticks": 125,
+            "dq_matching_ticks": 125,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 6,
+    "method": "pace",
+    "query": 11,
+    "observed_ticks": 128,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 128,
+          "scored": 128,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 128,
+          "scored": 128,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 128,
+          "scored": 128,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 128,
+        "observed_ticks": 128,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 128,
+            "q_matching_ticks": 4,
+            "dq_matching_ticks": 5,
+            "q_mismatching_ticks": 124,
+            "dq_mismatching_ticks": 123,
+            "q_max_abs_rad": 0.0025156635092571378,
+            "dq_max_abs_rad_s": 0.040668974397704005
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 128,
+            "q_matching_ticks": 1,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 127,
+            "dq_mismatching_ticks": 127,
+            "q_max_abs_rad": 0.0060558319091796875,
+            "dq_max_abs_rad_s": 0.02347467839717865
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 128,
+        "observed_ticks": 128,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 128,
+            "q_matching_ticks": 128,
+            "dq_matching_ticks": 128,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 128,
+            "q_matching_ticks": 128,
+            "dq_matching_ticks": 128,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 7,
+    "method": "pace",
+    "query": 15,
+    "observed_ticks": 44,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 44,
+          "scored": 44,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 44,
+          "scored": 44,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 44,
+          "scored": 44,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 50,
+        "observed_ticks": 44,
+        "tick_error": 6,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 44,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 2,
+            "q_mismatching_ticks": 44,
+            "dq_mismatching_ticks": 42,
+            "q_max_abs_rad": 0.0007882341742515564,
+            "dq_max_abs_rad_s": 0.017193784471601248
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 44,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 44,
+            "dq_mismatching_ticks": 43,
+            "q_max_abs_rad": 0.006385982036590576,
+            "dq_max_abs_rad_s": 0.062499647960066795
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 44,
+        "observed_ticks": 44,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 44,
+            "q_matching_ticks": 44,
+            "dq_matching_ticks": 44,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 44,
+            "q_matching_ticks": 44,
+            "dq_matching_ticks": 44,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 7,
+    "method": "pace",
+    "query": 16,
+    "observed_ticks": 49,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 49,
+          "scored": 49,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 46,
+          "scored": 46,
+          "skipped": 3
+        },
+        "previous_drive_control": {
+          "covered": 49,
+          "scored": 49,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 46,
+        "observed_ticks": 49,
+        "tick_error": -3,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 46,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 2,
+            "q_mismatching_ticks": 46,
+            "dq_mismatching_ticks": 44,
+            "q_max_abs_rad": 0.0008984990417957306,
+            "dq_max_abs_rad_s": 0.016954971477389336
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 46,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 46,
+            "dq_mismatching_ticks": 45,
+            "q_max_abs_rad": 0.004582345485687256,
+            "dq_max_abs_rad_s": 0.050771426409482956
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 49,
+        "observed_ticks": 49,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 49,
+            "q_matching_ticks": 49,
+            "dq_matching_ticks": 49,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 49,
+            "q_matching_ticks": 49,
+            "dq_matching_ticks": 49,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 7,
+    "method": "pace",
+    "query": 17,
+    "observed_ticks": 84,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 46,
+          "scored": 84,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 47,
+          "scored": 84,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 47,
+          "scored": 84,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 87,
+        "observed_ticks": 84,
+        "tick_error": 3,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 84,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 3,
+            "q_mismatching_ticks": 84,
+            "dq_mismatching_ticks": 81,
+            "q_max_abs_rad": 0.002125769853591919,
+            "dq_max_abs_rad_s": 0.036665720865130424
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 84,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 84,
+            "dq_mismatching_ticks": 83,
+            "q_max_abs_rad": 0.0036423802375793457,
+            "dq_max_abs_rad_s": 0.020713282749056816
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 84,
+        "observed_ticks": 84,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 84,
+            "q_matching_ticks": 84,
+            "dq_matching_ticks": 84,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 84,
+            "q_matching_ticks": 84,
+            "dq_matching_ticks": 84,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 8,
+    "method": "fixed50",
+    "query": 13,
+    "observed_ticks": 73,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 73,
+          "scored": 73,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 70,
+          "scored": 70,
+          "skipped": 3
+        },
+        "previous_drive_control": {
+          "covered": 73,
+          "scored": 73,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 70,
+        "observed_ticks": 73,
+        "tick_error": -3,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 70,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 70,
+            "dq_mismatching_ticks": 69,
+            "q_max_abs_rad": 0.005682945251464844,
+            "dq_max_abs_rad_s": 0.04697640985250473
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 70,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 70,
+            "dq_mismatching_ticks": 69,
+            "q_max_abs_rad": 0.000917285680770874,
+            "dq_max_abs_rad_s": 0.014669915661215782
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 73,
+        "observed_ticks": 73,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 73,
+            "q_matching_ticks": 73,
+            "dq_matching_ticks": 73,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 73,
+            "q_matching_ticks": 73,
+            "dq_matching_ticks": 73,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 8,
+    "method": "fixed50",
+    "query": 15,
+    "observed_ticks": 123,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 123,
+          "scored": 123,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 123,
+          "scored": 123,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 123,
+          "scored": 123,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 125,
+        "observed_ticks": 123,
+        "tick_error": 2,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 123,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 123,
+            "dq_mismatching_ticks": 122,
+            "q_max_abs_rad": 0.005703926086425781,
+            "dq_max_abs_rad_s": 0.02283083274960518
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 123,
+            "q_matching_ticks": 2,
+            "dq_matching_ticks": 3,
+            "q_mismatching_ticks": 121,
+            "dq_mismatching_ticks": 120,
+            "q_max_abs_rad": 0.001531185582280159,
+            "dq_max_abs_rad_s": 0.020496965618804097
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 123,
+        "observed_ticks": 123,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 123,
+            "q_matching_ticks": 123,
+            "dq_matching_ticks": 123,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 123,
+            "q_matching_ticks": 123,
+            "dq_matching_ticks": 123,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 8,
+    "method": "pace",
+    "query": 10,
+    "observed_ticks": 28,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 28,
+          "scored": 28,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 28,
+          "scored": 28,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 28,
+          "scored": 28,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 41,
+        "observed_ticks": 28,
+        "tick_error": 13,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 28,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 2,
+            "q_mismatching_ticks": 28,
+            "dq_mismatching_ticks": 26,
+            "q_max_abs_rad": 0.0010754074901342392,
+            "dq_max_abs_rad_s": 0.03349299170076847
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 28,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 28,
+            "dq_mismatching_ticks": 27,
+            "q_max_abs_rad": 0.0060811638832092285,
+            "dq_max_abs_rad_s": 0.07466368144378066
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 28,
+        "observed_ticks": 28,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 28,
+            "q_matching_ticks": 28,
+            "dq_matching_ticks": 28,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 28,
+            "q_matching_ticks": 28,
+            "dq_matching_ticks": 28,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 8,
+    "method": "pace",
+    "query": 11,
+    "observed_ticks": 32,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 32,
+          "scored": 32,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 32,
+          "scored": 32,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 32,
+          "scored": 32,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 43,
+        "observed_ticks": 32,
+        "tick_error": 11,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 32,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 32,
+            "dq_mismatching_ticks": 31,
+            "q_max_abs_rad": 0.0013753022067248821,
+            "dq_max_abs_rad_s": 0.03329886868596078
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 32,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 32,
+            "dq_mismatching_ticks": 31,
+            "q_max_abs_rad": 0.005186319351196289,
+            "dq_max_abs_rad_s": 0.0574505515396595
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 32,
+        "observed_ticks": 32,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 32,
+            "q_matching_ticks": 32,
+            "dq_matching_ticks": 32,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 32,
+            "q_matching_ticks": 32,
+            "dq_matching_ticks": 32,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 9,
+    "method": "pace",
+    "query": 14,
+    "observed_ticks": 59,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 59,
+          "scored": 59,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 58,
+          "scored": 58,
+          "skipped": 1
+        },
+        "previous_drive_control": {
+          "covered": 59,
+          "scored": 59,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 58,
+        "observed_ticks": 59,
+        "tick_error": -1,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 58,
+            "q_matching_ticks": 1,
+            "dq_matching_ticks": 4,
+            "q_mismatching_ticks": 57,
+            "dq_mismatching_ticks": 54,
+            "q_max_abs_rad": 0.0011739516630768776,
+            "dq_max_abs_rad_s": 0.018654029816389084
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 58,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 58,
+            "dq_mismatching_ticks": 57,
+            "q_max_abs_rad": 0.006460964679718018,
+            "dq_max_abs_rad_s": 0.054462055559270084
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 59,
+        "observed_ticks": 59,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 59,
+            "q_matching_ticks": 59,
+            "dq_matching_ticks": 59,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 59,
+            "q_matching_ticks": 59,
+            "dq_matching_ticks": 59,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 10,
+    "method": "pace",
+    "query": 12,
+    "observed_ticks": 65,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 65,
+          "scored": 65,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 65,
+          "scored": 65,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 65,
+          "scored": 65,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 66,
+        "observed_ticks": 65,
+        "tick_error": 1,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 65,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 65,
+            "dq_mismatching_ticks": 64,
+            "q_max_abs_rad": 0.006380915641784668,
+            "dq_max_abs_rad_s": 0.04825356975197792
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 65,
+            "q_matching_ticks": 2,
+            "dq_matching_ticks": 2,
+            "q_mismatching_ticks": 63,
+            "dq_mismatching_ticks": 63,
+            "q_max_abs_rad": 0.0004192609339952469,
+            "dq_max_abs_rad_s": 0.007396239787340164
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 65,
+        "observed_ticks": 65,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 65,
+            "q_matching_ticks": 65,
+            "dq_matching_ticks": 65,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 65,
+            "q_matching_ticks": 65,
+            "dq_matching_ticks": 65,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 11,
+    "method": "pace",
+    "query": 12,
+    "observed_ticks": 40,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 40,
+          "scored": 40,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 40,
+          "scored": 40,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 40,
+          "scored": 40,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 53,
+        "observed_ticks": 40,
+        "tick_error": 13,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 40,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 40,
+            "dq_mismatching_ticks": 39,
+            "q_max_abs_rad": 0.006399273872375488,
+            "dq_max_abs_rad_s": 0.06641585379838943
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 40,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 40,
+            "dq_mismatching_ticks": 39,
+            "q_max_abs_rad": 0.0008227885700762272,
+            "dq_max_abs_rad_s": 0.029189724475145347
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 40,
+        "observed_ticks": 40,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 40,
+            "q_matching_ticks": 40,
+            "dq_matching_ticks": 40,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 40,
+            "q_matching_ticks": 40,
+            "dq_matching_ticks": 40,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 12,
+    "method": "fixed50",
+    "query": 6,
+    "observed_ticks": 39,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 39,
+          "scored": 39,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 39,
+          "scored": 39,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 39,
+          "scored": 39,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 40,
+        "observed_ticks": 39,
+        "tick_error": 1,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 39,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 39,
+            "dq_mismatching_ticks": 38,
+            "q_max_abs_rad": 0.003187239170074463,
+            "dq_max_abs_rad_s": 0.03890702687203884
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 39,
+            "q_matching_ticks": 1,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 38,
+            "dq_mismatching_ticks": 38,
+            "q_max_abs_rad": 0.000520605593919754,
+            "dq_max_abs_rad_s": 0.00820048339664936
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 39,
+        "observed_ticks": 39,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 39,
+            "q_matching_ticks": 39,
+            "dq_matching_ticks": 39,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 39,
+            "q_matching_ticks": 39,
+            "dq_matching_ticks": 39,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 12,
+    "method": "pace",
+    "query": 10,
+    "observed_ticks": 40,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 40,
+          "scored": 40,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 40,
+          "scored": 40,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 40,
+          "scored": 40,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 51,
+        "observed_ticks": 40,
+        "tick_error": 11,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 40,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 40,
+            "dq_mismatching_ticks": 39,
+            "q_max_abs_rad": 0.006436347961425781,
+            "dq_max_abs_rad_s": 0.06512822583317757
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 40,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 40,
+            "dq_mismatching_ticks": 39,
+            "q_max_abs_rad": 0.000652708113193512,
+            "dq_max_abs_rad_s": 0.02557840012013912
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 40,
+        "observed_ticks": 40,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 40,
+            "q_matching_ticks": 40,
+            "dq_matching_ticks": 40,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 40,
+            "q_matching_ticks": 40,
+            "dq_matching_ticks": 40,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 12,
+    "method": "pace",
+    "query": 22,
+    "observed_ticks": 115,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 115,
+          "scored": 115,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 115,
+          "scored": 115,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 115,
+          "scored": 115,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 117,
+        "observed_ticks": 115,
+        "tick_error": 2,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 115,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 115,
+            "dq_mismatching_ticks": 114,
+            "q_max_abs_rad": 0.0041201114654541016,
+            "dq_max_abs_rad_s": 0.017691031098365784
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 115,
+            "q_matching_ticks": 2,
+            "dq_matching_ticks": 3,
+            "q_mismatching_ticks": 113,
+            "dq_mismatching_ticks": 112,
+            "q_max_abs_rad": 0.0004958361387252808,
+            "dq_max_abs_rad_s": 0.007132513448596001
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 115,
+        "observed_ticks": 115,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 115,
+            "q_matching_ticks": 115,
+            "dq_matching_ticks": 115,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 115,
+            "q_matching_ticks": 115,
+            "dq_matching_ticks": 115,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 12,
+    "method": "pace",
+    "query": 23,
+    "observed_ticks": 70,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 70,
+          "scored": 70,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 70,
+          "scored": 70,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 70,
+          "scored": 70,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 77,
+        "observed_ticks": 70,
+        "tick_error": 7,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 70,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 70,
+            "dq_mismatching_ticks": 69,
+            "q_max_abs_rad": 0.006539881229400635,
+            "dq_max_abs_rad_s": 0.04705084254965186
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 70,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 70,
+            "dq_mismatching_ticks": 69,
+            "q_max_abs_rad": 0.0006405934691429138,
+            "dq_max_abs_rad_s": 0.012443143874406815
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 70,
+        "observed_ticks": 70,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 70,
+            "q_matching_ticks": 70,
+            "dq_matching_ticks": 70,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 70,
+            "q_matching_ticks": 70,
+            "dq_matching_ticks": 70,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 13,
+    "method": "fixed50",
+    "query": 5,
+    "observed_ticks": 126,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 126,
+          "scored": 126,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 126,
+          "scored": 126,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 126,
+          "scored": 126,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 126,
+        "observed_ticks": 126,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 126,
+            "q_matching_ticks": 3,
+            "dq_matching_ticks": 4,
+            "q_mismatching_ticks": 123,
+            "dq_mismatching_ticks": 122,
+            "q_max_abs_rad": 0.002106636282405816,
+            "dq_max_abs_rad_s": 0.03156307339668274
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 126,
+            "q_matching_ticks": 1,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 125,
+            "dq_mismatching_ticks": 125,
+            "q_max_abs_rad": 0.006045520305633545,
+            "dq_max_abs_rad_s": 0.023836001753807068
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 126,
+        "observed_ticks": 126,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 126,
+            "q_matching_ticks": 126,
+            "dq_matching_ticks": 126,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 126,
+            "q_matching_ticks": 126,
+            "dq_matching_ticks": 126,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 13,
+    "method": "pace",
+    "query": 10,
+    "observed_ticks": 69,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 69,
+          "scored": 69,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 69,
+          "scored": 69,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 69,
+          "scored": 69,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 80,
+        "observed_ticks": 69,
+        "tick_error": 11,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 69,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 3,
+            "q_mismatching_ticks": 69,
+            "dq_mismatching_ticks": 66,
+            "q_max_abs_rad": 0.0005026552826166153,
+            "dq_max_abs_rad_s": 0.017021039500832565
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 69,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 69,
+            "dq_mismatching_ticks": 68,
+            "q_max_abs_rad": 0.006540477275848389,
+            "dq_max_abs_rad_s": 0.04464058578014374
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 69,
+        "observed_ticks": 69,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 69,
+            "q_matching_ticks": 69,
+            "dq_matching_ticks": 69,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 69,
+            "q_matching_ticks": 69,
+            "dq_matching_ticks": 69,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  }
+]

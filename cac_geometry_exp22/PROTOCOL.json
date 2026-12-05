@@ -1,0 +1,21 @@
+{
+  "scope": "first native qpos action only",
+  "diagnostic_cases": [
+    {"scene": 19, "method": "pace", "query": 10},
+    {"scene": 19, "method": "fixed50", "query": 5},
+    {"scene": 21, "method": "fixed50", "query": 5}
+  ],
+  "additional_development": "all 25 eligible queries from experiment 2 development scoring, selected using the published eligibility flags",
+  "validation_scope": "no independently reserved episode with compatible substep drive telemetry",
+  "primary_start": "query measured qpos only, plus first command and pinned static model",
+  "control_start": "query previous drive q/dq, not an input to the primary predictor",
+  "timestep_hz": 250,
+  "fallback_slots": 50,
+  "tolerance": {
+    "representation": "Drive targets were recorded by float32 PhysX getters and JSON preserved their values",
+    "max_float32_ulps_per_coordinate": 2,
+    "full_action_tick_error_allowed": 0,
+    "absolute_time_tolerance": "exact tick index; time for reporting is nominal tick/250, not wall time",
+    "freeze_rule": "Chosen from storage precision before target trace comparison; no error-fitted floor"
+  }
+}

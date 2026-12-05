@@ -1,0 +1,126 @@
+{
+  "development": {
+    "local_geometry": {
+      "linear_audit_using_observed_duration": {
+        "covered": 1629,
+        "scored": 1667,
+        "skipped": 0
+      },
+      "measured_q": {
+        "covered": 1623,
+        "scored": 1660,
+        "skipped": 7
+      },
+      "previous_drive_control": {
+        "covered": 1630,
+        "scored": 1667,
+        "skipped": 0
+      }
+    },
+    "measured_q": {
+      "arm_tick_counts": {
+        "known": 3320,
+        "observed": 3334
+      },
+      "branches": {
+        "topp": 50
+      },
+      "dq_peak_abs_rad_s": 0.07466368144378066,
+      "exact_tick_count_actions": 3,
+      "mismatched_arm_ticks": {
+        "dq": 3239,
+        "q": 3295
+      },
+      "q_peak_abs_rad": 0.006540477275848389,
+      "tick_error_range": [
+        -3,
+        13
+      ],
+      "uncensored_actions": 25
+    },
+    "previous_drive_control": {
+      "arm_tick_counts": {
+        "known": 3334,
+        "observed": 3334
+      },
+      "branches": {
+        "topp": 50
+      },
+      "dq_peak_abs_rad_s": 0.0,
+      "exact_tick_count_actions": 25,
+      "mismatched_arm_ticks": {
+        "dq": 0,
+        "q": 0
+      },
+      "q_peak_abs_rad": 0.0,
+      "tick_error_range": [
+        0,
+        0
+      ],
+      "uncensored_actions": 25
+    }
+  },
+  "diagnostic": {
+    "local_geometry": {
+      "linear_audit_using_observed_duration": {
+        "covered": 185,
+        "scored": 217,
+        "skipped": 0
+      },
+      "measured_q": {
+        "covered": 210,
+        "scored": 210,
+        "skipped": 7
+      },
+      "previous_drive_control": {
+        "covered": 217,
+        "scored": 217,
+        "skipped": 0
+      }
+    },
+    "measured_q": {
+      "arm_tick_counts": {
+        "known": 420,
+        "observed": 434
+      },
+      "branches": {
+        "topp": 6
+      },
+      "dq_peak_abs_rad_s": 0.08501628693193197,
+      "exact_tick_count_actions": 1,
+      "mismatched_arm_ticks": {
+        "dq": 409,
+        "q": 415
+      },
+      "q_peak_abs_rad": 0.006308495998382568,
+      "tick_error_range": [
+        -7,
+        8
+      ],
+      "uncensored_actions": 3
+    },
+    "previous_drive_control": {
+      "arm_tick_counts": {
+        "known": 434,
+        "observed": 434
+      },
+      "branches": {
+        "topp": 6
+      },
+      "dq_peak_abs_rad_s": 0.0,
+      "exact_tick_count_actions": 3,
+      "mismatched_arm_ticks": {
+        "dq": 0,
+        "q": 0
+      },
+      "q_peak_abs_rad": 0.0,
+      "tick_error_range": [
+        0,
+        0
+      ],
+      "uncensored_actions": 3
+    }
+  },
+  "first_action_only": true,
+  "independent_validation": "not performed; no suitable reserved scenes"
+}

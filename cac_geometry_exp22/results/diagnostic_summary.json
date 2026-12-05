@@ -1,0 +1,245 @@
+[
+  {
+    "scene": 19,
+    "method": "fixed50",
+    "query": 5,
+    "observed_ticks": 27,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 27,
+          "scored": 27,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 27,
+          "scored": 27,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 27,
+          "scored": 27,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 35,
+        "observed_ticks": 27,
+        "tick_error": 8,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 27,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 27,
+            "dq_mismatching_ticks": 26,
+            "q_max_abs_rad": 0.004247457254678011,
+            "dq_max_abs_rad_s": 0.0547840241342783
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 27,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 27,
+            "dq_mismatching_ticks": 26,
+            "q_max_abs_rad": 0.006182342767715454,
+            "dq_max_abs_rad_s": 0.08501628693193197
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 27,
+        "observed_ticks": 27,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 27,
+            "q_matching_ticks": 27,
+            "dq_matching_ticks": 27,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 27,
+            "q_matching_ticks": 27,
+            "dq_matching_ticks": 27,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 19,
+    "method": "pace",
+    "query": 10,
+    "observed_ticks": 45,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 45,
+          "scored": 45,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 38,
+          "scored": 38,
+          "skipped": 7
+        },
+        "previous_drive_control": {
+          "covered": 45,
+          "scored": 45,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 38,
+        "observed_ticks": 45,
+        "tick_error": -7,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 38,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 2,
+            "q_mismatching_ticks": 38,
+            "dq_mismatching_ticks": 36,
+            "q_max_abs_rad": 0.0018730070441961288,
+            "dq_max_abs_rad_s": 0.040113018825650215
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 38,
+            "q_matching_ticks": 0,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 38,
+            "dq_mismatching_ticks": 37,
+            "q_max_abs_rad": 0.006171762943267822,
+            "dq_max_abs_rad_s": 0.07592421025037766
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 45,
+        "observed_ticks": 45,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 45,
+            "q_matching_ticks": 45,
+            "dq_matching_ticks": 45,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 45,
+            "q_matching_ticks": 45,
+            "dq_matching_ticks": 45,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": 21,
+    "method": "fixed50",
+    "query": 5,
+    "observed_ticks": 145,
+    "geometric_coverage": {
+      "methods": {
+        "linear_audit_using_observed_duration": {
+          "covered": 113,
+          "scored": 145,
+          "skipped": 0
+        },
+        "measured_q": {
+          "covered": 145,
+          "scored": 145,
+          "skipped": 0
+        },
+        "previous_drive_control": {
+          "covered": 145,
+          "scored": 145,
+          "skipped": 0
+        }
+      }
+    },
+    "outcomes": {
+      "measured_q": {
+        "predicted_ticks": 145,
+        "observed_ticks": 145,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 145,
+            "q_matching_ticks": 4,
+            "dq_matching_ticks": 5,
+            "q_mismatching_ticks": 141,
+            "dq_mismatching_ticks": 140,
+            "q_max_abs_rad": 0.0024614911526441574,
+            "dq_max_abs_rad_s": 0.03697413019835949
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 145,
+            "q_matching_ticks": 1,
+            "dq_matching_ticks": 1,
+            "q_mismatching_ticks": 144,
+            "dq_mismatching_ticks": 144,
+            "q_max_abs_rad": 0.006308495998382568,
+            "dq_max_abs_rad_s": 0.021491631865501404
+          }
+        }
+      },
+      "previous_drive_control": {
+        "predicted_ticks": 145,
+        "observed_ticks": 145,
+        "tick_error": 0,
+        "arms": {
+          "left": {
+            "branch": "topp",
+            "known_ticks": 145,
+            "q_matching_ticks": 145,
+            "dq_matching_ticks": 145,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          },
+          "right": {
+            "branch": "topp",
+            "known_ticks": 145,
+            "q_matching_ticks": 145,
+            "dq_matching_ticks": 145,
+            "q_mismatching_ticks": 0,
+            "dq_mismatching_ticks": 0,
+            "q_max_abs_rad": 0.0,
+            "dq_max_abs_rad_s": 0.0
+          }
+        }
+      }
+    }
+  }
+]
