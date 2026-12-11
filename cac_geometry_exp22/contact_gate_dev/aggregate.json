@@ -1,0 +1,49 @@
+{
+  "clearance_reserve_mm": 0.25,
+  "modes": {
+    "online_gate": {
+      "estimated_extra_observations": 7,
+      "excluded_misses": 37,
+      "misses": 0,
+      "retained_seconds": 4.996,
+      "retained_ticks": 1249,
+      "scored_ticks": 1249
+    },
+    "oracle_cut": {
+      "estimated_extra_observations": null,
+      "excluded_misses": 37,
+      "misses": 0,
+      "retained_seconds": 6.376,
+      "retained_ticks": 1594,
+      "scored_ticks": 1594
+    },
+    "unsegmented": {
+      "estimated_extra_observations": 0,
+      "excluded_misses": 0,
+      "misses": 37,
+      "retained_seconds": 6.668,
+      "retained_ticks": 1667,
+      "scored_ticks": 1667
+    }
+  },
+  "observed": {
+    "allowed_contact": 2,
+    "forbidden_contact": 0,
+    "no_active_contact": 23,
+    "unknown_or_censored": 0
+  },
+  "queries": 25,
+  "reobserve": {
+    "agreement_with_prior_geometric_flag": 25,
+    "at_query_start": 7,
+    "lead_ms_for_observed_contact": [
+      12,
+      168
+    ],
+    "newly_blocked_prior_positive_h": 0,
+    "no_active_contact": 5,
+    "observed_contact": 2
+  },
+  "scenes": 12,
+  "scope": "previously reviewed development first actions only"
+}

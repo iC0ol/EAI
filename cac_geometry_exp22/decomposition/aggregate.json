@@ -1,0 +1,106 @@
+{
+  "cases": [
+    {
+      "case": "A",
+      "models": {
+        "actual_q_fk_and_live_grasp_fixed_red": {
+          "covered_ticks": 84,
+          "missed_ticks": 0,
+          "misses_added_vs_native_drive": 0,
+          "misses_removed_vs_native_drive": 37
+        },
+        "actual_q_fk_only": {
+          "covered_ticks": 46,
+          "missed_ticks": 38,
+          "misses_added_vs_native_drive": 1,
+          "misses_removed_vs_native_drive": 0
+        },
+        "linear": {
+          "covered_ticks": 46,
+          "missed_ticks": 38,
+          "misses_added_vs_native_drive": 1,
+          "misses_removed_vs_native_drive": 0
+        },
+        "live_grasp_only": {
+          "covered_ticks": 49,
+          "missed_ticks": 35,
+          "misses_added_vs_native_drive": 0,
+          "misses_removed_vs_native_drive": 2
+        },
+        "live_red_only": {
+          "covered_ticks": 47,
+          "missed_ticks": 37,
+          "misses_added_vs_native_drive": 0,
+          "misses_removed_vs_native_drive": 0
+        },
+        "measured_start_topp": {
+          "covered_ticks": 47,
+          "missed_ticks": 37,
+          "misses_added_vs_native_drive": 1,
+          "misses_removed_vs_native_drive": 1
+        },
+        "native_drive_fixed_grasp_red": {
+          "covered_ticks": 47,
+          "missed_ticks": 37,
+          "misses_added_vs_native_drive": 0,
+          "misses_removed_vs_native_drive": 0
+        }
+      },
+      "native_drive_misses_before_first_contact": 0,
+      "native_ticks": 84,
+      "observed_contact_in_action": true
+    },
+    {
+      "case": "B",
+      "models": {
+        "actual_q_fk_and_live_grasp_fixed_red": {
+          "covered_ticks": 145,
+          "missed_ticks": 0,
+          "misses_added_vs_native_drive": 0,
+          "misses_removed_vs_native_drive": 0
+        },
+        "actual_q_fk_only": {
+          "covered_ticks": 145,
+          "missed_ticks": 0,
+          "misses_added_vs_native_drive": 0,
+          "misses_removed_vs_native_drive": 0
+        },
+        "linear": {
+          "covered_ticks": 113,
+          "missed_ticks": 32,
+          "misses_added_vs_native_drive": 32,
+          "misses_removed_vs_native_drive": 0
+        },
+        "live_grasp_only": {
+          "covered_ticks": 145,
+          "missed_ticks": 0,
+          "misses_added_vs_native_drive": 0,
+          "misses_removed_vs_native_drive": 0
+        },
+        "live_red_only": {
+          "covered_ticks": 145,
+          "missed_ticks": 0,
+          "misses_added_vs_native_drive": 0,
+          "misses_removed_vs_native_drive": 0
+        },
+        "measured_start_topp": {
+          "covered_ticks": 145,
+          "missed_ticks": 0,
+          "misses_added_vs_native_drive": 0,
+          "misses_removed_vs_native_drive": 0
+        },
+        "native_drive_fixed_grasp_red": {
+          "covered_ticks": 145,
+          "missed_ticks": 0,
+          "misses_added_vs_native_drive": 0,
+          "misses_removed_vs_native_drive": 0
+        }
+      },
+      "native_drive_misses_before_first_contact": null,
+      "native_ticks": 145,
+      "observed_contact_in_action": false
+    }
+  ],
+  "models_reference": "native_drive_fixed_grasp_red",
+  "scope": "two previously reviewed first native actions"
+}
