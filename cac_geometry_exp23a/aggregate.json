@@ -1,0 +1,38 @@
+{
+  "development": {
+    "A_to_B": 7,
+    "A_to_C": 7,
+    "B_to_C": 0,
+    "c_ambiguous": 7,
+    "c_predicted_face_sets": {
+      "corner_multiple+side+top_edge+top_interior": 7,
+      "no_contact_sampled": 18
+    },
+    "c_predicted_status": {
+      "no_contact_sampled": 18,
+      "possible_contact": 7
+    },
+    "common_free_ticks": 1594,
+    "original_finite_equals_c": 25,
+    "scorable": 25,
+    "unavailable": 0
+  },
+  "reviewed_validation": {
+    "A_to_B": 6,
+    "A_to_C": 6,
+    "B_to_C": 0,
+    "c_ambiguous": 4,
+    "c_predicted_face_sets": {
+      "corner_multiple+side+top_edge+top_interior": 4,
+      "no_contact_sampled": 16
+    },
+    "c_predicted_status": {
+      "no_contact_sampled": 16,
+      "possible_contact": 4
+    },
+    "common_free_ticks": 1118,
+    "original_finite_equals_c": 20,
+    "scorable": 20,
+    "unavailable": 0
+  }
+}
