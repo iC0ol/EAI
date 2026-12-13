@@ -1,0 +1,741 @@
+{
+  "synthetic": {
+    "blind": {
+      "metrics": {
+        "exact": {
+          "abstains_or_unknown": 109,
+          "candidate_face_contains": 186,
+          "certain_or_sampled_no_contact": 19,
+          "contact_read_as_no_contact": 0,
+          "contact_truth": 186,
+          "eligible": 224,
+          "model_unknown": 32,
+          "multi_entry_truth": 34,
+          "no_contact_included": 38,
+          "no_contact_truth": 38,
+          "no_contact_unreported": 0,
+          "represented_signature_contains": 186,
+          "side_to_unique_top": 0,
+          "unique_face": 96
+        },
+        "interval": {
+          "abstains_or_unknown": 141,
+          "candidate_face_contains": 186,
+          "certain_or_sampled_no_contact": 19,
+          "contact_read_as_no_contact": 0,
+          "contact_truth": 186,
+          "eligible": 224,
+          "model_unknown": 32,
+          "multi_entry_truth": 34,
+          "no_contact_included": 38,
+          "no_contact_truth": 38,
+          "no_contact_unreported": 0,
+          "represented_signature_contains": 186,
+          "side_to_unique_top": 0,
+          "unique_face": 64
+        },
+        "outer": {
+          "abstains_or_unknown": 187,
+          "candidate_face_contains": 174,
+          "certain_or_sampled_no_contact": 37,
+          "contact_read_as_no_contact": 12,
+          "contact_truth": 186,
+          "eligible": 224,
+          "model_unknown": 32,
+          "multi_entry_truth": 34,
+          "no_contact_included": 25,
+          "no_contact_truth": 38,
+          "no_contact_unreported": 13,
+          "represented_signature_contains": 174,
+          "side_to_unique_top": 0,
+          "unique_face": 0
+        }
+      },
+      "outside_domain_truth": {
+        "UNKNOWN": 6,
+        "entry": 26
+      },
+      "rows": 256,
+      "truth_groups": {
+        "initial_uncertain": 32,
+        "multi_entry": 34,
+        "no_contact": 38,
+        "side": 64,
+        "top": 88
+      }
+    },
+    "blind_no_contact_differences": {
+      "wide_offset": 32
+    },
+    "by_blind_truth": {
+      "initial_uncertain": {
+        "metrics": {
+          "exact": {
+            "model_unknown": 32
+          },
+          "interval": {
+            "model_unknown": 32
+          },
+          "outer": {
+            "model_unknown": 32
+          }
+        },
+        "outside_domain_truth": {
+          "UNKNOWN": 6,
+          "entry": 26
+        },
+        "rows": 32,
+        "truth_groups": {
+          "initial_uncertain": 32
+        }
+      },
+      "multi_entry": {
+        "metrics": {
+          "exact": {
+            "abstains_or_unknown": 34,
+            "candidate_face_contains": 34,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 34,
+            "eligible": 34,
+            "model_unknown": 0,
+            "multi_entry_truth": 34,
+            "represented_signature_contains": 34,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          },
+          "interval": {
+            "abstains_or_unknown": 34,
+            "candidate_face_contains": 34,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 34,
+            "eligible": 34,
+            "model_unknown": 0,
+            "multi_entry_truth": 34,
+            "represented_signature_contains": 34,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          },
+          "outer": {
+            "abstains_or_unknown": 34,
+            "candidate_face_contains": 34,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 34,
+            "eligible": 34,
+            "model_unknown": 0,
+            "multi_entry_truth": 34,
+            "represented_signature_contains": 34,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          }
+        },
+        "outside_domain_truth": {},
+        "rows": 34,
+        "truth_groups": {
+          "multi_entry": 34
+        }
+      },
+      "no_contact": {
+        "metrics": {
+          "exact": {
+            "abstains_or_unknown": 19,
+            "certain_or_sampled_no_contact": 19,
+            "eligible": 38,
+            "model_unknown": 0,
+            "no_contact_included": 38,
+            "no_contact_truth": 38,
+            "no_contact_unreported": 0,
+            "unique_face": 0
+          },
+          "interval": {
+            "abstains_or_unknown": 19,
+            "certain_or_sampled_no_contact": 19,
+            "eligible": 38,
+            "model_unknown": 0,
+            "no_contact_included": 38,
+            "no_contact_truth": 38,
+            "no_contact_unreported": 0,
+            "unique_face": 0
+          },
+          "outer": {
+            "abstains_or_unknown": 13,
+            "certain_or_sampled_no_contact": 25,
+            "eligible": 38,
+            "model_unknown": 0,
+            "no_contact_included": 25,
+            "no_contact_truth": 38,
+            "no_contact_unreported": 13,
+            "unique_face": 0
+          }
+        },
+        "outside_domain_truth": {},
+        "rows": 38,
+        "truth_groups": {
+          "no_contact": 38
+        }
+      },
+      "side": {
+        "metrics": {
+          "exact": {
+            "abstains_or_unknown": 16,
+            "candidate_face_contains": 64,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 64,
+            "eligible": 64,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 64,
+            "side_to_unique_top": 0,
+            "unique_face": 48
+          },
+          "interval": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 64,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 64,
+            "eligible": 64,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 64,
+            "side_to_unique_top": 0,
+            "unique_face": 32
+          },
+          "outer": {
+            "abstains_or_unknown": 64,
+            "candidate_face_contains": 64,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 64,
+            "eligible": 64,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 64,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          }
+        },
+        "outside_domain_truth": {},
+        "rows": 64,
+        "truth_groups": {
+          "side": 64
+        }
+      },
+      "top": {
+        "metrics": {
+          "exact": {
+            "abstains_or_unknown": 40,
+            "candidate_face_contains": 88,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 88,
+            "eligible": 88,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 88,
+            "side_to_unique_top": 0,
+            "unique_face": 48
+          },
+          "interval": {
+            "abstains_or_unknown": 56,
+            "candidate_face_contains": 88,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 88,
+            "eligible": 88,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 88,
+            "side_to_unique_top": 0,
+            "unique_face": 32
+          },
+          "outer": {
+            "abstains_or_unknown": 76,
+            "candidate_face_contains": 76,
+            "certain_or_sampled_no_contact": 12,
+            "contact_read_as_no_contact": 12,
+            "contact_truth": 88,
+            "eligible": 88,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 76,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          }
+        },
+        "outside_domain_truth": {},
+        "rows": 88,
+        "truth_groups": {
+          "top": 88
+        }
+      }
+    },
+    "by_family": {
+      "axial_side": {
+        "metrics": {
+          "exact": {
+            "abstains_or_unknown": 0,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 32
+          },
+          "interval": {
+            "abstains_or_unknown": 0,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 32
+          },
+          "outer": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          }
+        },
+        "outside_domain_truth": {},
+        "rows": 32,
+        "truth_groups": {
+          "side": 32
+        }
+      },
+      "axial_top": {
+        "metrics": {
+          "exact": {
+            "abstains_or_unknown": 0,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 32
+          },
+          "interval": {
+            "abstains_or_unknown": 0,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 32
+          },
+          "outer": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          }
+        },
+        "outside_domain_truth": {},
+        "rows": 32,
+        "truth_groups": {
+          "top": 32
+        }
+      },
+      "initial_ambiguity": {
+        "metrics": {
+          "exact": {
+            "model_unknown": 32
+          },
+          "interval": {
+            "model_unknown": 32
+          },
+          "outer": {
+            "model_unknown": 32
+          }
+        },
+        "outside_domain_truth": {
+          "UNKNOWN": 6,
+          "entry": 26
+        },
+        "rows": 32,
+        "truth_groups": {
+          "initial_uncertain": 32
+        }
+      },
+      "narrow_near_miss": {
+        "metrics": {
+          "exact": {
+            "abstains_or_unknown": 13,
+            "candidate_face_contains": 3,
+            "certain_or_sampled_no_contact": 19,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 3,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "no_contact_included": 29,
+            "no_contact_truth": 29,
+            "no_contact_unreported": 0,
+            "represented_signature_contains": 3,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          },
+          "interval": {
+            "abstains_or_unknown": 13,
+            "candidate_face_contains": 3,
+            "certain_or_sampled_no_contact": 19,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 3,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "no_contact_included": 29,
+            "no_contact_truth": 29,
+            "no_contact_unreported": 0,
+            "represented_signature_contains": 3,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          },
+          "outer": {
+            "abstains_or_unknown": 13,
+            "candidate_face_contains": 3,
+            "certain_or_sampled_no_contact": 19,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 3,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "no_contact_included": 19,
+            "no_contact_truth": 29,
+            "no_contact_unreported": 10,
+            "represented_signature_contains": 3,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          }
+        },
+        "outside_domain_truth": {},
+        "rows": 32,
+        "truth_groups": {
+          "no_contact": 29,
+          "top": 3
+        }
+      },
+      "order_exchange": {
+        "metrics": {
+          "exact": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 2,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          },
+          "interval": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 2,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          },
+          "outer": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 2,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          }
+        },
+        "outside_domain_truth": {},
+        "rows": 32,
+        "truth_groups": {
+          "multi_entry": 2,
+          "side": 16,
+          "top": 14
+        }
+      },
+      "short_window": {
+        "metrics": {
+          "exact": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 23,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 23,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "no_contact_included": 9,
+            "no_contact_truth": 9,
+            "no_contact_unreported": 0,
+            "represented_signature_contains": 23,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          },
+          "interval": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 23,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 23,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "no_contact_included": 9,
+            "no_contact_truth": 9,
+            "no_contact_unreported": 0,
+            "represented_signature_contains": 23,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          },
+          "outer": {
+            "abstains_or_unknown": 14,
+            "candidate_face_contains": 11,
+            "certain_or_sampled_no_contact": 18,
+            "contact_read_as_no_contact": 12,
+            "contact_truth": 23,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "no_contact_included": 6,
+            "no_contact_truth": 9,
+            "no_contact_unreported": 3,
+            "represented_signature_contains": 11,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          }
+        },
+        "outside_domain_truth": {},
+        "rows": 32,
+        "truth_groups": {
+          "no_contact": 9,
+          "top": 23
+        }
+      },
+      "simultaneous_corner": {
+        "metrics": {
+          "exact": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 32,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          },
+          "interval": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 32,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          },
+          "outer": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 32,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          }
+        },
+        "outside_domain_truth": {},
+        "rows": 32,
+        "truth_groups": {
+          "multi_entry": 32
+        }
+      },
+      "wide_offset": {
+        "metrics": {
+          "exact": {
+            "abstains_or_unknown": 0,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 32
+          },
+          "interval": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          },
+          "outer": {
+            "abstains_or_unknown": 32,
+            "candidate_face_contains": 32,
+            "certain_or_sampled_no_contact": 0,
+            "contact_read_as_no_contact": 0,
+            "contact_truth": 32,
+            "eligible": 32,
+            "model_unknown": 0,
+            "multi_entry_truth": 0,
+            "represented_signature_contains": 32,
+            "side_to_unique_top": 0,
+            "unique_face": 0
+          }
+        },
+        "outside_domain_truth": {},
+        "rows": 32,
+        "truth_groups": {
+          "side": 16,
+          "top": 16
+        }
+      }
+    },
+    "constructed": {
+      "metrics": {
+        "exact": {
+          "abstains_or_unknown": 7,
+          "candidate_face_contains": 11,
+          "certain_or_sampled_no_contact": 1,
+          "contact_read_as_no_contact": 0,
+          "contact_truth": 11,
+          "eligible": 13,
+          "model_unknown": 9,
+          "multi_entry_truth": 3,
+          "no_contact_included": 2,
+          "no_contact_truth": 2,
+          "no_contact_unreported": 0,
+          "represented_signature_contains": 11,
+          "side_to_unique_top": 0,
+          "unique_face": 5
+        },
+        "interval": {
+          "abstains_or_unknown": 8,
+          "candidate_face_contains": 11,
+          "certain_or_sampled_no_contact": 1,
+          "contact_read_as_no_contact": 0,
+          "contact_truth": 11,
+          "eligible": 13,
+          "model_unknown": 9,
+          "multi_entry_truth": 3,
+          "no_contact_included": 2,
+          "no_contact_truth": 2,
+          "no_contact_unreported": 0,
+          "represented_signature_contains": 11,
+          "side_to_unique_top": 0,
+          "unique_face": 4
+        },
+        "outer": {
+          "abstains_or_unknown": 11,
+          "candidate_face_contains": 10,
+          "certain_or_sampled_no_contact": 2,
+          "contact_read_as_no_contact": 1,
+          "contact_truth": 11,
+          "eligible": 13,
+          "model_unknown": 9,
+          "multi_entry_truth": 3,
+          "no_contact_included": 1,
+          "no_contact_truth": 2,
+          "no_contact_unreported": 1,
+          "represented_signature_contains": 10,
+          "side_to_unique_top": 0,
+          "unique_face": 0
+        }
+      },
+      "outside_domain_truth": {
+        "UNKNOWN": 8,
+        "entry": 1
+      },
+      "rows": 22,
+      "truth_groups": {
+        "initial_uncertain": 3,
+        "multi_entry": 3,
+        "no_contact": 2,
+        "other_outside_domain": 6,
+        "side": 2,
+        "top": 6
+      }
+    }
+  },
+  "old_scope": {
+    "audit_scope_counts": {
+      "eligible": 0,
+      "initially_axis_aligned": 0,
+      "sampled_affine": 0,
+      "sampled_fixed_orientation": 0
+    },
+    "complete": 45,
+    "old_tick_zero_count": 11,
+    "old_tick_zero_frozen_status": {
+      "not_proven": 11
+    },
+    "old_tick_zero_nominal_status": {
+      "separated": 11
+    },
+    "queries": 45
+  }
+}
