@@ -1,0 +1,110 @@
+{
+  "oracle": 6,
+  "best": 6,
+  "upper_gain": 0,
+  "bounds_if_unobserved": [
+    0,
+    0
+  ],
+  "leave_one_out_gain": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "patterns": {
+    "111": 6
+  },
+  "fixed": {
+    "2": {
+      "n": 6,
+      "success": 6,
+      "collision": 0,
+      "bypass": 0,
+      "calls": 215,
+      "steps": 1060,
+      "window_calls": 12,
+      "dual_success": 4
+    },
+    "5": {
+      "n": 6,
+      "success": 6,
+      "collision": 0,
+      "bypass": 0,
+      "calls": 211,
+      "steps": 1042,
+      "window_calls": 12,
+      "dual_success": 4
+    },
+    "8": {
+      "n": 6,
+      "success": 6,
+      "collision": 0,
+      "bypass": 0,
+      "calls": 210,
+      "steps": 1036,
+      "window_calls": 12,
+      "dual_success": 5
+    }
+  },
+  "pairing": {
+    "2_vs_5": {
+      "rescue": [],
+      "wins": []
+    },
+    "2_vs_8": {
+      "rescue": [],
+      "wins": []
+    },
+    "5_vs_2": {
+      "rescue": [],
+      "wins": []
+    },
+    "5_vs_8": {
+      "rescue": [],
+      "wins": []
+    },
+    "8_vs_2": {
+      "rescue": [],
+      "wins": []
+    },
+    "8_vs_5": {
+      "rescue": [],
+      "wins": []
+    }
+  },
+  "trials": {
+    "(36, 0)": [
+      "success",
+      "success",
+      "success"
+    ],
+    "(37, 0)": [
+      "success",
+      "success",
+      "success"
+    ],
+    "(38, 0)": [
+      "success",
+      "success",
+      "success"
+    ],
+    "(39, 0)": [
+      "success",
+      "success",
+      "success"
+    ],
+    "(40, 0)": [
+      "success",
+      "success",
+      "success"
+    ],
+    "(41, 0)": [
+      "success",
+      "success",
+      "success"
+    ]
+  }
+}
