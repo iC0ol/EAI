@@ -1,0 +1,13 @@
+i,s,nearest,dist_mm,nn,hits,best,possible
+36,-1,41,39.137,base,2,turn,3
+36,1,41,39.137,base,2,follow,3
+37,-1,39,29.79,follow,3,follow,3
+37,1,39,29.79,base,3,base|turn,3
+38,-1,40,45.03,follow,2,base|tap|turn,3
+38,1,40,45.03,base,2,follow,3
+39,-1,40,13.23,follow,3,follow,3
+39,1,40,13.23,base,3,base|turn,3
+40,-1,39,13.23,follow,3,follow,3
+40,1,39,13.23,base,3,base,3
+41,-1,40,35.668,follow,2,base|follow|tap|turn,2
+41,1,40,35.668,base,3,base|turn,3

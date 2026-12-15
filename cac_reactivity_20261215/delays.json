@@ -1,0 +1,277 @@
+{
+  "0": {
+    "outcomes": {
+      "success": 5,
+      "collision": 6,
+      "bypass": 1
+    },
+    "waning": {
+      "wins": [],
+      "losses": [
+        [
+          36,
+          1
+        ],
+        [
+          38,
+          1
+        ],
+        [
+          39,
+          -1
+        ],
+        [
+          40,
+          -1
+        ]
+      ],
+      "leave_one": [
+        -3,
+        -4,
+        -3,
+        -3,
+        -3,
+        -4
+      ]
+    },
+    "vs_native": {
+      "wins": [],
+      "losses": [],
+      "leave_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "hit": {
+      "book-rail_minus": 2,
+      "book-rail_plus": 2,
+      "hand-rail_plus": 2
+    },
+    "new": 0,
+    "steps": 1642,
+    "queries": 333,
+    "sent": {
+      "0": 12
+    },
+    "success_held": 3,
+    "early": [
+      0,
+      2
+    ],
+    "later": [
+      0,
+      4
+    ]
+  },
+  "2": {
+    "outcomes": {
+      "success": 9,
+      "bypass": 2,
+      "collision": 1
+    },
+    "waning": {
+      "wins": [],
+      "losses": [],
+      "leave_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "vs_native": {
+      "wins": [
+        [
+          36,
+          1
+        ],
+        [
+          38,
+          1
+        ],
+        [
+          39,
+          -1
+        ],
+        [
+          40,
+          -1
+        ]
+      ],
+      "losses": [],
+      "leave_one": [
+        3,
+        4,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    "hit": {
+      "hand-rail_plus": 1
+    },
+    "new": 0,
+    "steps": 1889,
+    "queries": 382,
+    "sent": {
+      "4": 12
+    },
+    "success_held": 8,
+    "early": [
+      2,
+      2
+    ],
+    "later": [
+      2,
+      4
+    ]
+  },
+  "5": {
+    "outcomes": {
+      "success": 7,
+      "bypass": 2,
+      "collision": 3
+    },
+    "waning": {
+      "wins": [],
+      "losses": [
+        [
+          39,
+          -1
+        ],
+        [
+          40,
+          -1
+        ]
+      ],
+      "leave_one": [
+        -2,
+        -2,
+        -2,
+        -1,
+        -1,
+        -2
+      ]
+    },
+    "vs_native": {
+      "wins": [
+        [
+          36,
+          1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "losses": [],
+      "leave_one": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    "hit": {
+      "hand-rail_plus": 3
+    },
+    "new": 10,
+    "steps": 1762,
+    "queries": 358,
+    "sent": {
+      "4": 10,
+      "0": 2
+    },
+    "success_held": 6,
+    "early": [
+      0,
+      2
+    ],
+    "later": [
+      2,
+      4
+    ]
+  },
+  "8": {
+    "outcomes": {
+      "success": 7,
+      "collision": 4,
+      "bypass": 1
+    },
+    "waning": {
+      "wins": [],
+      "losses": [
+        [
+          39,
+          -1
+        ],
+        [
+          40,
+          -1
+        ]
+      ],
+      "leave_one": [
+        -2,
+        -2,
+        -2,
+        -1,
+        -1,
+        -2
+      ]
+    },
+    "vs_native": {
+      "wins": [
+        [
+          36,
+          1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "losses": [],
+      "leave_one": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    "hit": {
+      "book-rail_plus": 2,
+      "hand-rail_plus": 2
+    },
+    "new": 10,
+    "steps": 1752,
+    "queries": 356,
+    "sent": {
+      "4": 8,
+      "2": 2,
+      "0": 2
+    },
+    "success_held": 6,
+    "early": [
+      0,
+      2
+    ],
+    "later": [
+      2,
+      4
+    ]
+  },
+  "oracle": 9,
+  "new_sat_ticks": 24892,
+  "new_book_hits": 2
+}
