@@ -1,0 +1,10 @@
+group,arm,n,task,goal_ever,goal_last10,old,common,own,own_missing,abort,free250,support250
+diagnostic,natural,3,3,3,0,0,2,3,0,0,3,3
+diagnostic,half,3,0,3,2,2,0,0,0,0,3,0
+diagnostic,hybrid,3,2,3,1,0,0,1,2,0,2,2
+sentinel,natural,2,2,2,0,0,1,2,0,0,2,2
+sentinel,half,2,2,2,1,1,1,2,0,0,2,2
+sentinel,hybrid,2,2,2,0,0,2,2,0,0,2,2
+all,natural,5,5,5,0,0,3,5,0,0,5,5
+all,half,5,2,5,3,3,1,2,0,0,5,2
+all,hybrid,5,4,5,1,0,2,3,2,0,4,4

@@ -1,0 +1,4 @@
+section,a,b,both,only_a,only_b,neither
+all,zero,fixed,3,2,3,0
+all,zero,wrist,4,1,3,0
+all,fixed,wrist,5,1,2,0
