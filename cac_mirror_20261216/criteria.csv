@@ -1,0 +1,2 @@
+expected_y,direction_gain,direction_improved,full_fixed,full_shuffle,active_shuffle,full_zero,full_natural,direction_signal,method_signal
+0,True,1,True,True,True,True,False,False,False
