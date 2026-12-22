@@ -1,0 +1,5 @@
+arm,n,new,task,rescue,damage,abort,infeasible,complete_unstable,censored,common,common_missing,own,own_missing
+zero,6,1,4,1,1,0,0,2,0,4,0,4,0
+wrist,6,1,5,2,1,0,0,1,0,5,0,5,0
+half,6,6,6,2,0,0,0,0,0,6,0,6,0
+fixed_half,6,6,5,2,1,0,0,1,0,4,0,5,0

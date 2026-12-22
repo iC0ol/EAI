@@ -1,0 +1,183 @@
+{
+  "new": {
+    "steps": 4063,
+    "queries": 824,
+    "gpu": 300,
+    "ticks": 39031,
+    "book": 0,
+    "runs": 24
+  },
+  "overall": {
+    "native": 28,
+    "follow": 29,
+    "early": 35,
+    "wait": 32
+  },
+  "by_future": {
+    "go": {
+      "native": 6,
+      "follow": 11,
+      "early": 11,
+      "wait": 9
+    },
+    "stop": {
+      "native": 11,
+      "follow": 12,
+      "early": 12,
+      "wait": 11
+    },
+    "back": {
+      "native": 11,
+      "follow": 6,
+      "early": 12,
+      "wait": 12
+    }
+  },
+  "by_drop": {
+    "36": {
+      "native": 24,
+      "follow": 24,
+      "early": 29,
+      "wait": 26
+    },
+    "37": {
+      "native": 23,
+      "follow": 24,
+      "early": 29,
+      "wait": 26
+    },
+    "38": {
+      "native": 23,
+      "follow": 24,
+      "early": 29,
+      "wait": 26
+    },
+    "39": {
+      "native": 23,
+      "follow": 24,
+      "early": 29,
+      "wait": 27
+    },
+    "40": {
+      "native": 24,
+      "follow": 24,
+      "early": 29,
+      "wait": 28
+    },
+    "41": {
+      "native": 23,
+      "follow": 25,
+      "early": 30,
+      "wait": 27
+    }
+  },
+  "same_signal": 36,
+  "valid_signal": 36,
+  "wait_held": 21,
+  "wait_steps": 6086,
+  "wait_queries": 1234,
+  "wait_contacts": {
+    "hand-rail_plus": 4
+  },
+  "wait_relax": {
+    "0": 26,
+    "1": 27,
+    "2": 31,
+    "5": 32
+  },
+  "vs_native": {
+    "wins": [
+      [
+        36,
+        -1,
+        "back"
+      ],
+      [
+        36,
+        1,
+        "go"
+      ],
+      [
+        37,
+        -1,
+        "go"
+      ],
+      [
+        38,
+        1,
+        "go"
+      ],
+      [
+        39,
+        -1,
+        "go"
+      ],
+      [
+        40,
+        -1,
+        "go"
+      ],
+      [
+        40,
+        -1,
+        "stop"
+      ]
+    ],
+    "losses": []
+  },
+  "vs_follow": {
+    "wins": [
+      [
+        36,
+        -1,
+        "back"
+      ],
+      [
+        37,
+        1,
+        "back"
+      ],
+      [
+        38,
+        -1,
+        "back"
+      ],
+      [
+        39,
+        1,
+        "back"
+      ],
+      [
+        40,
+        1,
+        "back"
+      ],
+      [
+        41,
+        1,
+        "back"
+      ]
+    ],
+    "losses": []
+  },
+  "vs_wait": {
+    "wins": [
+      [
+        39,
+        -1,
+        "go"
+      ],
+      [
+        40,
+        -1,
+        "go"
+      ],
+      [
+        40,
+        -1,
+        "stop"
+      ]
+    ],
+    "losses": []
+  }
+}

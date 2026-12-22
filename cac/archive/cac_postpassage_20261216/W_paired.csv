@@ -1,0 +1,4 @@
+group,contrast,n,test,base,net,rescue,damage,both_success,both_failure
+all,hybrid_vs_zero,6,5,2,3,3,0,2,1
+all,hybrid_vs_natural,6,5,2,3,4,1,1,0
+all,zero_vs_natural,6,2,2,0,1,1,1,3

@@ -1,0 +1,558 @@
+{
+  "native": {
+    "2": {
+      "n": 12,
+      "outcomes": {
+        "success": 5,
+        "collision": 6,
+        "bypass": 1
+      },
+      "hit": {
+        "book-rail_minus": 2,
+        "book-rail_plus": 2,
+        "hand-rail_plus": 2
+      },
+      "success_by_sign": [
+        2,
+        3
+      ],
+      "queries": 333,
+      "window": 24,
+      "steps": 1642
+    },
+    "5": {
+      "n": 12,
+      "outcomes": {
+        "success": 5,
+        "collision": 6,
+        "bypass": 1
+      },
+      "hit": {
+        "book-rail_minus": 2,
+        "book-rail_plus": 2,
+        "hand-rail_plus": 2
+      },
+      "success_by_sign": [
+        2,
+        3
+      ],
+      "queries": 331,
+      "window": 22,
+      "steps": 1644
+    },
+    "8": {
+      "n": 12,
+      "outcomes": {
+        "success": 6,
+        "collision": 6
+      },
+      "hit": {
+        "book-rail_minus": 2,
+        "book-rail_plus": 2,
+        "hand-rail_plus": 2
+      },
+      "success_by_sign": [
+        2,
+        4
+      ],
+      "queries": 346,
+      "window": 22,
+      "steps": 1711
+    }
+  },
+  "bounds": [
+    6,
+    6,
+    6
+  ],
+  "seen": {
+    "correct": 32,
+    "missing": 4
+  },
+  "pulse2": {
+    "follow": {
+      "n": 12,
+      "outcomes": {
+        "success": 9,
+        "bypass": 2,
+        "collision": 1
+      },
+      "hit": {
+        "hand-rail_plus": 1
+      },
+      "success_by_sign": [
+        4,
+        5
+      ],
+      "queries": 382,
+      "window": 24,
+      "steps": 1889,
+      "win": 4,
+      "loss": 0,
+      "collision_win": 4,
+      "wins": [
+        [
+          36,
+          1
+        ],
+        [
+          38,
+          1
+        ],
+        [
+          39,
+          -1
+        ],
+        [
+          40,
+          -1
+        ]
+      ],
+      "losses": [],
+      "leave_one": [
+        3,
+        4,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    "reverse": {
+      "n": 12,
+      "outcomes": {
+        "success": 3,
+        "collision": 8,
+        "bypass": 1
+      },
+      "hit": {
+        "book-rail_minus": 4,
+        "book-rail_plus": 1,
+        "hand-rail_plus": 3
+      },
+      "success_by_sign": [
+        2,
+        1
+      ],
+      "queries": 312,
+      "window": 24,
+      "steps": 1530,
+      "win": 0,
+      "loss": 2,
+      "collision_win": 0,
+      "wins": [],
+      "losses": [
+        [
+          39,
+          1
+        ],
+        [
+          40,
+          1
+        ]
+      ],
+      "leave_one": [
+        -2,
+        -2,
+        -2,
+        -1,
+        -1,
+        -2
+      ]
+    },
+    "plus": {
+      "n": 12,
+      "outcomes": {
+        "success": 7,
+        "collision": 4,
+        "bypass": 1
+      },
+      "hit": {
+        "book-rail_plus": 1,
+        "hand-rail_plus": 3
+      },
+      "success_by_sign": [
+        2,
+        5
+      ],
+      "queries": 356,
+      "window": 24,
+      "steps": 1749,
+      "win": 2,
+      "loss": 0,
+      "collision_win": 2,
+      "wins": [
+        [
+          36,
+          1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "losses": [],
+      "leave_one": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    "minus": {
+      "n": 12,
+      "outcomes": {
+        "success": 5,
+        "collision": 5,
+        "bypass": 2
+      },
+      "hit": {
+        "book-rail_minus": 4,
+        "hand-rail_plus": 1
+      },
+      "success_by_sign": [
+        4,
+        1
+      ],
+      "queries": 338,
+      "window": 24,
+      "steps": 1670,
+      "win": 2,
+      "loss": 2,
+      "collision_win": 2,
+      "wins": [
+        [
+          39,
+          -1
+        ],
+        [
+          40,
+          -1
+        ]
+      ],
+      "losses": [
+        [
+          39,
+          1
+        ],
+        [
+          40,
+          1
+        ]
+      ],
+      "leave_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "rgb": {
+      "n": 12,
+      "outcomes": {
+        "success": 9,
+        "bypass": 2,
+        "collision": 1
+      },
+      "hit": {
+        "hand-rail_plus": 1
+      },
+      "success_by_sign": [
+        4,
+        5
+      ],
+      "queries": 382,
+      "window": 24,
+      "steps": 1889,
+      "win": 4,
+      "loss": 0,
+      "collision_win": 4,
+      "wins": [
+        [
+          36,
+          1
+        ],
+        [
+          38,
+          1
+        ],
+        [
+          39,
+          -1
+        ],
+        [
+          40,
+          -1
+        ]
+      ],
+      "losses": [],
+      "leave_one": [
+        3,
+        4,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    "ceiling": 9,
+    "best_blind_by_id": 7
+  },
+  "pulse8": {
+    "follow": {
+      "n": 12,
+      "outcomes": {
+        "success": 9,
+        "collision": 3
+      },
+      "hit": {
+        "hand-rail_plus": 2,
+        "book-rail_plus": 1
+      },
+      "success_by_sign": [
+        3,
+        6
+      ],
+      "queries": 384,
+      "window": 22,
+      "steps": 1904,
+      "win": 3,
+      "loss": 0,
+      "collision_win": 3,
+      "wins": [
+        [
+          36,
+          1
+        ],
+        [
+          37,
+          -1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "losses": [],
+      "leave_one": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ]
+    },
+    "reverse": {
+      "n": 12,
+      "outcomes": {
+        "success": 3,
+        "collision": 9
+      },
+      "hit": {
+        "book-rail_minus": 5,
+        "book-rail_plus": 2,
+        "hand-rail_plus": 2
+      },
+      "success_by_sign": [
+        2,
+        1
+      ],
+      "queries": 309,
+      "window": 22,
+      "steps": 1523,
+      "win": 0,
+      "loss": 3,
+      "collision_win": 0,
+      "wins": [],
+      "losses": [
+        [
+          37,
+          1
+        ],
+        [
+          39,
+          1
+        ],
+        [
+          40,
+          1
+        ]
+      ],
+      "leave_one": [
+        -3,
+        -2,
+        -3,
+        -2,
+        -2,
+        -3
+      ]
+    },
+    "plus": {
+      "n": 12,
+      "outcomes": {
+        "success": 8,
+        "collision": 4
+      },
+      "hit": {
+        "book-rail_plus": 2,
+        "hand-rail_plus": 2
+      },
+      "success_by_sign": [
+        2,
+        6
+      ],
+      "queries": 369,
+      "window": 22,
+      "steps": 1827,
+      "win": 2,
+      "loss": 0,
+      "collision_win": 2,
+      "wins": [
+        [
+          36,
+          1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "losses": [],
+      "leave_one": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    "minus": {
+      "n": 12,
+      "outcomes": {
+        "success": 4,
+        "collision": 8
+      },
+      "hit": {
+        "book-rail_minus": 5,
+        "hand-rail_plus": 2,
+        "book-rail_plus": 1
+      },
+      "success_by_sign": [
+        3,
+        1
+      ],
+      "queries": 324,
+      "window": 22,
+      "steps": 1600,
+      "win": 1,
+      "loss": 3,
+      "collision_win": 1,
+      "wins": [
+        [
+          37,
+          -1
+        ]
+      ],
+      "losses": [
+        [
+          37,
+          1
+        ],
+        [
+          39,
+          1
+        ],
+        [
+          40,
+          1
+        ]
+      ],
+      "leave_one": [
+        -2,
+        -2,
+        -2,
+        -1,
+        -1,
+        -2
+      ]
+    },
+    "rgb": {
+      "n": 12,
+      "outcomes": {
+        "success": 9,
+        "collision": 3
+      },
+      "hit": {
+        "hand-rail_plus": 2,
+        "book-rail_plus": 1
+      },
+      "success_by_sign": [
+        3,
+        6
+      ],
+      "queries": 384,
+      "window": 22,
+      "steps": 1904,
+      "win": 3,
+      "loss": 0,
+      "collision_win": 3,
+      "wins": [
+        [
+          36,
+          1
+        ],
+        [
+          37,
+          -1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "losses": [],
+      "leave_one": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ]
+    },
+    "ceiling": 9,
+    "best_blind_by_id": 8
+  },
+  "sat_ticks": 76923,
+  "book_first": 25,
+  "response2": {
+    "n": 6,
+    "state": 6,
+    "images": 6,
+    "actions": 6,
+    "positive": 2,
+    "median": -6.70542307473436e-05
+  },
+  "response5": {
+    "n": 4,
+    "state": 4,
+    "images": 4,
+    "actions": 4,
+    "positive": 1,
+    "median": -9.719073021507613e-05
+  },
+  "response8": {
+    "n": 4,
+    "state": 4,
+    "images": 4,
+    "actions": 4,
+    "positive": 1,
+    "median": -0.00017397669550305616
+  }
+}

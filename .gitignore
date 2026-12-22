@@ -1,0 +1,15 @@
+# Local runtime and recovery material. Keep research source and reports visible.
+/cac_*/local/
+/cac_*/__pycache__/
+/cac_geometry_exp2*/**/*.npz
+/cac_geometry_exp2*/**/*.log
+/cac_geometry_exp2*/**/*.lock
+/cac_geometry_exp22/heldout/
+/cac/**/__pycache__/
+/cac/**/local/
+/cac/**/*.pyc
+/cac/**/*.npz
+/cac/**/*.pt
+/cac/**/*.safetensors
+/cac/**/.venv/
+/cac/**/.env

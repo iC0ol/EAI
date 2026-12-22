@@ -1,0 +1,6 @@
+arm,n,aborts,executed,task,goal_ever,goal_last10,common,sustained,floor_ever,free250,floor250
+natural,12,0,12,11,12,2,8,12,11,12,11
+zero,12,0,12,10,12,2,6,11,10,11,10
+fixed,12,0,12,9,12,2,6,12,10,12,10
+wrist,12,0,12,11,12,1,8,12,11,12,11
+shuffle,12,0,12,7,12,5,3,9,7,9,7

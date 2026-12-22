@@ -1,0 +1,148 @@
+{
+  "oracle": 3,
+  "best": 2,
+  "upper_gain": 1,
+  "bounds_if_unobserved": [
+    0,
+    1
+  ],
+  "leave_one_out_gain": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "patterns": {
+    "010": 1,
+    "001": 1,
+    "111": 1,
+    "000": 3
+  },
+  "fixed": {
+    "2": {
+      "n": 6,
+      "success": 1,
+      "collision": 5,
+      "bypass": 0,
+      "calls": 147,
+      "steps": 722,
+      "window_calls": 12,
+      "dual_success": 1
+    },
+    "5": {
+      "n": 6,
+      "success": 2,
+      "collision": 4,
+      "bypass": 0,
+      "calls": 160,
+      "steps": 793,
+      "window_calls": 10,
+      "dual_success": 1
+    },
+    "8": {
+      "n": 6,
+      "success": 2,
+      "collision": 3,
+      "bypass": 1,
+      "calls": 162,
+      "steps": 799,
+      "window_calls": 10,
+      "dual_success": 1
+    }
+  },
+  "pairing": {
+    "2_vs_5": {
+      "rescue": [],
+      "wins": []
+    },
+    "2_vs_8": {
+      "rescue": [],
+      "wins": []
+    },
+    "5_vs_2": {
+      "rescue": [
+        [
+          36,
+          0
+        ]
+      ],
+      "wins": [
+        [
+          36,
+          0
+        ]
+      ]
+    },
+    "5_vs_8": {
+      "rescue": [],
+      "wins": [
+        [
+          36,
+          0
+        ]
+      ]
+    },
+    "8_vs_2": {
+      "rescue": [
+        [
+          37,
+          0
+        ]
+      ],
+      "wins": [
+        [
+          37,
+          0
+        ]
+      ]
+    },
+    "8_vs_5": {
+      "rescue": [
+        [
+          37,
+          0
+        ]
+      ],
+      "wins": [
+        [
+          37,
+          0
+        ]
+      ]
+    }
+  },
+  "trials": {
+    "(36, 0)": [
+      "book-rail_minus@15",
+      "success",
+      "bypass"
+    ],
+    "(37, 0)": [
+      "book-rail_plus@9",
+      "book-rail_plus@10",
+      "success"
+    ],
+    "(38, 0)": [
+      "success",
+      "success",
+      "success"
+    ],
+    "(39, 0)": [
+      "hand-rail_plus@4",
+      "hand-rail_plus@4",
+      "hand-rail_plus@4"
+    ],
+    "(40, 0)": [
+      "hand-rail_plus@4",
+      "hand-rail_plus@4",
+      "hand-rail_plus@4"
+    ],
+    "(41, 0)": [
+      "book-rail_plus@10",
+      "book-rail_plus@9",
+      "book-rail_plus@9"
+    ]
+  }
+}
