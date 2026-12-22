@@ -1,0 +1,424 @@
+{
+  "square": {
+    "count": 100,
+    "fixed": [
+      66,
+      72,
+      81,
+      87,
+      93
+    ],
+    "best": 93,
+    "hindsight": 99,
+    "extra": 6,
+    "h": [
+      1,
+      2,
+      4,
+      8,
+      15
+    ],
+    "calls_per_episode": [
+      500,
+      250,
+      125,
+      63,
+      34
+    ],
+    "failures": [
+      {
+        "seed": 200051,
+        "winning_h": [],
+        "extra_calls": null
+      },
+      {
+        "seed": 200056,
+        "winning_h": [
+          1,
+          2,
+          8
+        ],
+        "extra_calls": 29
+      },
+      {
+        "seed": 200069,
+        "winning_h": [
+          1,
+          8
+        ],
+        "extra_calls": 29
+      },
+      {
+        "seed": 200072,
+        "winning_h": [
+          2,
+          4,
+          8
+        ],
+        "extra_calls": 29
+      },
+      {
+        "seed": 200077,
+        "winning_h": [
+          1,
+          4
+        ],
+        "extra_calls": 91
+      },
+      {
+        "seed": 200087,
+        "winning_h": [
+          8
+        ],
+        "extra_calls": 29
+      },
+      {
+        "seed": 200088,
+        "winning_h": [
+          1,
+          2,
+          8
+        ],
+        "extra_calls": 29
+      }
+    ],
+    "min_extra_calls": 236,
+    "h8_to_h15": {
+      "rescued": [
+        200020,
+        200023,
+        200031,
+        200047,
+        200053,
+        200070,
+        200082,
+        200093,
+        200094,
+        200101,
+        200108
+      ],
+      "lost": [
+        200056,
+        200069,
+        200072,
+        200087,
+        200088
+      ]
+    }
+  },
+  "passage": {
+    "observed_150": {
+      "count": 6,
+      "fixed": [
+        1,
+        2,
+        2
+      ],
+      "best": 2,
+      "hindsight": 3,
+      "extra": 1,
+      "k": [
+        2,
+        5,
+        8
+      ],
+      "window_calls": [
+        12,
+        10,
+        10
+      ],
+      "total_calls": [
+        147,
+        160,
+        162
+      ],
+      "extra_without_each_initial": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "observed_210": {
+      "count": 6,
+      "fixed": [
+        6,
+        6,
+        6
+      ],
+      "best": 6,
+      "hindsight": 6,
+      "extra": 0,
+      "k": [
+        2,
+        5,
+        8
+      ],
+      "window_calls": [
+        12,
+        12,
+        12
+      ],
+      "total_calls": [
+        215,
+        211,
+        210
+      ],
+      "extra_without_each_initial": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "matched_150": {
+      "count": 12,
+      "fixed": [
+        2,
+        2,
+        2
+      ],
+      "best": 2,
+      "hindsight": 2,
+      "extra": 0,
+      "k": [
+        2,
+        5,
+        8
+      ],
+      "window_calls": [
+        24,
+        24,
+        24
+      ],
+      "total_calls": [
+        306,
+        305,
+        304
+      ],
+      "extra_without_each_initial": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "moving_210": {
+      "count": 12,
+      "fixed": [
+        5,
+        5,
+        6
+      ],
+      "best": 6,
+      "hindsight": 6,
+      "extra": 0,
+      "k": [
+        2,
+        5,
+        8
+      ],
+      "window_calls": [
+        24,
+        22,
+        22
+      ],
+      "total_calls": [
+        333,
+        331,
+        346
+      ],
+      "extra_without_each_initial": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shared_before_direction": 6
+    }
+  },
+  "settle": {
+    "1": {
+      "count": 12,
+      "fixed": [
+        4,
+        4
+      ],
+      "best": 4,
+      "hindsight": 4,
+      "extra": 0,
+      "k": [
+        2,
+        3
+      ],
+      "shared_before_direction": 4,
+      "requery_vs_native": {
+        "rescued": [],
+        "lost": []
+      },
+      "corrected": 11,
+      "corrected_vs_native": {
+        "rescued": [
+          [
+            36,
+            1
+          ],
+          [
+            37,
+            -1
+          ],
+          [
+            38,
+            1
+          ],
+          [
+            39,
+            -1
+          ],
+          [
+            39,
+            1
+          ],
+          [
+            40,
+            -1
+          ],
+          [
+            40,
+            1
+          ]
+        ],
+        "lost": []
+      }
+    },
+    "2": {
+      "count": 12,
+      "fixed": [
+        4,
+        4
+      ],
+      "best": 4,
+      "hindsight": 5,
+      "extra": 1,
+      "k": [
+        2,
+        3
+      ],
+      "shared_before_direction": 5,
+      "requery_vs_native": {
+        "rescued": [
+          [
+            39,
+            1
+          ]
+        ],
+        "lost": [
+          [
+            38,
+            -1
+          ]
+        ]
+      },
+      "corrected": 9,
+      "corrected_vs_native": {
+        "rescued": [
+          [
+            36,
+            -1
+          ],
+          [
+            36,
+            1
+          ],
+          [
+            38,
+            1
+          ],
+          [
+            39,
+            -1
+          ],
+          [
+            39,
+            1
+          ],
+          [
+            40,
+            -1
+          ]
+        ],
+        "lost": [
+          [
+            38,
+            -1
+          ]
+        ]
+      }
+    }
+  },
+  "mirror": {
+    "count": 12,
+    "fixed": [
+      11,
+      10,
+      9,
+      11,
+      7
+    ],
+    "best": 11,
+    "hindsight": 11,
+    "extra": 0,
+    "arms": [
+      "natural",
+      "zero",
+      "fixed",
+      "wrist",
+      "shuffle"
+    ],
+    "wrist_vs_natural": {
+      "rescued": [],
+      "lost": []
+    },
+    "all_failed": [
+      "36m"
+    ]
+  },
+  "response": {
+    "J": {
+      "positive": [
+        36,
+        39
+      ],
+      "max_abs": 0.000208051,
+      "goal_rescued": [
+        [
+          39,
+          "right"
+        ]
+      ],
+      "goal_lost": []
+    },
+    "L": {
+      "positive": [
+        36,
+        39
+      ],
+      "max_abs": 0.0001911256,
+      "goal_rescued": [
+        [
+          39,
+          "right"
+        ]
+      ],
+      "goal_lost": []
+    }
+  }
+}
