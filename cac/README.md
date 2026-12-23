@@ -9,17 +9,19 @@
 3. **跟着程序复算。** [复算 01](analysis/01_timing/README.md) 用 500 条 Square-MH 整局记录核对改长度的代价，再看搬书时的图像变化、动作和物理结局。无需 GPU。
 4. **读一个正例和一个反例。** 对照 [动态门 J–P](archive/cac_postpassage_20261216/REPORT.md#j-p) 与 [镜像架体 Z](archive/cac_mirror_20261216/REPORT.md)。前者的门在共同动作执行后才开始移动，后者的架体位置从重置时就能观察到。
 5. **换一张画面看结果。** [交互讲解 02](analysis/02_swap/lesson.html) 默认打开 39 右。切换 S0、X0 和 SS，再对照[实验报告](analysis/02_swap/README.md)和[执行代码](analysis/02_swap/experiment.py#L112-L131)，区分画面改变、动作改变和任务成功。
-6. **需要追查出处时再查[档案地图](archive/README.md)。** 同一初态的多个方向、采样键、控制方案是配对重复，不能当成多批独立验证。
+6. **同样的纠偏，什么时候要先换计划？** 打开[交互讲解 03](analysis/03_choice/lesson.html)，连点两次“37 号切换手偏方向”，比较 P 和 B。再看[结果图](analysis/03_choice/conditions.png)与[代码讲解](analysis/03_choice/REPRODUCE.md)。交互页可下载后用浏览器离线打开。
+7. **需要追查出处时再查[档案地图](archive/README.md)。** 同一初态的多个方向、采样键、控制方案是配对重复，不能当成多批独立验证。
 
-## 三个很容易混淆的问题
+## 四个很容易混淆的问题
 
 | 研究问题 | 实际改变了什么 | 可以用的证据 |
 | --- | --- | --- |
 | 整个回合固定走几步再看？ | 回合内每次执行相同长度，调用次数也变 | [B1 Full](../gate_b_v2/reports/B1_FULL_REPORT.md) |
 | 只有一次额外重看机会，放在哪一步？ | 十步内只调整两段长度，后面恢复原频率 | [反馈时机 A–C](archive/cac_timing_20261215/README.md) |
 | 看到了以后，原策略能解决吗？ | 固定时刻后单独改变模型或纠偏规则的输入 | [动态通道 D–G](archive/cac_reactivity_20261215/README.md) · [J–P](archive/cac_postpassage_20261216/REPORT.md#j-p) · [实验 02](analysis/02_swap/README.md) |
+| 已有纠偏时还需要重新规划吗？ | 保持同一次纠偏，比较加在原计划和新计划上的成败 | [实验 03](analysis/03_choice/README.md) · [逐例表](analysis/03_choice/runs.csv) |
 
-最值得继续查的是**什么可观测的物理差异能预测继续执行、重新规划或局部修正各自的收益**。先核对候选中是否有互相救回的情况。当前移动门上，固定在 150 ms 重看并按图纠偏已经达到开关两种方案的事后上限。[研究定位与下一步判据](analysis/02_swap/RELATED.md)
+最值得继续查的是**已有局部纠偏时，哪些信号能提前判断换计划的收益**。同向偏移时继续执行常能成功。反向偏移时，有些初态需要同时换计划和纠偏。即使两个方向的视觉变化幅度一样，能否从中获益也取决于允许执行的动作。[研究定位与投稿边界](analysis/03_choice/RELATED.md)
 
 ## 文件放在哪里
 

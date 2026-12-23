@@ -1,0 +1,1620 @@
+{
+ "J": {
+  "goal": {
+   "CP": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 14,
+    "free": 14,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   },
+   "CRP": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 14,
+    "free": 14,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   },
+   "CRPB": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 16,
+    "free": 16,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "CRPB",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CRPB",
+      "opposed": "PB",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "CRPB",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CRPB",
+      "opposed": "PB",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "CRPB",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CRPB",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CRPB",
+      "opposed": "PB",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   },
+   "CRPBE": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 16,
+    "free": 16,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "CRPBE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CRPBE",
+      "opposed": "PBE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "CRPBE",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CRPE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "CRE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CRPBE",
+      "opposed": "PBE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "CRPBE",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CRPBE",
+      "opposed": "PE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CRPBE",
+      "opposed": "PBE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "CRE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   }
+  },
+  "physical": {
+   "CP": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 13,
+    "free": 14,
+    "strict": [
+     "41/d-1"
+    ],
+    "omit_one": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "P",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "C",
+      "opposed": "P",
+      "common": 1,
+      "free": 2,
+      "strict": true
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   },
+   "CRP": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 13,
+    "free": 14,
+    "strict": [
+     "41/d-1"
+    ],
+    "omit_one": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "RP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CR",
+      "opposed": "P",
+      "common": 1,
+      "free": 2,
+      "strict": true
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   },
+   "CRPB": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 15,
+    "free": 16,
+    "strict": [
+     "41/d-1"
+    ],
+    "omit_one": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CRPB",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "CRPB",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CRPB",
+      "opposed": "PB",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "RPB",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CRPB",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CR",
+      "opposed": "PB",
+      "common": 1,
+      "free": 2,
+      "strict": true
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   },
+   "CRPBE": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 16,
+    "free": 16,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "CE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CRPBE",
+      "opposed": "PE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "CRPBE",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CRPE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "CRE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CRPBE",
+      "opposed": "PBE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "RPBE",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CRPBE",
+      "opposed": "PE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CRE",
+      "opposed": "PBE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "CRE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   }
+  }
+ },
+ "L": {
+  "goal": {
+   "CP": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 14,
+    "free": 14,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   },
+   "CRP": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 14,
+    "free": 14,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   },
+   "CRPB": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 16,
+    "free": 16,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "CRPB",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CRPB",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "CRPB",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CRPB",
+      "opposed": "PB",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "CRPB",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CRPB",
+      "opposed": "PB",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CRPB",
+      "opposed": "PB",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   },
+   "CRPBE": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 16,
+    "free": 16,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "CRPBE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CRPBE",
+      "opposed": "PE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "CRPBE",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CRPE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "CRE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CRPBE",
+      "opposed": "PBE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "CRPBE",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CRPBE",
+      "opposed": "PBE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CRPBE",
+      "opposed": "PBE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "CRE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   }
+  },
+  "physical": {
+   "CP": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 13,
+    "free": 13,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "P",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   },
+   "CRP": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 13,
+    "free": 13,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "RP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "CP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CRP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CP",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   },
+   "CRPB": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 16,
+    "free": 16,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "C",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CRPB",
+      "opposed": "P",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "RPB",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CRP",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CRPB",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "CPB",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CRPB",
+      "opposed": "PB",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CPB",
+      "opposed": "PB",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "CR",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   },
+   "CRPBE": {
+    "n": 10,
+    "excluded": [
+     "39/d+1",
+     "40/d+1"
+    ],
+    "common": 16,
+    "free": 16,
+    "strict": [],
+    "omit_one": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cases": [
+     {
+      "case": "36/d-1",
+      "aligned": "CE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "36/d+1",
+      "aligned": "CRPBE",
+      "opposed": "PE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d-1",
+      "aligned": "RPB",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "37/d+1",
+      "aligned": "CRPE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d-1",
+      "aligned": "CRE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     },
+     {
+      "case": "38/d+1",
+      "aligned": "CRPBE",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "39/d-1",
+      "aligned": "CPBE",
+      "opposed": "B",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "40/d-1",
+      "aligned": "CRPBE",
+      "opposed": "PBE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d-1",
+      "aligned": "CPB",
+      "opposed": "PBE",
+      "common": 2,
+      "free": 2,
+      "strict": false
+     },
+     {
+      "case": "41/d+1",
+      "aligned": "CRE",
+      "opposed": "",
+      "common": 1,
+      "free": 1,
+      "strict": false
+     }
+    ]
+   }
+  }
+ }
+}

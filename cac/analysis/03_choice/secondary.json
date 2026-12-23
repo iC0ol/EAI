@@ -1,0 +1,276 @@
+{
+  "delay": {
+    "J": {
+      "02": {
+        "queries": 12,
+        "median_ms": 176.25568550283788,
+        "opportunities": 1,
+        "details": {
+          "37/g+1/d+0": {
+            "left_ms": 402,
+            "model_ms": 182.08552000578493,
+            "too_late": false,
+            "by_boundary": false
+          }
+        },
+        "too_late": 0,
+        "by_boundary": 0
+      },
+      "03": {
+        "queries": 36,
+        "median_ms": 162.41905401693657,
+        "opportunities": 0,
+        "details": {},
+        "too_late": 0,
+        "by_boundary": 0
+      }
+    },
+    "L": {
+      "02": {
+        "queries": 12,
+        "median_ms": 176.5567979964544,
+        "opportunities": 2,
+        "details": {
+          "37/g+1/d+0": {
+            "left_ms": 396,
+            "model_ms": 161.00976899906527,
+            "too_late": false,
+            "by_boundary": false
+          },
+          "39/g+1/d+0": {
+            "left_ms": 574,
+            "model_ms": 176.90864999894984,
+            "too_late": false,
+            "by_boundary": false
+          }
+        },
+        "too_late": 0,
+        "by_boundary": 0
+      },
+      "03": {
+        "queries": 36,
+        "median_ms": 162.22483396995813,
+        "opportunities": 0,
+        "details": {},
+        "too_late": 0,
+        "by_boundary": 0
+      }
+    }
+  },
+  "selection": {
+    "CRP": {
+      "folds": {
+        "36": {
+          "fixed": "P",
+          "quiet": "C",
+          "gate": "P",
+          "self": "C",
+          "aligned": "R",
+          "opposed": "P"
+        },
+        "37": {
+          "fixed": "P",
+          "quiet": "C",
+          "gate": "P",
+          "self": "R",
+          "aligned": "C",
+          "opposed": "P"
+        },
+        "38": {
+          "fixed": "P",
+          "quiet": "C",
+          "gate": "P",
+          "self": "R",
+          "aligned": "C",
+          "opposed": "P"
+        },
+        "39": {
+          "fixed": "P",
+          "quiet": "C",
+          "gate": "P",
+          "self": "C",
+          "aligned": "C",
+          "opposed": "P"
+        },
+        "40": {
+          "fixed": "P",
+          "quiet": "C",
+          "gate": "P",
+          "self": "R",
+          "aligned": "C",
+          "opposed": "P"
+        },
+        "41": {
+          "fixed": "P",
+          "quiet": "C",
+          "gate": "P",
+          "self": "R",
+          "aligned": "C",
+          "opposed": "P"
+        }
+      },
+      "J": {
+        "fixed": {
+          "physical": 30,
+          "goal": 36,
+          "queries": 0,
+          "calls": 1943,
+          "choices": {
+            "P": 48
+          }
+        },
+        "grouped": {
+          "physical": 31,
+          "goal": 38,
+          "queries": 9,
+          "calls": 1984,
+          "choices": {
+            "R": 9,
+            "P": 22,
+            "C": 17
+          }
+        },
+        "difference": 1
+      },
+      "L": {
+        "fixed": {
+          "physical": 28,
+          "goal": 36,
+          "queries": 0,
+          "calls": 1947,
+          "choices": {
+            "P": 48
+          }
+        },
+        "grouped": {
+          "physical": 29,
+          "goal": 38,
+          "queries": 9,
+          "calls": 2004,
+          "choices": {
+            "R": 9,
+            "P": 22,
+            "C": 17
+          }
+        },
+        "difference": 1
+      }
+    },
+    "CRPBE": {
+      "folds": {
+        "36": {
+          "fixed": "E",
+          "quiet": "C",
+          "gate": "P",
+          "self": "E",
+          "aligned": "E",
+          "opposed": "B"
+        },
+        "37": {
+          "fixed": "E",
+          "quiet": "C",
+          "gate": "P",
+          "self": "E",
+          "aligned": "E",
+          "opposed": "P"
+        },
+        "38": {
+          "fixed": "E",
+          "quiet": "C",
+          "gate": "P",
+          "self": "E",
+          "aligned": "E",
+          "opposed": "P"
+        },
+        "39": {
+          "fixed": "E",
+          "quiet": "C",
+          "gate": "P",
+          "self": "E",
+          "aligned": "C",
+          "opposed": "P"
+        },
+        "40": {
+          "fixed": "E",
+          "quiet": "C",
+          "gate": "P",
+          "self": "E",
+          "aligned": "E",
+          "opposed": "B"
+        },
+        "41": {
+          "fixed": "E",
+          "quiet": "C",
+          "gate": "P",
+          "self": "E",
+          "aligned": "E",
+          "opposed": "P"
+        }
+      },
+      "J": {
+        "fixed": {
+          "physical": 39,
+          "goal": 42,
+          "queries": 0,
+          "calls": 2053,
+          "choices": {
+            "E": 48
+          }
+        },
+        "grouped": {
+          "physical": 36,
+          "goal": 41,
+          "queries": 3,
+          "calls": 2034,
+          "choices": {
+            "E": 19,
+            "P": 19,
+            "B": 3,
+            "C": 7
+          }
+        },
+        "difference": -3
+      },
+      "L": {
+        "fixed": {
+          "physical": 31,
+          "goal": 42,
+          "queries": 0,
+          "calls": 2083,
+          "choices": {
+            "E": 48
+          }
+        },
+        "grouped": {
+          "physical": 30,
+          "goal": 41,
+          "queries": 3,
+          "calls": 2067,
+          "choices": {
+            "E": 19,
+            "P": 19,
+            "B": 3,
+            "C": 7
+          }
+        },
+        "difference": -1
+      }
+    }
+  },
+  "matched": {
+    "CRP": {
+      "shared": 66,
+      "separate": 67,
+      "conflicts": [
+        "39/g+0/d-1"
+      ]
+    },
+    "CRPBE": {
+      "shared": 79,
+      "separate": 80,
+      "conflicts": [
+        "39/g+0/d-1"
+      ]
+    }
+  }
+}
